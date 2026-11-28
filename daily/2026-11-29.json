@@ -2,9 +2,9 @@
   "date": "2026-11-29",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 3,
-    "total_articles_max": 1779,
-    "matched_articles_max": 186,
+    "scan_runs": 4,
+    "total_articles_max": 1789,
+    "matched_articles_max": 188,
     "new_alerts": 1,
     "cve_total": 0,
     "alerts_with_cve": 0,
