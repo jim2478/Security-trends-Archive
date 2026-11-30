@@ -2,10 +2,10 @@
   "date": "2026-12-01",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 8,
+    "scan_runs": 9,
     "total_articles_max": 1791,
     "matched_articles_max": 184,
-    "new_alerts": 4,
+    "new_alerts": 5,
     "cve_total": 10,
     "alerts_with_cve": 1,
     "cve_count": 10,
@@ -24,7 +24,7 @@
       "CVE-2022-29303"
     ],
     "keywords_hit": {
-      "Malware": 3,
+      "Malware": 4,
       "Botnet": 1,
       "CVE": 1
     }
@@ -143,6 +143,20 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-01T08:01:06.474950+09:00",
+      "type": "single",
+      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "source": "Dark Reading (보안뉴스 종합) [RSS]",
+      "published": "2026-11-30T22:09:52+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
