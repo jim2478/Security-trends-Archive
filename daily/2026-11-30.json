@@ -2,17 +2,36 @@
   "date": "2026-11-30",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 12,
+    "scan_runs": 13,
     "total_articles_max": 1791,
     "matched_articles_max": 185,
-    "new_alerts": 0,
+    "new_alerts": 1,
     "cve_total": 0,
     "alerts_with_cve": 0,
     "cve_count": 0,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [],
-    "keywords_hit": {}
+    "keywords_hit": {
+      "DDoS": 1,
+      "봇넷": 1
+    }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "scan_time_kst": "2026-11-30T12:01:09.227158+09:00",
+      "type": "single",
+      "title": "공유기·웹캠 등 300만 대가 디도스 공격에 동원…미·캐나다·독일, 봇넷 4개 단속",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209838",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-11-30T11:13:29+00:00",
+      "keywords": [
+        "DDoS",
+        "봇넷"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    }
+  ]
 }
