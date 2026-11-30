@@ -2,19 +2,31 @@
   "date": "2026-12-01",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 7,
+    "scan_runs": 8,
     "total_articles_max": 1791,
     "matched_articles_max": 184,
-    "new_alerts": 3,
-    "cve_total": 0,
-    "alerts_with_cve": 0,
-    "cve_count": 0,
+    "new_alerts": 4,
+    "cve_total": 10,
+    "alerts_with_cve": 1,
+    "cve_count": 10,
     "ioc_count": 0,
     "merged_count": 0,
-    "unique_cves": [],
+    "unique_cves": [
+      "CVE-2017-6884",
+      "CVE-2018-10561",
+      "CVE-2019-19824",
+      "CVE-2020-26919",
+      "CVE-2020-8515",
+      "CVE-2021-35395",
+      "CVE-2021-36260",
+      "CVE-2021-46422",
+      "CVE-2022-29013",
+      "CVE-2022-29303"
+    ],
     "keywords_hit": {
-      "Malware": 2,
-      "Botnet": 1
+      "Malware": 3,
+      "Botnet": 1,
+      "CVE": 1
     }
   },
   "alerts": [
@@ -59,6 +71,78 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-01T07:01:37.723018+09:00",
+      "type": "single",
+      "title": "ThreatLabz 2026 Report: Routers, Cameras, and Decade-Old Bugs – Inside the 2026 IoT/OT Threat Increase",
+      "url": "https://www.zscaler.com/blogs/security-research/threatlabz-2026-report-routers-cameras-and-decade-old-bugs-inside-2026-iot",
+      "source": "Zscaler ThreatLabz (위협연구) [RSS]",
+      "published": "2026-11-30T21:14:46+00:00",
+      "keywords": [
+        "CVE",
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2021-36260",
+        "CVE-2017-6884",
+        "CVE-2020-26919",
+        "CVE-2018-10561",
+        "CVE-2021-35395",
+        "CVE-2022-29303",
+        "CVE-2019-19824",
+        "CVE-2022-29013",
+        "CVE-2021-46422",
+        "CVE-2020-8515"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2021-36260",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-78 (OS Command Injection)",
+          "description": "A command injection vulnerability in the web server of some Hikvision product. Due to the insufficient input validation, attacker can exploit the vulnerability to launch a command injection attack by sending some messages with malicious commands.",
+          "epss_score": 0.99869,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2017-6884",
+          "cvss_score": 8.8,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-78 (OS Command Injection)",
+          "description": "A command injection vulnerability was discovered on the Zyxel EMG2926 home router with firmware V1.00(AAQT.4)b8. The vulnerability is located in the diagnostic tools, specifically the nslookup function. A malicious user may exploit numerous vectors to execute arbitrary commands on the router, such as the ping_ip parameter to the expert/maintenance/diagnostic/nslookup URI.",
+          "epss_score": 0.32976,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2020-26919",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "NVD-CWE-Other (Other)",
+          "description": "NETGEAR JGS516PE devices before 2.6.0.43 are affected by lack of access control at the function level.",
+          "epss_score": 0.57468,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2018-10561",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-287 (Authentication Bypass)",
+          "description": "An issue was discovered on Dasan GPON home routers. It is possible to bypass authentication simply by appending \"?images\" to any URL of the device that requires authentication, as demonstrated by the /menu.html?images/ or /GponForm/diag_FORM?images/ URI. One can then manage the device.",
+          "epss_score": 0.92818,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2021-35395",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "NVD-CWE-Other (Other)",
+          "description": "Realtek Jungle SDK version v2.x up to v3.4.14B provides an HTTP web server exposing a management interface that can be used to configure the access point. Two versions of this management interface exists: one based on Go-Ahead named webs and another based on Boa named boa. Both of them are affected by these vulnerabilities. Specifically, these binaries are vulnerable to the following issues: - stack buffer overflow in formRebootCheck due to unsafe copy of submit-url parameter - stack buffer over",
+          "epss_score": 0.98059,
+          "kev": true
+        }
+      ]
     }
   ]
 }
