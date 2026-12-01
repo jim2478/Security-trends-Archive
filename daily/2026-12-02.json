@@ -2,10 +2,10 @@
   "date": "2026-12-02",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 3,
+    "scan_runs": 4,
     "total_articles_max": 1771,
     "matched_articles_max": 166,
-    "new_alerts": 6,
+    "new_alerts": 7,
     "cve_total": 8,
     "alerts_with_cve": 4,
     "cve_count": 8,
@@ -23,7 +23,7 @@
     ],
     "keywords_hit": {
       "CVE": 4,
-      "Malware": 2
+      "Malware": 3
     }
   },
   "alerts": [
@@ -192,6 +192,20 @@
       "url": "https://therecord.media/android-malware-chinese-speaking-hackers-financial-motvation",
       "source": "The Record by Recorded Future (위협뉴스) [RSS]",
       "published": "2026-12-01T16:28:00+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-02T03:01:27.717670+09:00",
+      "type": "single",
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-01T16:50:26+00:00",
       "keywords": [
         "Malware"
       ],
