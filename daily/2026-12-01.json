@@ -2,13 +2,13 @@
   "date": "2026-12-01",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 14,
+    "scan_runs": 15,
     "total_articles_max": 1791,
     "matched_articles_max": 184,
-    "new_alerts": 6,
-    "cve_total": 11,
-    "alerts_with_cve": 2,
-    "cve_count": 11,
+    "new_alerts": 7,
+    "cve_total": 12,
+    "alerts_with_cve": 3,
+    "cve_count": 12,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
@@ -22,11 +22,12 @@
       "CVE-2021-46422",
       "CVE-2022-29013",
       "CVE-2022-29303",
+      "CVE-2026-125615",
       "CVE-2026-99362"
     ],
     "keywords_hit": {
       "Malware": 4,
-      "CVE": 2,
+      "CVE": 3,
       "Botnet": 1
     }
   },
@@ -181,6 +182,32 @@
           "cwe": null,
           "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnfsd: preflight SEQUENCE replies before accepting a slot\n\nnfsd4_sequence() narrows the reply buffer to the session's cached\nreply limit before it accepts the slot seqid. A client may negotiate\nca_maxresponsesize_cached down to NFSD_MIN_HDR_SEQ_SZ, and\nnfsd4_alloc_slot() then gives every slot a zero-length sl_data[]. A\nCOMPOUND tag can fill that narrowed buffer until it holds the\nSEQUENCE opcode but not the status word that foll",
           "epss_score": 0.01114,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-01T14:01:17.996339+09:00",
+      "type": "single",
+      "title": "Security Alert: Alert Regarding OS Command Injection Vulnerability (CVE-2026-125615) in Movable Type",
+      "url": "https://www.jpcert.or.jp/english/at/2026/at260036.html",
+      "source": "JPCERT/CC (일본 CERT) [RSS]",
+      "published": "2026-12-01T04:20:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-125615"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-125615",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
           "kev": false
         }
       ]
