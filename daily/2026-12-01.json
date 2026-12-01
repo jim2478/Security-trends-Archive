@@ -2,10 +2,10 @@
   "date": "2026-12-01",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 23,
+    "scan_runs": 24,
     "total_articles_max": 1791,
     "matched_articles_max": 184,
-    "new_alerts": 14,
+    "new_alerts": 15,
     "cve_total": 13,
     "alerts_with_cve": 4,
     "cve_count": 13,
@@ -27,7 +27,7 @@
       "CVE-2026-99362"
     ],
     "keywords_hit": {
-      "Malware": 9,
+      "Malware": 10,
       "CVE": 5,
       "Botnet": 1
     }
@@ -316,6 +316,20 @@
       "url": "https://www.helpnetsecurity.com/2026/12/01/eset-tzrat-android-malware/",
       "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
       "published": "2026-12-01T10:00:28+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-01T23:01:13.448197+09:00",
+      "type": "single",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-01T12:36:27+00:00",
       "keywords": [
         "Malware"
       ],
