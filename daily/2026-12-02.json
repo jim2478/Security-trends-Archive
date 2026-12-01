@@ -2,18 +2,28 @@
   "date": "2026-12-02",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 2,
+    "scan_runs": 3,
     "total_articles_max": 1771,
     "matched_articles_max": 166,
-    "new_alerts": 1,
-    "cve_total": 0,
-    "alerts_with_cve": 0,
-    "cve_count": 0,
+    "new_alerts": 6,
+    "cve_total": 8,
+    "alerts_with_cve": 4,
+    "cve_count": 8,
     "ioc_count": 0,
     "merged_count": 0,
-    "unique_cves": [],
+    "unique_cves": [
+      "CVE-2026-125130",
+      "CVE-2026-126500",
+      "CVE-2026-128050",
+      "CVE-2026-128061",
+      "CVE-2026-128062",
+      "CVE-2026-80466",
+      "CVE-2026-88850",
+      "CVE-2026-97631"
+    ],
     "keywords_hit": {
-      "Malware": 1
+      "CVE": 4,
+      "Malware": 2
     }
   },
   "alerts": [
@@ -24,6 +34,164 @@
       "url": "https://cybernews.com/security/preinstalled-android-malware-detections/",
       "source": "CyberNews [RSS]",
       "published": "2026-12-01T15:00:02+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-02T02:01:47.992842+09:00",
+      "type": "single",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-01T16:31:45+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-97631"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-97631",
+          "cvss_score": 9.5,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-120",
+          "description": "EDK2 contains a vulnerability in BIOS where a user may cause “Out-of-bounds\nWrite”, Classic\nBuffer Overflow, and “Incorrect Calculation of Buffer Size” by remote access. Successful exploitation of this vulnerability\ncan lead to arbitrary\ncode execution. It could also impact\nConfidentiality,\nIntegrity,\nand Availability.",
+          "epss_score": 0.01418,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-02T02:01:47.992842+09:00",
+      "type": "single",
+      "title": "Nextgen Healthcare Mirth Connect",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-01T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-128050",
+        "CVE-2026-128061",
+        "CVE-2026-128062"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-128050",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-128061",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-128062",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-02T02:01:47.992842+09:00",
+      "type": "single",
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-01T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-125130",
+        "CVE-2026-126500"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-125130",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-126500",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-02T02:01:47.992842+09:00",
+      "type": "single",
+      "title": "WAGO OS Linux",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-01T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-80466",
+        "CVE-2026-88850"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-80466",
+          "cvss_score": 8.7,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-78 (OS Command Injection)",
+          "description": "A vulnerability in the Web-Based Management (WBM) routing configuration allows a low-privileged remote attacker to inject shell commands into routing parameters. Due to insufficient input validation, these values are stored in a configuration file and later processed by a privileged root helper script.",
+          "epss_score": 0.00763,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-88850",
+          "cvss_score": 7.2,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-862 (Missing Authorization)",
+          "description": "The Web-Based Management (WBM) authorization model does not properly enforce permissions for all PROFIBUS configuration operations. A low-privileged remote attacker can abuse an exposed configuration function to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. This allows unauthorized changes to fieldbus-related configuration and violates the intended privilege boundaries within the management interface.",
+          "epss_score": 0.0075,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-02T02:01:47.992842+09:00",
+      "type": "single",
+      "title": "Suspected Chinese-speaking hackers spy on Android phones in Romania, UAE",
+      "url": "https://therecord.media/android-malware-chinese-speaking-hackers-financial-motvation",
+      "source": "The Record by Recorded Future (위협뉴스) [RSS]",
+      "published": "2026-12-01T16:28:00+00:00",
       "keywords": [
         "Malware"
       ],
