@@ -2,13 +2,13 @@
   "date": "2026-12-01",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 13,
+    "scan_runs": 14,
     "total_articles_max": 1791,
     "matched_articles_max": 184,
-    "new_alerts": 5,
-    "cve_total": 10,
-    "alerts_with_cve": 1,
-    "cve_count": 10,
+    "new_alerts": 6,
+    "cve_total": 11,
+    "alerts_with_cve": 2,
+    "cve_count": 11,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
@@ -21,12 +21,13 @@
       "CVE-2021-36260",
       "CVE-2021-46422",
       "CVE-2022-29013",
-      "CVE-2022-29303"
+      "CVE-2022-29303",
+      "CVE-2026-99362"
     ],
     "keywords_hit": {
       "Malware": 4,
-      "Botnet": 1,
-      "CVE": 1
+      "CVE": 2,
+      "Botnet": 1
     }
   },
   "alerts": [
@@ -157,6 +158,32 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-01T13:01:25.000862+09:00",
+      "type": "single",
+      "title": "Linux Kernel NFS Out-of-Bounds Write Vulnerability (CVE-2026-99362) Advisory",
+      "url": "https://nsfocusglobal.com/linux-kernel-nfs-out-of-bounds-write-vulnerability-cve-2026-99362-advisory/",
+      "source": "NSFOCUS (DDoS/위협연구) [RSS]",
+      "published": "2026-12-01T03:55:24+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-99362"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-99362",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": null,
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnfsd: preflight SEQUENCE replies before accepting a slot\n\nnfsd4_sequence() narrows the reply buffer to the session's cached\nreply limit before it accepts the slot seqid. A client may negotiate\nca_maxresponsesize_cached down to NFSD_MIN_HDR_SEQ_SZ, and\nnfsd4_alloc_slot() then gives every slot a zero-length sl_data[]. A\nCOMPOUND tag can fill that narrowed buffer until it holds the\nSEQUENCE opcode but not the status word that foll",
+          "epss_score": 0.01114,
+          "kev": false
+        }
+      ]
     }
   ]
 }
