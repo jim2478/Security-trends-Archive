@@ -2,16 +2,17 @@
   "date": "2026-12-02",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 6,
-    "total_articles_max": 1771,
-    "matched_articles_max": 166,
-    "new_alerts": 7,
-    "cve_total": 8,
-    "alerts_with_cve": 4,
-    "cve_count": 8,
+    "scan_runs": 7,
+    "total_articles_max": 1791,
+    "matched_articles_max": 176,
+    "new_alerts": 8,
+    "cve_total": 9,
+    "alerts_with_cve": 5,
+    "cve_count": 9,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2020-8166",
       "CVE-2026-125130",
       "CVE-2026-126500",
       "CVE-2026-128050",
@@ -22,7 +23,7 @@
       "CVE-2026-97631"
     ],
     "keywords_hit": {
-      "CVE": 4,
+      "CVE": 5,
       "Malware": 3
     }
   },
@@ -212,6 +213,32 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-02T06:01:23.250785+09:00",
+      "type": "single",
+      "title": "Follow-Up: Incomplete Remediation of CVE-2020-8166 and CSRF Isolation Weaknesses in Ruby on Rails",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/2",
+      "source": "SecLists Full Disclosure (취약점공개)",
+      "published": "2026-12-01T20:58:48+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2020-8166"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2020-8166",
+          "cvss_score": 4.3,
+          "cvss_severity": "MEDIUM",
+          "cwe": "CWE-352 (CSRF)",
+          "description": "A CSRF forgery vulnerability exists in rails < 5.2.5, rails < 6.0.4 that makes it possible for an attacker to, given a global CSRF token such as the one present in the authenticity_token meta tag, forge a per-form CSRF token.",
+          "epss_score": 0.01673,
+          "kev": false
+        }
+      ]
     }
   ]
 }
