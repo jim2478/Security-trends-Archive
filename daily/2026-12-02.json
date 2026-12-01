@@ -2,13 +2,13 @@
   "date": "2026-12-02",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 7,
+    "scan_runs": 8,
     "total_articles_max": 1791,
     "matched_articles_max": 176,
-    "new_alerts": 8,
-    "cve_total": 9,
-    "alerts_with_cve": 5,
-    "cve_count": 9,
+    "new_alerts": 9,
+    "cve_total": 10,
+    "alerts_with_cve": 6,
+    "cve_count": 10,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
@@ -18,12 +18,13 @@
       "CVE-2026-128050",
       "CVE-2026-128061",
       "CVE-2026-128062",
+      "CVE-2026-52222",
       "CVE-2026-80466",
       "CVE-2026-88850",
       "CVE-2026-97631"
     ],
     "keywords_hit": {
-      "CVE": 5,
+      "CVE": 6,
       "Malware": 3
     }
   },
@@ -236,6 +237,32 @@
           "cwe": "CWE-352 (CSRF)",
           "description": "A CSRF forgery vulnerability exists in rails < 5.2.5, rails < 6.0.4 that makes it possible for an attacker to, given a global CSRF token such as the one present in the authenticity_token meta tag, forge a per-form CSRF token.",
           "epss_score": 0.01673,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-02T07:01:23.913417+09:00",
+      "type": "single",
+      "title": "miniBB 3.7.2 `banreason` Cross-Site Scripting Vulnerability",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/11",
+      "source": "SecLists Full Disclosure (취약점공개)",
+      "published": "2026-12-01T21:02:33+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-52222"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-52222",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
           "kev": false
         }
       ]
