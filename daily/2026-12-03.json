@@ -2,10 +2,10 @@
   "date": "2026-12-03",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 8,
+    "scan_runs": 9,
     "total_articles_max": 1791,
     "matched_articles_max": 178,
-    "new_alerts": 5,
+    "new_alerts": 6,
     "cve_total": 2,
     "alerts_with_cve": 2,
     "cve_count": 2,
@@ -16,8 +16,8 @@
       "CVE-2026-137285"
     ],
     "keywords_hit": {
+      "Malware": 3,
       "CVE": 2,
-      "Malware": 2,
       "DDoS": 1
     }
   },
@@ -109,6 +109,20 @@
       "url": "https://cybernews.com/security/microsoft-store-trojanized-apps-malware-2fa-ai/",
       "source": "CyberNews [RSS]",
       "published": "2026-12-02T14:00:18+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-03T08:01:13.310678+09:00",
+      "type": "single",
+      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+      "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+      "source": "Dark Reading (보안뉴스 종합) [RSS]",
+      "published": "2026-12-02T21:57:23+00:00",
       "keywords": [
         "Malware"
       ],
