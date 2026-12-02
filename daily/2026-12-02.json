@@ -2,10 +2,10 @@
   "date": "2026-12-02",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 19,
+    "scan_runs": 20,
     "total_articles_max": 1791,
     "matched_articles_max": 176,
-    "new_alerts": 11,
+    "new_alerts": 12,
     "cve_total": 10,
     "alerts_with_cve": 6,
     "cve_count": 10,
@@ -25,7 +25,7 @@
     ],
     "keywords_hit": {
       "CVE": 6,
-      "Malware": 5,
+      "Malware": 6,
       "Botnet": 1
     }
   },
@@ -291,6 +291,20 @@
       "published": "2026-12-02T08:15:45+00:00",
       "keywords": [
         "Botnet",
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-02T19:01:13.610962+09:00",
+      "type": "single",
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-02T09:26:17+00:00",
+      "keywords": [
         "Malware"
       ],
       "ioc_raw_text": "",
