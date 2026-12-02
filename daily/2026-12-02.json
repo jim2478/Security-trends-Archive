@@ -2,10 +2,10 @@
   "date": "2026-12-02",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 23,
+    "scan_runs": 24,
     "total_articles_max": 1791,
     "matched_articles_max": 176,
-    "new_alerts": 13,
+    "new_alerts": 17,
     "cve_total": 10,
     "alerts_with_cve": 6,
     "cve_count": 10,
@@ -24,8 +24,8 @@
       "CVE-2026-97631"
     ],
     "keywords_hit": {
-      "Malware": 7,
-      "CVE": 6,
+      "Malware": 10,
+      "CVE": 7,
       "Botnet": 1
     }
   },
@@ -318,6 +318,62 @@
       "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
       "source": "SecurityWeek (보안뉴스 종합) [RSS]",
       "published": "2026-12-02T11:50:57+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-02T23:01:28.584811+09:00",
+      "type": "single",
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+      "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
+      "published": "2026-12-02T13:05:42+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-02T23:01:28.584811+09:00",
+      "type": "single",
+      "title": "Novee infrastructure pentesting maps whether an attacker can reach your crown jewels",
+      "url": "https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-02T13:00:23+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-02T23:01:28.584811+09:00",
+      "type": "single",
+      "title": "TZRat Bypasses Android Protections to Spy on Users",
+      "url": "https://securityaffairs.com/204523/malware/tzrat-bypasses-android-protections-to-spy-on-users.html",
+      "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
+      "published": "2026-12-02T12:48:31+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-02T23:01:28.584811+09:00",
+      "type": "single",
+      "title": "WhatsApp will block vulnerable iPhones unless you update iOS",
+      "url": "https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios",
+      "source": "Malwarebytes Labs (악성코드/스캠) [RSS]",
+      "published": "2026-12-02T13:06:44+00:00",
       "keywords": [
         "Malware"
       ],
