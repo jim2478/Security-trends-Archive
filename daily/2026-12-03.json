@@ -2,20 +2,23 @@
   "date": "2026-12-03",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 1,
+    "scan_runs": 2,
     "total_articles_max": 1791,
-    "matched_articles_max": 174,
-    "new_alerts": 1,
-    "cve_total": 1,
-    "alerts_with_cve": 1,
-    "cve_count": 1,
-    "ioc_count": 0,
+    "matched_articles_max": 178,
+    "new_alerts": 5,
+    "cve_total": 2,
+    "alerts_with_cve": 2,
+    "cve_count": 2,
+    "ioc_count": 9,
     "merged_count": 0,
     "unique_cves": [
-      "CVE-2026-124827"
+      "CVE-2026-124827",
+      "CVE-2026-137285"
     ],
     "keywords_hit": {
-      "CVE": 1
+      "CVE": 2,
+      "Malware": 2,
+      "DDoS": 1
     }
   },
   "alerts": [
@@ -44,6 +47,74 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-03T01:01:31.027771+09:00",
+      "type": "single",
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-02T14:57:04+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-137285"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-137285",
+          "cvss_score": 10.0,
+          "cvss_severity": "CRITICAL",
+          "cwe": null,
+          "description": "Hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated attacker with network access to log in to the appliance over SSH. Successful exploitation could allow an attacker to gain full administrative control of the affected appliance.",
+          "epss_score": 0.00607,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-03T01:01:31.027771+09:00",
+      "type": "single",
+      "title": "DevGating PyPI Malware Hides Until it Reaches Developers",
+      "url": "https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/",
+      "source": "Infosecurity Magazine (보안뉴스) [RSS]",
+      "published": "2026-12-02T16:00:00+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-03T01:01:31.027771+09:00",
+      "type": "single",
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+      "source": "Palo Alto Unit42 (위협리서치) [RSS]",
+      "published": "2026-12-02T15:00:42+00:00",
+      "keywords": [
+        "DDoS"
+      ],
+      "ioc_raw_text": "[Domain] manybot[.]io\n[Domain] openrouter[.]ai\n[Domain] autorun[.]inf\n[SHA256] 5138f443dfd519c77adcfc1f86821cd1821a558e3e2c5a09b9cc6aab84639657\n[SHA256] 7eb8b6b1b5934a5f1011320c27a25e30d69c76a8a338a42b74eeccb04080e06e\n[SHA256] bfaa12c5196123fd159b631a08fb126b55cdd1a8236fe6d19f5c66530360367d\n[SHA256] cee0bc699073dbcf97b68e05110a29503b844748bcd2492cbae0f6882a3775e0\n[SHA256] e7c63a717539e2c78a1600dbb69ce0c48d9707832c8a747e9d211a6a711b1cd9\n[SHA256] fb9abe6285fc0152b35673b36a5fbf1893bf8592fac7e352357ab4bdeccd67f1",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-03T01:01:31.027771+09:00",
+      "type": "single",
+      "title": "Microsoft Store has a blind spot for backdoored apps, delivering malware",
+      "url": "https://cybernews.com/security/microsoft-store-trojanized-apps-malware-2fa-ai/",
+      "source": "CyberNews [RSS]",
+      "published": "2026-12-02T14:00:18+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
