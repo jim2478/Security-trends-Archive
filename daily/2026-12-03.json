@@ -2,10 +2,10 @@
   "date": "2026-12-03",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 16,
+    "scan_runs": 17,
     "total_articles_max": 1791,
     "matched_articles_max": 180,
-    "new_alerts": 8,
+    "new_alerts": 9,
     "cve_total": 14,
     "alerts_with_cve": 4,
     "cve_count": 14,
@@ -29,7 +29,7 @@
     "keywords_hit": {
       "CVE": 4,
       "Malware": 3,
-      "DDoS": 1
+      "DDoS": 2
     }
   },
   "alerts": [
@@ -238,6 +238,20 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-03T16:01:19.055312+09:00",
+      "type": "single",
+      "title": "후이즈, AI 기반 공격표면관리 서비스 ‘후이즈 ASM’ 출시",
+      "url": "https://www.donga.com/news/Economy/article/all/20261203/135137761/1",
+      "source": "동아일보 (경제) [RSS]",
+      "published": "2026-12-03T06:27:00+00:00",
+      "keywords": [
+        "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
