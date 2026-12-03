@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-04",
+  "tz": "Asia/Seoul",
+  "stats": {
+    "scan_runs": 1,
+    "total_articles_max": 1781,
+    "matched_articles_max": 177,
+    "new_alerts": 3,
+    "cve_total": 5,
+    "alerts_with_cve": 2,
+    "cve_count": 5,
+    "ioc_count": 0,
+    "merged_count": 0,
+    "unique_cves": [
+      "CVE-2023-42793",
+      "CVE-2024-27198",
+      "CVE-2026-136858",
+      "CVE-2026-63077",
+      "CVE-2026-85259"
+    ],
+    "keywords_hit": {
+      "CVE": 2,
+      "Malware": 1
+    }
+  },
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-04T00:01:40.854593+09:00",
+      "type": "single",
+      "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+      "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-03T14:44:24+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-136858",
+        "CVE-2026-63077",
+        "CVE-2023-42793",
+        "CVE-2024-27198"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-136858",
+          "cvss_score": 9.1,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-639",
+          "description": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+          "epss_score": 0.0154,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-63077",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-502 (Deserialization)",
+          "description": "In JetBrains TeamCity before 2026.1.3, 2025.11.7 unauthenticated remote code execution was possible via the agent polling protocol",
+          "epss_score": 0.93936,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2023-42793",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-288",
+          "description": "In JetBrains TeamCity before 2023.05.4 authentication bypass leading to RCE on TeamCity Server was possible",
+          "epss_score": 0.99987,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2024-27198",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-288",
+          "description": "In JetBrains TeamCity before 2023.11.4 authentication bypass allowing to perform admin actions was possible",
+          "epss_score": 0.99954,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-04T00:01:40.854593+09:00",
+      "type": "single",
+      "title": "CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions",
+      "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+      "source": "StepSecurity (CI/CD 보안) [RSS]",
+      "published": "2026-12-03T14:43:05+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-85259"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-85259",
+          "cvss_score": 10.0,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-78 (OS Command Injection)",
+          "description": "A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior to 2026-05-12 on GitHub Actions allows an unauthenticated remote attacker to execute arbitrary commands or read sensitive files using crafted GitHub issue inputs.",
+          "epss_score": 0.00868,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-04T00:01:40.854593+09:00",
+      "type": "single",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-03T14:13:09+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    }
+  ]
+}
