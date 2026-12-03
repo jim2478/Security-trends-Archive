@@ -2,13 +2,13 @@
   "date": "2026-12-04",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 7,
+    "scan_runs": 8,
     "total_articles_max": 1791,
     "matched_articles_max": 177,
-    "new_alerts": 6,
-    "cve_total": 6,
-    "alerts_with_cve": 3,
-    "cve_count": 6,
+    "new_alerts": 7,
+    "cve_total": 7,
+    "alerts_with_cve": 4,
+    "cve_count": 7,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
@@ -16,11 +16,12 @@
       "CVE-2024-27198",
       "CVE-2026-136858",
       "CVE-2026-137330",
+      "CVE-2026-139281",
       "CVE-2026-63077",
       "CVE-2026-85259"
     ],
     "keywords_hit": {
-      "CVE": 3,
+      "CVE": 4,
       "Malware": 3
     }
   },
@@ -174,6 +175,32 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-04T07:01:16.458938+09:00",
+      "type": "single",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-03T18:23:43+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-139281"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-139281",
+          "cvss_score": 9.1,
+          "cvss_severity": "CRITICAL",
+          "cwe": null,
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset\n\nfind_prev_fhdr() returns the offset of the Next Header field before an\nIPv6 Fragment header through an int pointer, but stores the offset in a\nu8 local.  An extension header chain can put this field beyond byte 255,\ncausing the offset to wrap before it is saved in the fragment queue.\n\nReassembly later uses the wrapped value to update the preceding Next\nHeader field.",
+          "epss_score": 0.01045,
+          "kev": false
+        }
+      ]
     }
   ]
 }
