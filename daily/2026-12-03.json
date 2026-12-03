@@ -2,13 +2,13 @@
   "date": "2026-12-03",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 14,
+    "scan_runs": 15,
     "total_articles_max": 1791,
-    "matched_articles_max": 179,
-    "new_alerts": 7,
-    "cve_total": 13,
-    "alerts_with_cve": 3,
-    "cve_count": 13,
+    "matched_articles_max": 180,
+    "new_alerts": 8,
+    "cve_total": 14,
+    "alerts_with_cve": 4,
+    "cve_count": 14,
     "ioc_count": 9,
     "merged_count": 0,
     "unique_cves": [
@@ -27,8 +27,8 @@
       "CVE-2026-95692"
     ],
     "keywords_hit": {
+      "CVE": 4,
       "Malware": 3,
-      "CVE": 3,
       "DDoS": 1
     }
   },
@@ -209,6 +209,32 @@
           "cwe": "CWE-125 (Out-of-bounds Read)",
           "description": "Issue summary: Setting an AES-GCM-SIV IV shorter than the expected nonce\nlength via EVP_CipherInit_ex() may trigger a heap out-of-bounds read.\nSupplying a longer IV is silently truncated instead of rejected.\n\nImpact summary: An application passing a caller-supplied IV of the wrong\nlength may crash or read beyond its buffer. Because trailing IV bytes are\nignored, an attacker who knows one message and tag may forge messages under a\ndifferent IV.\n\nCWE: CWE-125: Out-of-bounds Read\n\nDescription: AES-",
           "epss_score": 0.00449,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-03T14:01:12.066914+09:00",
+      "type": "single",
+      "title": "HPE 네트워크 관리 장비에 고정 자격증명…CVSS 10점 취약점 2건 패치",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209927",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-03T13:34:49+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-137285"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-137285",
+          "cvss_score": 10.0,
+          "cvss_severity": "CRITICAL",
+          "cwe": null,
+          "description": "Hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated attacker with network access to log in to the appliance over SSH. Successful exploitation could allow an attacker to gain full administrative control of the affected appliance.",
+          "epss_score": 0.00607,
           "kev": false
         }
       ]
