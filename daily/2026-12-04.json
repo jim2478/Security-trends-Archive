@@ -2,10 +2,10 @@
   "date": "2026-12-04",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 3,
+    "scan_runs": 4,
     "total_articles_max": 1791,
     "matched_articles_max": 177,
-    "new_alerts": 4,
+    "new_alerts": 6,
     "cve_total": 6,
     "alerts_with_cve": 3,
     "cve_count": 6,
@@ -21,7 +21,7 @@
     ],
     "keywords_hit": {
       "CVE": 3,
-      "Malware": 1
+      "Malware": 3
     }
   },
   "alerts": [
@@ -146,6 +146,34 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-04T03:01:29.125296+09:00",
+      "type": "single",
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-03T17:24:41+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-04T03:01:29.125296+09:00",
+      "type": "single",
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-03T17:04:49+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
