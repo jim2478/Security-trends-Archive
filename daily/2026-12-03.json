@@ -2,13 +2,13 @@
   "date": "2026-12-03",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 19,
+    "scan_runs": 20,
     "total_articles_max": 1791,
     "matched_articles_max": 180,
-    "new_alerts": 10,
-    "cve_total": 15,
-    "alerts_with_cve": 5,
-    "cve_count": 15,
+    "new_alerts": 13,
+    "cve_total": 16,
+    "alerts_with_cve": 6,
+    "cve_count": 16,
     "ioc_count": 9,
     "merged_count": 0,
     "unique_cves": [
@@ -22,15 +22,16 @@
       "CVE-2026-124827",
       "CVE-2026-136858",
       "CVE-2026-137285",
+      "CVE-2026-137330",
       "CVE-2026-84786",
       "CVE-2026-88823",
       "CVE-2026-95691",
       "CVE-2026-95692"
     ],
     "keywords_hit": {
-      "CVE": 5,
-      "Malware": 3,
-      "DDoS": 2
+      "CVE": 6,
+      "Malware": 4,
+      "DDoS": 3
     }
   },
   "alerts": [
@@ -279,6 +280,60 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-03T19:01:36.056430+09:00",
+      "type": "single",
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-03T09:33:45+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-137330"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-137330",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-502 (Deserialization)",
+          "description": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.",
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-03T19:01:36.056430+09:00",
+      "type": "single",
+      "title": "Update Your iPhone Now: WhatsApp Will Log Out Vulnerable Users",
+      "url": "https://securityaffairs.com/204574/uncategorized/update-your-iphone-now-whatsapp-will-log-out-vulnerable-users.html",
+      "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
+      "published": "2026-12-03T09:25:34+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-03T19:01:36.056430+09:00",
+      "type": "single",
+      "title": "AI로 보안위협 탐지한다…후이즈, ‘공격표면관리’ 서비스 출시",
+      "url": "https://www.joongang.co.kr/article/25484420",
+      "source": "중앙일보 (경제) [RSS]",
+      "published": "2026-12-03T09:20:00+00:00",
+      "keywords": [
+        "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
