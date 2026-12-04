@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-05",
+  "tz": "Asia/Seoul",
+  "stats": {
+    "scan_runs": 1,
+    "total_articles_max": 1771,
+    "matched_articles_max": 167,
+    "new_alerts": 2,
+    "cve_total": 1,
+    "alerts_with_cve": 1,
+    "cve_count": 1,
+    "ioc_count": 0,
+    "merged_count": 0,
+    "unique_cves": [
+      "CVE-2026-61500"
+    ],
+    "keywords_hit": {
+      "CVE": 1,
+      "Malware": 1
+    }
+  },
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-05T00:01:22.294924+09:00",
+      "type": "single",
+      "title": "Horizon3’s Mythos Discovery Becomes First Publicly Known Project Glasswing Vulnerability Added to CISA’s KEV Catalog",
+      "url": "https://horizon3.ai/news/press-release/horizon3s-mythos-discovery-becomes-first-publicly-known-project-glasswing-vulnerability-added-to-cisas-kev-catalog/",
+      "source": "Horizon3.ai (공격시뮬레이션) [RSS]",
+      "published": "2026-12-04T14:01:25+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-61500"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-61500",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-338",
+          "description": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.",
+          "epss_score": 0.5532,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-05T00:01:22.294924+09:00",
+      "type": "single",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
+      "published": "2026-12-04T14:15:23+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    }
+  ]
+}
