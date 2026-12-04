@@ -2,13 +2,13 @@
   "date": "2026-12-04",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 14,
+    "scan_runs": 15,
     "total_articles_max": 1791,
     "matched_articles_max": 177,
-    "new_alerts": 7,
-    "cve_total": 7,
-    "alerts_with_cve": 4,
-    "cve_count": 7,
+    "new_alerts": 8,
+    "cve_total": 8,
+    "alerts_with_cve": 5,
+    "cve_count": 8,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
@@ -18,10 +18,11 @@
       "CVE-2026-137330",
       "CVE-2026-139281",
       "CVE-2026-63077",
-      "CVE-2026-85259"
+      "CVE-2026-85259",
+      "CVE-2026-87887"
     ],
     "keywords_hit": {
-      "CVE": 4,
+      "CVE": 5,
       "Malware": 3
     }
   },
@@ -199,6 +200,32 @@
           "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset\n\nfind_prev_fhdr() returns the offset of the Next Header field before an\nIPv6 Fragment header through an int pointer, but stores the offset in a\nu8 local.  An extension header chain can put this field beyond byte 255,\ncausing the offset to wrap before it is saved in the fragment queue.\n\nReassembly later uses the wrapped value to update the preceding Next\nHeader field.",
           "epss_score": 0.01045,
           "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-04T14:01:20.992504+09:00",
+      "type": "single",
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-04T04:19:14+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-87887"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-87887",
+          "cvss_score": 7.5,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-863",
+          "description": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
+          "epss_score": null,
+          "kev": true
         }
       ]
     }
