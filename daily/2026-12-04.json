@@ -2,13 +2,13 @@
   "date": "2026-12-04",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 20,
+    "scan_runs": 21,
     "total_articles_max": 1791,
     "matched_articles_max": 177,
-    "new_alerts": 8,
-    "cve_total": 8,
-    "alerts_with_cve": 5,
-    "cve_count": 8,
+    "new_alerts": 10,
+    "cve_total": 9,
+    "alerts_with_cve": 6,
+    "cve_count": 9,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
@@ -22,7 +22,7 @@
       "CVE-2026-87887"
     ],
     "keywords_hit": {
-      "CVE": 5,
+      "CVE": 7,
       "Malware": 3
     }
   },
@@ -228,6 +228,46 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-04T20:01:19.137278+09:00",
+      "type": "single",
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "source": "SecurityWeek (보안뉴스 종합) [RSS]",
+      "published": "2026-12-04T10:51:24+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-136858"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-136858",
+          "cvss_score": 9.1,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-639",
+          "description": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+          "epss_score": 0.0154,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-04T20:01:19.137278+09:00",
+      "type": "single",
+      "title": "ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program",
+      "url": "https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/",
+      "source": "Infosecurity Magazine (보안뉴스) [RSS]",
+      "published": "2026-12-04T10:10:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
