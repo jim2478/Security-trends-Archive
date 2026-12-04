@@ -2,8 +2,8 @@
   "date": "2026-12-05",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 1,
-    "total_articles_max": 1771,
+    "scan_runs": 2,
+    "total_articles_max": 1781,
     "matched_articles_max": 167,
     "new_alerts": 2,
     "cve_total": 1,
