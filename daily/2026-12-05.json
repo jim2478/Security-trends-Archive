@@ -2,21 +2,22 @@
   "date": "2026-12-05",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 12,
+    "scan_runs": 13,
     "total_articles_max": 1791,
     "matched_articles_max": 169,
-    "new_alerts": 4,
-    "cve_total": 2,
-    "alerts_with_cve": 2,
-    "cve_count": 2,
+    "new_alerts": 5,
+    "cve_total": 3,
+    "alerts_with_cve": 3,
+    "cve_count": 3,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2026-114938",
-      "CVE-2026-61500"
+      "CVE-2026-61500",
+      "CVE-2026-87887"
     ],
     "keywords_hit": {
-      "CVE": 2,
+      "CVE": 3,
       "Malware": 2
     }
   },
@@ -100,6 +101,32 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-05T12:01:10.050079+09:00",
+      "type": "single",
+      "title": "아크로니스 백업 플러그인 취약점 실제 해킹에 악용…버전 1.9.4도 점검 대상",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209974",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-05T11:24:15+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-87887"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-87887",
+          "cvss_score": 7.5,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-863",
+          "description": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
+          "epss_score": 0.01841,
+          "kev": true
+        }
+      ]
     }
   ]
 }
