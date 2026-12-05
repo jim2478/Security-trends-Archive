@@ -2,23 +2,24 @@
   "date": "2026-12-05",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 21,
+    "scan_runs": 22,
     "total_articles_max": 1791,
     "matched_articles_max": 169,
-    "new_alerts": 6,
-    "cve_total": 4,
-    "alerts_with_cve": 4,
-    "cve_count": 4,
+    "new_alerts": 7,
+    "cve_total": 5,
+    "alerts_with_cve": 5,
+    "cve_count": 5,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2026-114938",
+      "CVE-2026-58072",
       "CVE-2026-61500",
       "CVE-2026-80325",
       "CVE-2026-87887"
     ],
     "keywords_hit": {
-      "CVE": 4,
+      "CVE": 5,
       "Malware": 2
     }
   },
@@ -152,6 +153,32 @@
           "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
           "epss_score": 0.00697,
           "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-05T21:01:13.171379+09:00",
+      "type": "single",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-05T11:04:59+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-58072"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-58072",
+          "cvss_score": 9.0,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-22 (Path Traversal)",
+          "description": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
+          "epss_score": 0.00474,
+          "kev": false
         }
       ]
     }
