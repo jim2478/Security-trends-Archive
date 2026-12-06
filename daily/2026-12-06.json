@@ -2,17 +2,75 @@
   "date": "2026-12-06",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 11,
+    "scan_runs": 12,
     "total_articles_max": 1781,
     "matched_articles_max": 166,
-    "new_alerts": 0,
-    "cve_total": 0,
-    "alerts_with_cve": 0,
-    "cve_count": 0,
+    "new_alerts": 2,
+    "cve_total": 2,
+    "alerts_with_cve": 2,
+    "cve_count": 2,
     "ioc_count": 0,
     "merged_count": 0,
-    "unique_cves": [],
-    "keywords_hit": {}
+    "unique_cves": [
+      "CVE-2026-139281",
+      "CVE-2026-139934"
+    ],
+    "keywords_hit": {
+      "CVE": 2
+    }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-06T11:01:15.102910+09:00",
+      "type": "single",
+      "title": "리눅스 방화벽이 다른 포트로 오인…IPv6 접근 제한 우회 결함 패치",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210000",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-06T10:57:01+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-139281"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-139281",
+          "cvss_score": 9.1,
+          "cvss_severity": "CRITICAL",
+          "cwe": null,
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset\n\nfind_prev_fhdr() returns the offset of the Next Header field before an\nIPv6 Fragment header through an int pointer, but stores the offset in a\nu8 local.  An extension header chain can put this field beyond byte 255,\ncausing the offset to wrap before it is saved in the fragment queue.\n\nReassembly later uses the wrapped value to update the preceding Next\nHeader field.",
+          "epss_score": 0.01714,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-06T11:01:15.102910+09:00",
+      "type": "single",
+      "title": "애저 API 관리 결함, 노르웨이 에너지 기업 공격에 악용…노출된 비밀키 교체해야",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209997",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-06T10:40:04+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-139934"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-139934",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-863",
+          "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+          "epss_score": 0.01499,
+          "kev": true
+        }
+      ]
+    }
+  ]
 }
