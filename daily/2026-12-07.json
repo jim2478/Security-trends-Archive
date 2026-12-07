@@ -2,13 +2,13 @@
   "date": "2026-12-07",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 21,
+    "scan_runs": 22,
     "total_articles_max": 1781,
     "matched_articles_max": 168,
-    "new_alerts": 7,
-    "cve_total": 5,
-    "alerts_with_cve": 4,
-    "cve_count": 5,
+    "new_alerts": 8,
+    "cve_total": 6,
+    "alerts_with_cve": 5,
+    "cve_count": 6,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
@@ -18,7 +18,7 @@
       "CVE-2026-145693"
     ],
     "keywords_hit": {
-      "CVE": 4,
+      "CVE": 5,
       "Malware": 2,
       "DDoS": 1
     }
@@ -179,6 +179,32 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-07T21:01:16.030150+09:00",
+      "type": "single",
+      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+      "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+      "source": "SecurityWeek (보안뉴스 종합) [RSS]",
+      "published": "2026-12-07T11:03:36+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-139934"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-139934",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-863",
+          "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+          "epss_score": 0.02827,
+          "kev": true
+        }
+      ]
     }
   ]
 }
