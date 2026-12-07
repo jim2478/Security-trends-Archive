@@ -2,17 +2,34 @@
   "date": "2026-12-07",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 9,
+    "scan_runs": 10,
     "total_articles_max": 1781,
-    "matched_articles_max": 166,
-    "new_alerts": 0,
+    "matched_articles_max": 167,
+    "new_alerts": 1,
     "cve_total": 0,
     "alerts_with_cve": 0,
     "cve_count": 0,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [],
-    "keywords_hit": {}
+    "keywords_hit": {
+      "DDoS": 1
+    }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-07T09:01:01.366034+09:00",
+      "type": "single",
+      "title": "[이혁중 CISO 칼럼] 클라우드와 CDN으로 이동하는 AI시대의 보안전선",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210013",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-07T08:12:49+00:00",
+      "keywords": [
+        "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    }
+  ]
 }
