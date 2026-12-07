@@ -2,23 +2,25 @@
   "date": "2026-12-07",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 19,
+    "scan_runs": 20,
     "total_articles_max": 1781,
     "matched_articles_max": 168,
-    "new_alerts": 4,
-    "cve_total": 2,
-    "alerts_with_cve": 2,
-    "cve_count": 2,
+    "new_alerts": 7,
+    "cve_total": 5,
+    "alerts_with_cve": 4,
+    "cve_count": 5,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2026-124827",
       "CVE-2026-129817",
+      "CVE-2026-139934",
       "CVE-2026-145693"
     ],
     "keywords_hit": {
-      "CVE": 2,
-      "DDoS": 1,
-      "Malware": 1
+      "CVE": 4,
+      "Malware": 2,
+      "DDoS": 1
     }
   },
   "alerts": [
@@ -101,6 +103,82 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-07T19:01:37.549684+09:00",
+      "type": "single",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
+      "published": "2026-12-07T09:34:17+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-139934",
+        "CVE-2026-145693"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-139934",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-863",
+          "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+          "epss_score": 0.02827,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-145693",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-07T19:01:37.549684+09:00",
+      "type": "single",
+      "title": "Django Arbitrary File Write Vulnerability (CVE-2026-124827) Advisory",
+      "url": "https://nsfocusglobal.com/django-arbitrary-file-write-vulnerability-cve-2026-124827-advisory/",
+      "source": "NSFOCUS (DDoS/위협연구) [RSS]",
+      "published": "2026-12-07T09:32:15+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-124827"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-124827",
+          "cvss_score": 8.7,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-73",
+          "description": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20.\n`django.contrib.gis.db.models.RasterField` allows the creation of files at attacker-controlled locations via the `name` parameter of a data definition. Depending on the raster driver, this could enable remote code execution.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Mohammed Fathy for reporting this issue.",
+          "epss_score": 0.03353,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-07T19:01:37.549684+09:00",
+      "type": "single",
+      "title": "How a Multi-Brand Retail Organization Uses Interactive Malware Analysis to Support Cybersecurity Operations",
+      "url": "https://any.run/cybersecurity-blog/retail-group-success-story/",
+      "source": "ANY.RUN (악성코드샌드박스분석) [RSS]",
+      "published": "2026-12-07T09:53:05+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
