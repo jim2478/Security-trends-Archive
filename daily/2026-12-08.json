@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-08",
+  "tz": "Asia/Seoul",
+  "stats": {
+    "scan_runs": 1,
+    "total_articles_max": 1771,
+    "matched_articles_max": 162,
+    "new_alerts": 2,
+    "cve_total": 3,
+    "alerts_with_cve": 1,
+    "cve_count": 3,
+    "ioc_count": 0,
+    "merged_count": 0,
+    "unique_cves": [
+      "CVE-2026-145693",
+      "CVE-2026-4289",
+      "CVE-2026-42897"
+    ],
+    "keywords_hit": {
+      "CVE": 1,
+      "DDoS": 1
+    }
+  },
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-08T00:01:45.294031+09:00",
+      "type": "single",
+      "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-07T14:40:49+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-145693",
+        "CVE-2026-42897",
+        "CVE-2026-4289"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-145693",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-42897",
+          "cvss_score": 8.1,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-79 (XSS)",
+          "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+          "epss_score": 0.57963,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-4289",
+          "cvss_score": 5.5,
+          "cvss_severity": "MEDIUM",
+          "cwe": "CWE-74",
+          "description": "A security vulnerability has been detected in Tiandy Easy7 Integrated Management Platform up to 7.17.0. This affects an unknown function of the file /rest/preSetTemplate/getRecByTemplateId. The manipulation of the argument ID leads to sql injection. The attack may be initiated remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+          "epss_score": 0.00295,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-08T00:01:45.294031+09:00",
+      "type": "single",
+      "title": "Ransom DDOS Attack: What to Do in 72 Hours",
+      "url": "https://www.ddosinfo.com/ddos-protection/ransom-ddos-attack-what-to-do/",
+      "source": "DDoS Info [RSS]",
+      "published": "2026-12-07T10:00:47+00:00",
+      "keywords": [
+        "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    }
+  ]
+}
