@@ -2,10 +2,10 @@
   "date": "2026-12-08",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 8,
+    "scan_runs": 9,
     "total_articles_max": 1781,
     "matched_articles_max": 164,
-    "new_alerts": 4,
+    "new_alerts": 5,
     "cve_total": 4,
     "alerts_with_cve": 2,
     "cve_count": 4,
@@ -19,8 +19,8 @@
     ],
     "keywords_hit": {
       "CVE": 2,
-      "DDoS": 1,
-      "Malware": 1
+      "Malware": 2,
+      "DDoS": 1
     }
   },
   "alerts": [
@@ -117,6 +117,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
       "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
       "published": "2026-12-07T15:00:10+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-08T08:01:09.586634+09:00",
+      "type": "single",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
+      "published": "2026-12-07T22:32:02+00:00",
       "keywords": [
         "Malware"
       ],
