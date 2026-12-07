@@ -2,23 +2,25 @@
   "date": "2026-12-08",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 1,
-    "total_articles_max": 1771,
-    "matched_articles_max": 162,
-    "new_alerts": 2,
-    "cve_total": 3,
-    "alerts_with_cve": 1,
-    "cve_count": 3,
+    "scan_runs": 2,
+    "total_articles_max": 1781,
+    "matched_articles_max": 164,
+    "new_alerts": 4,
+    "cve_total": 4,
+    "alerts_with_cve": 2,
+    "cve_count": 4,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2026-136858",
       "CVE-2026-145693",
       "CVE-2026-4289",
       "CVE-2026-42897"
     ],
     "keywords_hit": {
-      "CVE": 1,
-      "DDoS": 1
+      "CVE": 2,
+      "DDoS": 1,
+      "Malware": 1
     }
   },
   "alerts": [
@@ -77,6 +79,46 @@
       "published": "2026-12-07T10:00:47+00:00",
       "keywords": [
         "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-08T01:01:29.195932+09:00",
+      "type": "single",
+      "title": "젯브레인즈 팀시티 인증 우회 결함 실제 악용 보고…소프트웨어 빌드 환경 점검 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210055",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-08T00:36:37+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-136858"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-136858",
+          "cvss_score": 9.1,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-639",
+          "description": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+          "epss_score": 0.01662,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-08T01:01:29.195932+09:00",
+      "type": "single",
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
+      "published": "2026-12-07T15:00:10+00:00",
+      "keywords": [
+        "Malware"
       ],
       "ioc_raw_text": "",
       "cve_ids": [],
