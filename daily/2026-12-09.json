@@ -2,10 +2,10 @@
   "date": "2026-12-09",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 1,
+    "scan_runs": 2,
     "total_articles_max": 1781,
     "matched_articles_max": 163,
-    "new_alerts": 1,
+    "new_alerts": 3,
     "cve_total": 0,
     "alerts_with_cve": 0,
     "cve_count": 0,
@@ -13,7 +13,9 @@
     "merged_count": 0,
     "unique_cves": [],
     "keywords_hit": {
-      "CVE": 1
+      "CVE": 1,
+      "Botnet": 1,
+      "Malware": 1
     }
   },
   "alerts": [
@@ -26,6 +28,34 @@
       "published": "2026-12-08T14:30:03+00:00",
       "keywords": [
         "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-09T01:01:19.685430+09:00",
+      "type": "single",
+      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+      "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "source": "Dark Reading (보안뉴스 종합) [RSS]",
+      "published": "2026-12-08T15:35:21+00:00",
+      "keywords": [
+        "Botnet"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-09T01:01:19.685430+09:00",
+      "type": "single",
+      "title": "LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions",
+      "url": "https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/",
+      "source": "Infosecurity Magazine (보안뉴스) [RSS]",
+      "published": "2026-12-08T15:30:00+00:00",
+      "keywords": [
+        "Malware"
       ],
       "ioc_raw_text": "",
       "cve_ids": [],
