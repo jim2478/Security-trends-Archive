@@ -2,23 +2,24 @@
   "date": "2026-12-08",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 16,
+    "scan_runs": 17,
     "total_articles_max": 1781,
     "matched_articles_max": 164,
-    "new_alerts": 6,
-    "cve_total": 4,
-    "alerts_with_cve": 2,
-    "cve_count": 4,
+    "new_alerts": 7,
+    "cve_total": 5,
+    "alerts_with_cve": 3,
+    "cve_count": 5,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2026-136858",
       "CVE-2026-145693",
       "CVE-2026-4289",
-      "CVE-2026-42897"
+      "CVE-2026-42897",
+      "CVE-2026-74580"
     ],
     "keywords_hit": {
-      "CVE": 2,
+      "CVE": 3,
       "Malware": 2,
       "DDoS": 2
     }
@@ -151,6 +152,32 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-08T16:01:19.635889+09:00",
+      "type": "single",
+      "title": "AI agents escape significantly less once you close the door",
+      "url": "https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-08T06:00:35+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-74580"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-74580",
+          "cvss_score": 8.8,
+          "cvss_severity": "HIGH",
+          "cwe": null,
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nvhost: reset the vring metadata cache on vring reconfiguration\n\nvq->meta_iotlb[] caches the vhost_iotlb_map that backs each vring\nmetadata region, and iotlb_access_ok() returns early on a cache hit,\ntaking the hit as proof that the region has already been validated:\n\n\tif (vhost_vq_meta_fetch(vq, addr, len, type))\n\t\treturn true;\n\nThe cache is reset on VHOST_IOTLB_UPDATE and VHOST_IOTLB_INVALIDATE, on\ndevice IOTLB (re)initialisat",
+          "epss_score": 0.00495,
+          "kev": false
+        }
+      ]
     }
   ]
 }
