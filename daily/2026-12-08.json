@@ -2,10 +2,10 @@
   "date": "2026-12-08",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 15,
+    "scan_runs": 16,
     "total_articles_max": 1781,
     "matched_articles_max": 164,
-    "new_alerts": 5,
+    "new_alerts": 6,
     "cve_total": 4,
     "alerts_with_cve": 2,
     "cve_count": 4,
@@ -20,7 +20,7 @@
     "keywords_hit": {
       "CVE": 2,
       "Malware": 2,
-      "DDoS": 1
+      "DDoS": 2
     }
   },
   "alerts": [
@@ -133,6 +133,20 @@
       "published": "2026-12-07T22:32:02+00:00",
       "keywords": [
         "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-08T15:01:07.862056+09:00",
+      "type": "single",
+      "title": "육상 업무망 뚫고 운항 중인 선박 멈춘다...싸이터, 2027 해양 사이버 위협 백서 발간",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210065",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-08T14:04:10+00:00",
+      "keywords": [
+        "DDoS"
       ],
       "ioc_raw_text": "",
       "cve_ids": [],
