@@ -2,10 +2,10 @@
   "date": "2026-12-09",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 4,
+    "scan_runs": 5,
     "total_articles_max": 1781,
     "matched_articles_max": 163,
-    "new_alerts": 7,
+    "new_alerts": 8,
     "cve_total": 29,
     "alerts_with_cve": 4,
     "cve_count": 29,
@@ -43,8 +43,8 @@
     ],
     "keywords_hit": {
       "CVE": 5,
-      "Botnet": 1,
-      "Malware": 1
+      "Malware": 2,
+      "Botnet": 1
     }
   },
   "alerts": [
@@ -297,6 +297,20 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-09T04:01:18.756487+09:00",
+      "type": "single",
+      "title": "New macOS malware hides remote access behind virtual display",
+      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
+      "published": "2026-12-08T18:55:03+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
