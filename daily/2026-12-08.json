@@ -2,16 +2,17 @@
   "date": "2026-12-08",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 19,
+    "scan_runs": 20,
     "total_articles_max": 1781,
-    "matched_articles_max": 164,
-    "new_alerts": 10,
-    "cve_total": 8,
-    "alerts_with_cve": 5,
-    "cve_count": 8,
+    "matched_articles_max": 166,
+    "new_alerts": 12,
+    "cve_total": 9,
+    "alerts_with_cve": 6,
+    "cve_count": 9,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2026-125690",
       "CVE-2026-136858",
       "CVE-2026-145693",
       "CVE-2026-33824",
@@ -21,8 +22,8 @@
       "CVE-2026-74580"
     ],
     "keywords_hit": {
-      "CVE": 5,
-      "Malware": 3,
+      "CVE": 6,
+      "Malware": 4,
       "DDoS": 2
     }
   },
@@ -256,6 +257,46 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-08T19:01:28.290317+09:00",
+      "type": "single",
+      "title": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
+      "url": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-08T09:39:44+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-125690"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-125690",
+          "cvss_score": 10.0,
+          "cvss_severity": "CRITICAL",
+          "cwe": null,
+          "description": "A chain of vulnerabilities in TeamViewer Remote,\nTensor and ONE clients could allow an unauthenticated attacker to achieve\nremote code execution (RCE). Fixed versions are available for all affected\nproducts and platforms. Users are strongly advised to update immediately.\nFurther technical details are withheld temporarily to reduce the risk of\nexploitation.",
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-08T19:01:28.290317+09:00",
+      "type": "single",
+      "title": "South African Port Giant Transnet Reboots After Malware Incident",
+      "url": "https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/",
+      "source": "Infosecurity Magazine (보안뉴스) [RSS]",
+      "published": "2026-12-08T09:30:00+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
