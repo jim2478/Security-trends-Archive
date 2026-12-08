@@ -2,25 +2,27 @@
   "date": "2026-12-08",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 17,
+    "scan_runs": 18,
     "total_articles_max": 1781,
     "matched_articles_max": 164,
-    "new_alerts": 7,
-    "cve_total": 5,
-    "alerts_with_cve": 3,
-    "cve_count": 5,
+    "new_alerts": 9,
+    "cve_total": 7,
+    "alerts_with_cve": 4,
+    "cve_count": 7,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2026-136858",
       "CVE-2026-145693",
+      "CVE-2026-33824",
+      "CVE-2026-33827",
       "CVE-2026-4289",
       "CVE-2026-42897",
       "CVE-2026-74580"
     ],
     "keywords_hit": {
-      "CVE": 3,
-      "Malware": 2,
+      "CVE": 4,
+      "Malware": 3,
       "DDoS": 2
     }
   },
@@ -178,6 +180,56 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-08T17:01:25.390662+09:00",
+      "type": "single",
+      "title": "AI vulnerability discovery runs inside the Windows build pipeline",
+      "url": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-08T07:30:59+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-33827",
+        "CVE-2026-33824"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-33827",
+          "cvss_score": 8.1,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-362",
+          "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows TCP/IP allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.00871,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-33824",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-415",
+          "description": "Double free in Windows IKE Extension allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.77377,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-08T17:01:25.390662+09:00",
+      "type": "single",
+      "title": "Kaspersky Security Bulletin 2026. Statistics",
+      "url": "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/",
+      "source": "Kaspersky Securelist (위협분석) [RSS]",
+      "published": "2026-12-08T07:05:39+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
