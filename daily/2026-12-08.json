@@ -2,10 +2,10 @@
   "date": "2026-12-08",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 21,
+    "scan_runs": 22,
     "total_articles_max": 1781,
     "matched_articles_max": 167,
-    "new_alerts": 13,
+    "new_alerts": 14,
     "cve_total": 10,
     "alerts_with_cve": 7,
     "cve_count": 10,
@@ -23,7 +23,7 @@
     ],
     "keywords_hit": {
       "CVE": 7,
-      "Malware": 4,
+      "Malware": 5,
       "DDoS": 2
     }
   },
@@ -323,6 +323,20 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-08T21:01:08.082857+09:00",
+      "type": "single",
+      "title": "2026: The Year of AI Slop",
+      "url": "https://www.proofpoint.com/us/blog/threat-insight/2026-year-ai-slop",
+      "source": "Proofpoint Threat Insight (피싱/악성코드) [RSS]",
+      "published": "2026-12-08T16:27:35+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
