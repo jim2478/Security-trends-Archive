@@ -2,18 +2,47 @@
   "date": "2026-12-09",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 2,
+    "scan_runs": 3,
     "total_articles_max": 1781,
     "matched_articles_max": 163,
-    "new_alerts": 3,
-    "cve_total": 0,
-    "alerts_with_cve": 0,
-    "cve_count": 0,
+    "new_alerts": 7,
+    "cve_total": 29,
+    "alerts_with_cve": 4,
+    "cve_count": 29,
     "ioc_count": 0,
-    "merged_count": 0,
-    "unique_cves": [],
+    "merged_count": 1,
+    "unique_cves": [
+      "CVE-2026-102633",
+      "CVE-2026-10765",
+      "CVE-2026-113351",
+      "CVE-2026-114938",
+      "CVE-2026-115506",
+      "CVE-2026-117610",
+      "CVE-2026-117672",
+      "CVE-2026-118370",
+      "CVE-2026-129519",
+      "CVE-2026-130431",
+      "CVE-2026-13137",
+      "CVE-2026-131908",
+      "CVE-2026-133559",
+      "CVE-2026-133567",
+      "CVE-2026-134586",
+      "CVE-2026-134901",
+      "CVE-2026-140180",
+      "CVE-2026-140264",
+      "CVE-2026-14569",
+      "CVE-2026-3414",
+      "CVE-2026-41080",
+      "CVE-2026-45186",
+      "CVE-2026-66046",
+      "CVE-2026-72522",
+      "CVE-2026-77214",
+      "CVE-2026-86138",
+      "CVE-2026-86139",
+      "CVE-2026-86143"
+    ],
     "keywords_hit": {
-      "CVE": 1,
+      "CVE": 5,
       "Botnet": 1,
       "Malware": 1
     }
@@ -60,6 +89,214 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-09T02:02:22.463593+09:00",
+      "type": "single",
+      "title": "CISA Malcolm",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-08T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-117672",
+        "CVE-2026-129519",
+        "CVE-2026-130431",
+        "CVE-2026-131908",
+        "CVE-2026-133559",
+        "CVE-2026-133567",
+        "CVE-2026-134586",
+        "CVE-2026-134901",
+        "CVE-2026-140180",
+        "CVE-2026-140264"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-117672",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-129519",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-130431",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-131908",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-133559",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-09T02:02:22.463593+09:00",
+      "type": "single",
+      "title": "Hitachi Energy RTU500 series CMU",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-08T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-118370",
+        "CVE-2026-77214",
+        "CVE-2026-14569",
+        "CVE-2026-13137",
+        "CVE-2026-86143",
+        "CVE-2026-86139",
+        "CVE-2026-102633",
+        "CVE-2026-41080",
+        "CVE-2026-72522",
+        "CVE-2026-45186",
+        "CVE-2026-117610",
+        "CVE-2026-115506",
+        "CVE-2026-86138",
+        "CVE-2026-66046",
+        "CVE-2026-113351",
+        "CVE-2026-10765"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-118370",
+          "cvss_score": 8.2,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-190",
+          "description": "libexpat through 2.9.0 contains a signed integer overflow vulnerability in storeAtts() in lib/xmlparse.c that allows attackers to trigger out-of-bounds writes via oversized attribute counts. Attackers can supply a multi-gigabyte document with a start tag carrying over 2^30 attributes to overflow attIndex and nPrefixes, crashing applications or corrupting heap memory.",
+          "epss_score": 0.00498,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-77214",
+          "cvss_score": 8.3,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-125 (Out-of-bounds Read)",
+          "description": "libexpat before commit 13c5f63 contains a heap buffer over-read vulnerability in xmlparse.c. XML_ParseBuffer advances the parse buffer end with parser->m_bufferEnd += len using a caller-supplied length that is not validated against the allocated buffer size, so repeated XML_ParseBuffer calls move m_bufferEnd past the end of the heap allocation and subsequent parsing reads out of bounds. Reaching this path requires a parse buffer to already be present; otherwise XML_ParseBuffer returns XML_ERROR_",
+          "epss_score": 0.00435,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-14569",
+          "cvss_score": 6.1,
+          "cvss_severity": "MEDIUM",
+          "cwe": "CWE-134",
+          "description": "Use of externally-controlled format string vulnerability exists in RTU500 component of the logging function for TLS, PPP and CAM. Exploiting this vulnerability may result in sensitive memory disclosure and denial of service.",
+          "epss_score": 0.00321,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-13137",
+          "cvss_score": 8.7,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-805",
+          "description": "A stack-based buffer overflow vulnerability exists in multiple parsers of RTU500 components of User management, REST resolver and SPA-Bus. Attacker controlled input can influence the length of data copied into fixed-size stack buffers without proper bounds checking, which may result in memory corruption leading to denial of service condition.",
+          "epss_score": 0.00591,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-86143",
+          "cvss_score": 6.9,
+          "cvss_severity": "MEDIUM",
+          "cwe": "CWE-192",
+          "description": "In xmlIO in libxml2 before 2.15.4, an inconsistency in xmlOutputWriteCallback and xmlBufUse causes negative lengths to reach write callbacks, aka a lack of a check for integer overflow before calling writecallback. This has security relevance for many types of uses of that length value within a callback.",
+          "epss_score": 0.00207,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-09T02:02:22.463593+09:00",
+      "type": "merged",
+      "cve_ids": [
+        "CVE-2026-114938"
+      ],
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "sources": [
+        {
+          "title": "Siemens Desigo CC, Siveillance Control",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+          "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]"
+        },
+        {
+          "title": "Schneider Electric Oracle Java SE and OpenJDK",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+          "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]"
+        }
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-114938",
+          "cvss_score": 8.1,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-122",
+          "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and  21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle ",
+          "epss_score": 0.72539,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-09T02:02:22.463593+09:00",
+      "type": "single",
+      "title": "CEFALY Connected",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-08T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-3414"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-3414",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        }
+      ]
     }
   ]
 }
