@@ -2,13 +2,13 @@
   "date": "2026-12-09",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 19,
+    "scan_runs": 20,
     "total_articles_max": 1781,
     "matched_articles_max": 163,
-    "new_alerts": 11,
-    "cve_total": 40,
-    "alerts_with_cve": 7,
-    "cve_count": 40,
+    "new_alerts": 12,
+    "cve_total": 41,
+    "alerts_with_cve": 8,
+    "cve_count": 41,
     "ioc_count": 0,
     "merged_count": 2,
     "unique_cves": [
@@ -38,6 +38,7 @@
       "CVE-2026-142748",
       "CVE-2026-14569",
       "CVE-2026-145693",
+      "CVE-2026-145705",
       "CVE-2026-20961",
       "CVE-2026-3414",
       "CVE-2026-41080",
@@ -50,7 +51,7 @@
       "CVE-2026-86143"
     ],
     "keywords_hit": {
-      "CVE": 8,
+      "CVE": 9,
       "Malware": 2,
       "Botnet": 1
     }
@@ -453,6 +454,32 @@
           "cvss_severity": "CRITICAL",
           "cwe": "CWE-121",
           "description": "Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a network.",
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-09T19:01:22.536856+09:00",
+      "type": "single",
+      "title": "iis2bleed: how an HTTP/2 crash in Windows became remote code execution on IIS",
+      "url": "https://securityaffairs.com/205069/hacking/iis2bleed-how-an-http-2-crash-in-windows-became-remote-code-execution-on-iis.html",
+      "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
+      "published": "2026-12-09T09:46:02+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-145705"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-145705",
+          "cvss_score": 7.5,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-125 (Out-of-bounds Read)",
+          "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
           "epss_score": null,
           "kev": false
         }
