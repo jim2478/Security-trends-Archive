@@ -2,15 +2,15 @@
   "date": "2026-12-09",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 18,
+    "scan_runs": 19,
     "total_articles_max": 1781,
     "matched_articles_max": 163,
-    "new_alerts": 10,
-    "cve_total": 31,
-    "alerts_with_cve": 6,
-    "cve_count": 31,
+    "new_alerts": 11,
+    "cve_total": 40,
+    "alerts_with_cve": 7,
+    "cve_count": 40,
     "ioc_count": 0,
-    "merged_count": 1,
+    "merged_count": 2,
     "unique_cves": [
       "CVE-2026-102633",
       "CVE-2026-10765",
@@ -20,18 +20,25 @@
       "CVE-2026-117610",
       "CVE-2026-117672",
       "CVE-2026-118370",
+      "CVE-2026-125570",
       "CVE-2026-129519",
       "CVE-2026-130431",
       "CVE-2026-13137",
       "CVE-2026-131908",
+      "CVE-2026-132566",
       "CVE-2026-133559",
       "CVE-2026-133567",
       "CVE-2026-134586",
       "CVE-2026-134901",
+      "CVE-2026-135312",
+      "CVE-2026-135353",
+      "CVE-2026-139934",
       "CVE-2026-140180",
       "CVE-2026-140264",
       "CVE-2026-142748",
       "CVE-2026-14569",
+      "CVE-2026-145693",
+      "CVE-2026-20961",
       "CVE-2026-3414",
       "CVE-2026-41080",
       "CVE-2026-45186",
@@ -43,7 +50,7 @@
       "CVE-2026-86143"
     ],
     "keywords_hit": {
-      "CVE": 7,
+      "CVE": 8,
       "Malware": 2,
       "Botnet": 1
     }
@@ -360,6 +367,92 @@
           "cvss_severity": "CRITICAL",
           "cwe": "CWE-94 (Code Injection)",
           "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-09T18:01:53.386145+09:00",
+      "type": "merged",
+      "cve_ids": [
+        "CVE-2026-142748",
+        "CVE-2026-139934",
+        "CVE-2026-145693",
+        "CVE-2026-135353",
+        "CVE-2026-132566",
+        "CVE-2026-125570",
+        "CVE-2026-135312",
+        "CVE-2026-20961"
+      ],
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "sources": [
+        {
+          "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+          "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]"
+        },
+        {
+          "title": "Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days",
+          "url": "https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/",
+          "source": "Infosecurity Magazine (보안뉴스) [RSS]"
+        }
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-139934",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-863",
+          "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+          "epss_score": 0.04036,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-145693",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-79 (XSS)",
+          "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+          "epss_score": 0.03058,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-135353",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-787 (Out-of-bounds Write)",
+          "description": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-132566",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-787 (Out-of-bounds Write)",
+          "description": "Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.",
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-125570",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-121",
+          "description": "Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a network.",
           "epss_score": null,
           "kev": false
         }
