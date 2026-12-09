@@ -2,13 +2,13 @@
   "date": "2026-12-10",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 7,
+    "scan_runs": 8,
     "total_articles_max": 1781,
     "matched_articles_max": 164,
-    "new_alerts": 6,
-    "cve_total": 6,
-    "alerts_with_cve": 5,
-    "cve_count": 6,
+    "new_alerts": 7,
+    "cve_total": 7,
+    "alerts_with_cve": 6,
+    "cve_count": 7,
     "ioc_count": 0,
     "merged_count": 1,
     "unique_cves": [
@@ -19,7 +19,7 @@
       "CVE-2026-145705"
     ],
     "keywords_hit": {
-      "CVE": 5,
+      "CVE": 6,
       "Malware": 1
     }
   },
@@ -175,6 +175,32 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-10T07:01:10.160801+09:00",
+      "type": "single",
+      "title": "NemesIIS (CVE-2026-142748): Find and Fix Exploited ASP.NET Servers Now",
+      "url": "https://blog.qualys.com/category/vulnerabilities-threat-research",
+      "source": "Qualys Blog (취약점관리) [RSS]",
+      "published": "2026-12-09T21:49:33+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.09176,
+          "kev": true
+        }
+      ]
     }
   ]
 }
