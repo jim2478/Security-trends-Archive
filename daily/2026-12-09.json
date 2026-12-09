@@ -2,13 +2,13 @@
   "date": "2026-12-09",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 22,
+    "scan_runs": 23,
     "total_articles_max": 1781,
     "matched_articles_max": 163,
-    "new_alerts": 13,
-    "cve_total": 49,
-    "alerts_with_cve": 9,
-    "cve_count": 49,
+    "new_alerts": 16,
+    "cve_total": 50,
+    "alerts_with_cve": 10,
+    "cve_count": 50,
     "ioc_count": 0,
     "merged_count": 4,
     "unique_cves": [
@@ -51,9 +51,10 @@
       "CVE-2026-86143"
     ],
     "keywords_hit": {
-      "CVE": 10,
-      "Malware": 2,
-      "Botnet": 1
+      "CVE": 11,
+      "Malware": 3,
+      "Botnet": 1,
+      "DDoS": 1
     }
   },
   "alerts": [
@@ -564,6 +565,60 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-09T22:01:26.768777+09:00",
+      "type": "single",
+      "title": "NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know",
+      "url": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability",
+      "source": "Wiz Blog (클라우드보안) [RSS]",
+      "published": "2026-12-09T11:55:05+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-09T22:01:26.768777+09:00",
+      "type": "single",
+      "title": "Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware",
+      "url": "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-09T12:50:53+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-09T22:01:26.768777+09:00",
+      "type": "single",
+      "title": "NCSC Severe Threat Alert: 7 Moves in 72 Hours",
+      "url": "https://www.ddosinfo.com/ddos-protection/ncsc-severe-threat-alert/",
+      "source": "DDoS Info [RSS]",
+      "published": "2026-12-09T09:00:31+00:00",
+      "keywords": [
+        "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
