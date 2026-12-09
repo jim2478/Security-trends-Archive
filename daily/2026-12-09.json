@@ -2,13 +2,13 @@
   "date": "2026-12-09",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 17,
+    "scan_runs": 18,
     "total_articles_max": 1781,
     "matched_articles_max": 163,
-    "new_alerts": 9,
-    "cve_total": 30,
-    "alerts_with_cve": 5,
-    "cve_count": 30,
+    "new_alerts": 10,
+    "cve_total": 31,
+    "alerts_with_cve": 6,
+    "cve_count": 31,
     "ioc_count": 0,
     "merged_count": 1,
     "unique_cves": [
@@ -43,7 +43,7 @@
       "CVE-2026-86143"
     ],
     "keywords_hit": {
-      "CVE": 6,
+      "CVE": 7,
       "Malware": 2,
       "Botnet": 1
     }
@@ -320,6 +320,32 @@
       "url": "https://www.akamai.com/blog/security-research/2026/dec/cve-2026-142748-unauthenticated-rce-nemesiis",
       "source": "Akamai Blog (보안리서치/위협분석) [RSS]",
       "published": "2026-12-08T17:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-09T17:01:18.243027+09:00",
+      "type": "single",
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-09T06:42:54+00:00",
       "keywords": [
         "CVE"
       ],
