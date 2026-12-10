@@ -2,13 +2,13 @@
   "date": "2026-12-11",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 4,
+    "scan_runs": 5,
     "total_articles_max": 1781,
-    "matched_articles_max": 172,
-    "new_alerts": 12,
-    "cve_total": 30,
-    "alerts_with_cve": 9,
-    "cve_count": 30,
+    "matched_articles_max": 174,
+    "new_alerts": 15,
+    "cve_total": 32,
+    "alerts_with_cve": 11,
+    "cve_count": 32,
     "ioc_count": 0,
     "merged_count": 1,
     "unique_cves": [
@@ -41,8 +41,8 @@
       "CVE-2026-91031"
     ],
     "keywords_hit": {
-      "CVE": 9,
-      "Malware": 3
+      "CVE": 11,
+      "Malware": 4
     }
   },
   "alerts": [
@@ -504,6 +504,72 @@
       "url": "https://hackread.com/hackers-pose-customers-emails-purehvnc-malware/",
       "source": "HackRead (해킹/데이터유출) [RSS]",
       "published": "2026-12-10T17:41:40+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-11T04:01:57.188609+09:00",
+      "type": "single",
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-10T18:44:25+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-147577"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-147577",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-287 (Authentication Bypass)",
+          "description": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+          "epss_score": 0.00991,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-11T04:01:57.188609+09:00",
+      "type": "single",
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-10T18:18:28+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-0342"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-0342",
+          "cvss_score": 8.3,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-347",
+          "description": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual",
+          "epss_score": 0.00426,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-11T04:01:57.188609+09:00",
+      "type": "single",
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-10T18:07:02+00:00",
       "keywords": [
         "Malware"
       ],
