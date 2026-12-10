@@ -2,13 +2,13 @@
   "date": "2026-12-10",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 10,
+    "scan_runs": 11,
     "total_articles_max": 1781,
     "matched_articles_max": 164,
-    "new_alerts": 10,
-    "cve_total": 12,
-    "alerts_with_cve": 9,
-    "cve_count": 12,
+    "new_alerts": 11,
+    "cve_total": 14,
+    "alerts_with_cve": 10,
+    "cve_count": 14,
     "ioc_count": 0,
     "merged_count": 2,
     "unique_cves": [
@@ -21,7 +21,7 @@
       "CVE-2026-145705"
     ],
     "keywords_hit": {
-      "CVE": 9,
+      "CVE": 10,
       "Malware": 1
     }
   },
@@ -296,6 +296,42 @@
           "cwe": "CWE-122",
           "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and  21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle ",
           "epss_score": 0.72539,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-10T10:01:13.406596+09:00",
+      "type": "single",
+      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+      "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+      "source": "Cisco Talos Intelligence (위협분석) [RSS]",
+      "published": "2026-12-10T00:22:19+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.09176,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-145705",
+          "cvss_score": 7.5,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-125 (Out-of-bounds Read)",
+          "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+          "epss_score": 0.01317,
           "kev": false
         }
       ]
