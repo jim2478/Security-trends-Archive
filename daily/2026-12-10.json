@@ -2,13 +2,13 @@
   "date": "2026-12-10",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 16,
+    "scan_runs": 17,
     "total_articles_max": 1781,
     "matched_articles_max": 165,
-    "new_alerts": 12,
-    "cve_total": 18,
-    "alerts_with_cve": 11,
-    "cve_count": 18,
+    "new_alerts": 13,
+    "cve_total": 19,
+    "alerts_with_cve": 12,
+    "cve_count": 19,
     "ioc_count": 0,
     "merged_count": 2,
     "unique_cves": [
@@ -19,12 +19,13 @@
       "CVE-2026-120172",
       "CVE-2026-125690",
       "CVE-2026-126124",
+      "CVE-2026-131530",
       "CVE-2026-136270",
       "CVE-2026-142748",
       "CVE-2026-145705"
     ],
     "keywords_hit": {
-      "CVE": 11,
+      "CVE": 12,
       "Malware": 1
     }
   },
@@ -392,6 +393,32 @@
           "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and  21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle ",
           "epss_score": 0.72539,
           "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-10T16:01:23.755806+09:00",
+      "type": "single",
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-10T06:20:08+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-131530"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-131530",
+          "cvss_score": 6.5,
+          "cvss_severity": "MEDIUM",
+          "cwe": "CWE-95",
+          "description": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.\r\n\r\nThis vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through a",
+          "epss_score": null,
+          "kev": true
         }
       ]
     }
