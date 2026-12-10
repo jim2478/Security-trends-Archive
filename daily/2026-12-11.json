@@ -2,10 +2,10 @@
   "date": "2026-12-11",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 7,
+    "scan_runs": 8,
     "total_articles_max": 1781,
     "matched_articles_max": 177,
-    "new_alerts": 16,
+    "new_alerts": 17,
     "cve_total": 34,
     "alerts_with_cve": 12,
     "cve_count": 34,
@@ -43,7 +43,7 @@
     ],
     "keywords_hit": {
       "CVE": 12,
-      "Malware": 4
+      "Malware": 5
     }
   },
   "alerts": [
@@ -613,6 +613,20 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-11T07:01:18.636393+09:00",
+      "type": "single",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
+      "published": "2026-12-10T21:38:10+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
