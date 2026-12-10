@@ -2,10 +2,10 @@
   "date": "2026-12-11",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 3,
+    "scan_runs": 4,
     "total_articles_max": 1781,
-    "matched_articles_max": 170,
-    "new_alerts": 11,
+    "matched_articles_max": 172,
+    "new_alerts": 12,
     "cve_total": 30,
     "alerts_with_cve": 9,
     "cve_count": 30,
@@ -42,7 +42,7 @@
     ],
     "keywords_hit": {
       "CVE": 9,
-      "Malware": 2
+      "Malware": 3
     }
   },
   "alerts": [
@@ -496,6 +496,20 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-11T03:01:23.251507+09:00",
+      "type": "single",
+      "title": "Hackers Pose as Unhappy Customers in Emails to Deliver PureHVNC Malware",
+      "url": "https://hackread.com/hackers-pose-customers-emails-purehvnc-malware/",
+      "source": "HackRead (해킹/데이터유출) [RSS]",
+      "published": "2026-12-10T17:41:40+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
