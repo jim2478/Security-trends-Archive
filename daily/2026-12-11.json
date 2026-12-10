@@ -2,14 +2,14 @@
   "date": "2026-12-11",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 6,
+    "scan_runs": 7,
     "total_articles_max": 1781,
-    "matched_articles_max": 176,
-    "new_alerts": 15,
-    "cve_total": 32,
-    "alerts_with_cve": 11,
-    "cve_count": 32,
-    "ioc_count": 0,
+    "matched_articles_max": 177,
+    "new_alerts": 16,
+    "cve_total": 34,
+    "alerts_with_cve": 12,
+    "cve_count": 34,
+    "ioc_count": 30,
     "merged_count": 1,
     "unique_cves": [
       "CVE-2026-0342",
@@ -34,6 +34,7 @@
       "CVE-2026-142466",
       "CVE-2026-142748",
       "CVE-2026-144435",
+      "CVE-2026-145705",
       "CVE-2026-145717",
       "CVE-2026-147577",
       "CVE-2026-23871",
@@ -41,7 +42,7 @@
       "CVE-2026-91031"
     ],
     "keywords_hit": {
-      "CVE": 11,
+      "CVE": 12,
       "Malware": 4
     }
   },
@@ -576,6 +577,42 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-11T06:01:16.580472+09:00",
+      "type": "single",
+      "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
+      "url": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+      "source": "Elastic Security Labs (탐지엔지니어링) [RSS]",
+      "published": "2026-12-10T20:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "[IP] 180[.]71[.]194[.]241\n[IP] 182[.]255[.]88[.]100\n[IP] 177[.]231[.]251[.]14\n[IP] 132[.]243[.]175[.]158\n[IP] 130[.]12[.]182[.]25\n[IP] 45[.]39[.]198[.]18\n[IP] 186[.]240[.]199[.]73\n[IP] 69[.]48[.]229[.]90\n[IP] 144[.]208[.]127[.]163\n[IP] 162[.]35[.]108[.]23\n[IP] 2[.]57[.]122[.]129\n[IP] 149[.]104[.]111[.]71\n[IP] 149[.]104[.]111[.]81\n[Domain] localaiphotoshop[.]com\n[Domain] near-copper-alligator[.]myfilebase[.]com\n[Domain] main[.]lua\n[Domain] xmr-eu1[.]nanopool[.]org\n[Domain] filebin[.]net\n[Domain] un[.]info[.]np\n[Domain] docushare[.]b-cdn[.]net\n[SHA256] 2f87b0754e7e7dae88e753e29a890d65f0c3edcb6fe688fc97fd8237afb71495\n[SHA256] 359da271d6edf327c626a7048780f8eaa30f4df0564da5d905686b8b4afe4d64\n[SHA256] 42f6ad2519861fa5a4b95ec8bebc6f37c600c6f68acccb1410e0becf990603c7\n[SHA256] 69c51deecd92d7b1be6436d8fd81c49a6e6a6e4298210cf1dd13331647eb63b1\n[SHA256] 874821f875cd379afcc8a041aeae03233b1ca38e70ce813f1695253ba9ba3235\n[SHA256] 9f43186ff13c5ff299c1b52b7ba1bfb82f7a48c7cd9620c9d66a58b99a565363\n[SHA256] b42cb4f7c7f085403e2e4fa58df1f5e781807bc13021ea982ba0ecea3e97352f\n[SHA256] b97191ad4bdd5a681304d037e1d09870dca0a82a7c35f98cdc69b3b53c770410\n[SHA256] d5046cdc58e9defb778d7c2eda85fcabf03d50dfd8f9cefb3b1f5b03fe1718ec\n[SHA256] d68da6f6700869d5bae41a9df9eb88ae2c6d58fa3ca57f527e7d3ee9e8f83bc8",
+      "cve_ids": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.99064,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-145705",
+          "cvss_score": 7.5,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-125 (Out-of-bounds Read)",
+          "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+          "epss_score": 0.10903,
+          "kev": false
+        }
+      ]
     }
   ]
 }
