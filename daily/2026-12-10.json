@@ -2,10 +2,10 @@
   "date": "2026-12-10",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 19,
+    "scan_runs": 20,
     "total_articles_max": 1781,
     "matched_articles_max": 165,
-    "new_alerts": 13,
+    "new_alerts": 15,
     "cve_total": 19,
     "alerts_with_cve": 12,
     "cve_count": 19,
@@ -26,7 +26,7 @@
     ],
     "keywords_hit": {
       "CVE": 12,
-      "Malware": 1
+      "Malware": 3
     }
   },
   "alerts": [
@@ -421,6 +421,34 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-10T19:01:25.139532+09:00",
+      "type": "single",
+      "title": "TURNTAG Malware Targets US Water Utilities Through Exposed Industrial Controllers",
+      "url": "https://securityaffairs.com/205155/malware/turntag-malware-targets-us-water-utilities-through-exposed-industrial-controllers.html",
+      "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
+      "published": "2026-12-10T09:45:29+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-10T19:01:25.139532+09:00",
+      "type": "single",
+      "title": "2026 Cyber Threat Landscape: Global Trends and Insights Across Six Industries",
+      "url": "https://any.run/cybersecurity-blog/annual-report-2026/",
+      "source": "ANY.RUN (악성코드샌드박스분석) [RSS]",
+      "published": "2026-12-10T09:31:25+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
