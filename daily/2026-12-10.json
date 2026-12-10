@@ -2,10 +2,10 @@
   "date": "2026-12-10",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 22,
+    "scan_runs": 23,
     "total_articles_max": 1781,
     "matched_articles_max": 165,
-    "new_alerts": 15,
+    "new_alerts": 16,
     "cve_total": 19,
     "alerts_with_cve": 12,
     "cve_count": 19,
@@ -26,7 +26,7 @@
     ],
     "keywords_hit": {
       "CVE": 12,
-      "Malware": 3
+      "Malware": 4
     }
   },
   "alerts": [
@@ -443,6 +443,20 @@
       "url": "https://any.run/cybersecurity-blog/annual-report-2026/",
       "source": "ANY.RUN (악성코드샌드박스분석) [RSS]",
       "published": "2026-12-10T09:31:25+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-10T22:01:16.162231+09:00",
+      "type": "single",
+      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+      "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+      "source": "SecurityWeek (보안뉴스 종합) [RSS]",
+      "published": "2026-12-10T12:14:25+00:00",
       "keywords": [
         "Malware"
       ],
