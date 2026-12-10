@@ -2,16 +2,17 @@
   "date": "2026-12-10",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 9,
+    "scan_runs": 10,
     "total_articles_max": 1781,
     "matched_articles_max": 164,
-    "new_alerts": 9,
-    "cve_total": 9,
-    "alerts_with_cve": 8,
-    "cve_count": 9,
+    "new_alerts": 10,
+    "cve_total": 12,
+    "alerts_with_cve": 9,
+    "cve_count": 12,
     "ioc_count": 0,
-    "merged_count": 1,
+    "merged_count": 2,
     "unique_cves": [
+      "CVE-2026-114938",
       "CVE-2026-120172",
       "CVE-2026-125690",
       "CVE-2026-126124",
@@ -20,7 +21,7 @@
       "CVE-2026-145705"
     ],
     "keywords_hit": {
-      "CVE": 8,
+      "CVE": 9,
       "Malware": 1
     }
   },
@@ -252,6 +253,50 @@
           "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
           "epss_score": 0.09176,
           "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-10T09:01:15.470085+09:00",
+      "type": "merged",
+      "cve_ids": [
+        "CVE-2026-142748",
+        "CVE-2026-114938"
+      ],
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "sources": [
+        {
+          "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+          "source": "Dark Reading (보안뉴스 종합) [RSS]"
+        },
+        {
+          "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
+          "source": "CrowdStrike Blog (APT/위협인텔리전스) [RSS]"
+        }
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.09176,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-114938",
+          "cvss_score": 8.1,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-122",
+          "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and  21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle ",
+          "epss_score": 0.72539,
+          "kev": false
         }
       ]
     }
