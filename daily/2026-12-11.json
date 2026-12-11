@@ -2,13 +2,13 @@
   "date": "2026-12-11",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 20,
+    "scan_runs": 21,
     "total_articles_max": 1781,
     "matched_articles_max": 182,
-    "new_alerts": 24,
-    "cve_total": 44,
-    "alerts_with_cve": 18,
-    "cve_count": 44,
+    "new_alerts": 26,
+    "cve_total": 45,
+    "alerts_with_cve": 19,
+    "cve_count": 45,
     "ioc_count": 30,
     "merged_count": 1,
     "unique_cves": [
@@ -48,8 +48,9 @@
       "CVE-2026-91031"
     ],
     "keywords_hit": {
-      "CVE": 18,
-      "Malware": 6
+      "CVE": 19,
+      "Malware": 6,
+      "DDoS": 1
     }
   },
   "alerts": [
@@ -843,6 +844,46 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-11T20:01:33.036738+09:00",
+      "type": "single",
+      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+      "source": "SecurityWeek (보안뉴스 종합) [RSS]",
+      "published": "2026-12-11T10:42:05+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-0342"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-0342",
+          "cvss_score": 8.3,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-347",
+          "description": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual",
+          "epss_score": 0.00426,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-11T20:01:33.036738+09:00",
+      "type": "single",
+      "title": "Terabit DDOS Attacks: 6 Myths Buyers Fall For",
+      "url": "https://www.ddosinfo.com/ddos-protection/terabit-ddos-attacks-myths/",
+      "source": "DDoS Info [RSS]",
+      "published": "2026-12-11T10:00:46+00:00",
+      "keywords": [
+        "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
