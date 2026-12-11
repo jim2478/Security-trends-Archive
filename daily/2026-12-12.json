@@ -2,17 +2,34 @@
   "date": "2026-12-12",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 1,
-    "total_articles_max": 1691,
-    "matched_articles_max": 172,
-    "new_alerts": 0,
+    "scan_runs": 2,
+    "total_articles_max": 1781,
+    "matched_articles_max": 176,
+    "new_alerts": 1,
     "cve_total": 0,
     "alerts_with_cve": 0,
     "cve_count": 0,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [],
-    "keywords_hit": {}
+    "keywords_hit": {
+      "Malware": 1
+    }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-12T01:01:09.984020+09:00",
+      "type": "single",
+      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+      "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+      "source": "SecurityWeek (보안뉴스 종합) [RSS]",
+      "published": "2026-12-11T15:25:18+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    }
+  ]
 }
