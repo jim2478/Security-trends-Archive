@@ -2,13 +2,13 @@
   "date": "2026-12-11",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 22,
+    "scan_runs": 23,
     "total_articles_max": 1781,
     "matched_articles_max": 182,
-    "new_alerts": 27,
-    "cve_total": 47,
-    "alerts_with_cve": 20,
-    "cve_count": 47,
+    "new_alerts": 28,
+    "cve_total": 48,
+    "alerts_with_cve": 21,
+    "cve_count": 48,
     "ioc_count": 30,
     "merged_count": 1,
     "unique_cves": [
@@ -48,7 +48,7 @@
       "CVE-2026-91031"
     ],
     "keywords_hit": {
-      "CVE": 20,
+      "CVE": 21,
       "Malware": 6,
       "DDoS": 1
     }
@@ -917,6 +917,32 @@
           "cwe": "CWE-95",
           "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
           "epss_score": 0.04357,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-11T22:01:10.043830+09:00",
+      "type": "single",
+      "title": "시스코 이메일 보안 장비 원격 코드 실행 취약점 경고…실제 공격에도 악용",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722196",
+      "source": "디지털투데이 (전체기사) [RSS]",
+      "published": "2026-12-11T11:41:10+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-131530"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-131530",
+          "cvss_score": 6.5,
+          "cvss_severity": "MEDIUM",
+          "cwe": "CWE-95",
+          "description": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.\r\n\r\nThis vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through a",
+          "epss_score": 0.02379,
           "kev": true
         }
       ]
