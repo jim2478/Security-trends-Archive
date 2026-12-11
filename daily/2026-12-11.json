@@ -2,13 +2,13 @@
   "date": "2026-12-11",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 13,
+    "scan_runs": 14,
     "total_articles_max": 1781,
-    "matched_articles_max": 181,
-    "new_alerts": 21,
-    "cve_total": 41,
-    "alerts_with_cve": 15,
-    "cve_count": 41,
+    "matched_articles_max": 182,
+    "new_alerts": 22,
+    "cve_total": 42,
+    "alerts_with_cve": 16,
+    "cve_count": 42,
     "ioc_count": 30,
     "merged_count": 1,
     "unique_cves": [
@@ -22,6 +22,7 @@
       "CVE-2026-112350",
       "CVE-2026-112351",
       "CVE-2026-112352",
+      "CVE-2026-114938",
       "CVE-2026-119676",
       "CVE-2026-120992",
       "CVE-2026-123004",
@@ -47,7 +48,7 @@
       "CVE-2026-91031"
     ],
     "keywords_hit": {
-      "CVE": 15,
+      "CVE": 16,
       "Malware": 6
     }
   },
@@ -762,6 +763,32 @@
           "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
           "epss_score": 0.99064,
           "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-11T13:01:11.792307+09:00",
+      "type": "single",
+      "title": "SGA솔루션즈 \"AI로 빨라진 공격, ‘패치 공백’ 노려\"",
+      "url": "https://zdnet.co.kr/view/?no=20261211122715",
+      "source": "지디넷코리아 [RSS]",
+      "published": "2026-12-11T03:27:15+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-114938"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-114938",
+          "cvss_score": 8.1,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-122",
+          "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and  21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle ",
+          "epss_score": 0.72539,
+          "kev": false
         }
       ]
     }
