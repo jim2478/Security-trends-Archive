@@ -2,13 +2,13 @@
   "date": "2026-12-11",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 23,
+    "scan_runs": 24,
     "total_articles_max": 1781,
     "matched_articles_max": 182,
-    "new_alerts": 28,
-    "cve_total": 48,
-    "alerts_with_cve": 21,
-    "cve_count": 48,
+    "new_alerts": 30,
+    "cve_total": 49,
+    "alerts_with_cve": 22,
+    "cve_count": 49,
     "ioc_count": 30,
     "merged_count": 1,
     "unique_cves": [
@@ -48,9 +48,10 @@
       "CVE-2026-91031"
     ],
     "keywords_hit": {
-      "CVE": 21,
+      "CVE": 22,
       "Malware": 6,
-      "DDoS": 1
+      "DDoS": 1,
+      "Botnet": 1
     }
   },
   "alerts": [
@@ -946,6 +947,46 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-11T23:01:20.483683+09:00",
+      "type": "single",
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-11T13:37:18+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-145705"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-145705",
+          "cvss_score": 7.5,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-125 (Out-of-bounds Read)",
+          "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+          "epss_score": 0.10903,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-11T23:01:20.483683+09:00",
+      "type": "single",
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "source": "Krebs on Security (사이버범죄/보안심층분석) [RSS]",
+      "published": "2026-12-11T13:07:34+00:00",
+      "keywords": [
+        "Botnet"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
