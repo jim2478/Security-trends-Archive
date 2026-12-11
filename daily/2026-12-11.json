@@ -2,13 +2,13 @@
   "date": "2026-12-11",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 16,
+    "scan_runs": 17,
     "total_articles_max": 1781,
     "matched_articles_max": 182,
-    "new_alerts": 23,
-    "cve_total": 43,
-    "alerts_with_cve": 17,
-    "cve_count": 43,
+    "new_alerts": 24,
+    "cve_total": 44,
+    "alerts_with_cve": 18,
+    "cve_count": 44,
     "ioc_count": 30,
     "merged_count": 1,
     "unique_cves": [
@@ -48,7 +48,7 @@
       "CVE-2026-91031"
     ],
     "keywords_hit": {
-      "CVE": 17,
+      "CVE": 18,
       "Malware": 6
     }
   },
@@ -799,6 +799,32 @@
       "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
       "source": "The Hacker News (보안뉴스 종합) [RSS]",
       "published": "2026-12-11T05:03:54+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-105519"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-105519",
+          "cvss_score": 8.1,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-41",
+          "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+          "epss_score": null,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-11T16:01:14.118746+09:00",
+      "type": "single",
+      "title": "[긴급] MS·팔로알토·F5·지오서버 보안 취약점 발견…KISA, 보안 업데이트 권고",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210188",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-11T15:36:15+00:00",
       "keywords": [
         "CVE"
       ],
