@@ -2,10 +2,10 @@
   "date": "2026-12-12",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 5,
+    "scan_runs": 6,
     "total_articles_max": 1781,
-    "matched_articles_max": 177,
-    "new_alerts": 3,
+    "matched_articles_max": 178,
+    "new_alerts": 4,
     "cve_total": 2,
     "alerts_with_cve": 2,
     "cve_count": 2,
@@ -17,7 +17,7 @@
     ],
     "keywords_hit": {
       "CVE": 2,
-      "Malware": 1
+      "Malware": 2
     }
   },
   "alerts": [
@@ -86,6 +86,20 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-12T05:01:05.356148+09:00",
+      "type": "single",
+      "title": "Google: China-Linked PLUME CASTLE Hackers Deploy Update-Resistant Malware",
+      "url": "https://hackread.com/google-china-plume-castle-hackers-update-malware/",
+      "source": "HackRead (해킹/데이터유출) [RSS]",
+      "published": "2026-12-11T19:31:04+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
