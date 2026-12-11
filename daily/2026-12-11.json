@@ -2,16 +2,20 @@
   "date": "2026-12-11",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 10,
+    "scan_runs": 11,
     "total_articles_max": 1781,
-    "matched_articles_max": 177,
-    "new_alerts": 17,
-    "cve_total": 34,
-    "alerts_with_cve": 12,
-    "cve_count": 34,
+    "matched_articles_max": 180,
+    "new_alerts": 20,
+    "cve_total": 39,
+    "alerts_with_cve": 14,
+    "cve_count": 39,
     "ioc_count": 30,
     "merged_count": 1,
     "unique_cves": [
+      "CVE-2023-41345",
+      "CVE-2024-12847",
+      "CVE-2024-12912",
+      "CVE-2025-2492",
       "CVE-2026-0342",
       "CVE-2026-105819",
       "CVE-2026-112350",
@@ -42,8 +46,8 @@
       "CVE-2026-91031"
     ],
     "keywords_hit": {
-      "CVE": 12,
-      "Malware": 5
+      "CVE": 14,
+      "Malware": 6
     }
   },
   "alerts": [
@@ -621,6 +625,102 @@
       "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
       "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
       "published": "2026-12-10T21:38:10+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-11T10:01:25.377962+09:00",
+      "type": "single",
+      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33604",
+      "source": "SANS ISC (인터넷폭풍센터) [RSS]",
+      "published": "2026-12-11T00:05:04+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2024-12847",
+        "CVE-2023-41345",
+        "CVE-2024-12912",
+        "CVE-2025-2492"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2024-12847",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-78 (OS Command Injection)",
+          "description": "NETGEAR DGN1000 before 1.1.00.48 is vulnerable to an authentication bypass vulnerability. A remote and unauthenticated attacker can execute arbitrary operating system commands as root by sending crafted HTTP requests to the setup.cgi endpoint. This vulnerability has been observed to be exploited in the wild since at least 2017 and specifically by the Shadowserver Foundation on 2025-02-06 UTC.",
+          "epss_score": 0.55861,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2023-41345",
+          "cvss_score": 8.8,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-78 (OS Command Injection)",
+          "description": "ASUS RT-AX55’s authentication-related function has a vulnerability of insufficient filtering of special characters within its token-generated module. An authenticated remote attacker can exploit this vulnerability to perform a Command Injection attack to execute arbitrary commands, disrupt the system, or terminate services.",
+          "epss_score": 0.01687,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2024-12912",
+          "cvss_score": 7.2,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-20 (Improper Input Validation)",
+          "description": "An improper input insertion vulnerability in AiCloud on certain router models may lead to arbitrary command execution.\nRefer to the '01/02/2025 ASUS Router AiCloud vulnerability' section on the ASUS Security Advisory for more information.",
+          "epss_score": 0.0124,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2025-2492",
+          "cvss_score": 9.2,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-288",
+          "description": "An improper authentication control vulnerability exists in AiCloud. This vulnerability can be triggered by a crafted request, potentially leading to unauthorized execution of functions.\n\n\nRefer to the 'ASUS Router AiCloud vulnerability' section on the ASUS Security Advisory for more information.",
+          "epss_score": 0.01131,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-11T10:01:25.377962+09:00",
+      "type": "single",
+      "title": "[긴급] 포티넷 포티매니저 인증 우회 취약점 실제 악용…긴급 조치 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210160",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-11T09:38:59+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-147577"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-147577",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-287 (Authentication Bypass)",
+          "description": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+          "epss_score": 0.00991,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-11T10:01:25.377962+09:00",
+      "type": "single",
+      "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33602",
+      "source": "SANS ISC (인터넷폭풍센터) [RSS]",
+      "published": "2026-12-11T00:04:25+00:00",
       "keywords": [
         "Malware"
       ],
