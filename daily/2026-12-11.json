@@ -2,13 +2,13 @@
   "date": "2026-12-11",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 21,
+    "scan_runs": 22,
     "total_articles_max": 1781,
     "matched_articles_max": 182,
-    "new_alerts": 26,
-    "cve_total": 45,
-    "alerts_with_cve": 19,
-    "cve_count": 45,
+    "new_alerts": 27,
+    "cve_total": 47,
+    "alerts_with_cve": 20,
+    "cve_count": 47,
     "ioc_count": 30,
     "merged_count": 1,
     "unique_cves": [
@@ -48,7 +48,7 @@
       "CVE-2026-91031"
     ],
     "keywords_hit": {
-      "CVE": 19,
+      "CVE": 20,
       "Malware": 6,
       "DDoS": 1
     }
@@ -884,6 +884,42 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-11T21:01:05.996544+09:00",
+      "type": "single",
+      "title": "KISA, F5 AI·APM 취약점 2건 패치 권고",
+      "url": "https://zdnet.co.kr/view/?no=20261211131004",
+      "source": "지디넷코리아 [RSS]",
+      "published": "2026-12-11T09:39:44+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-144435",
+        "CVE-2026-145717"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-144435",
+          "cvss_score": 8.5,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-918 (SSRF)",
+          "description": "Description:\nAn authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network.\n\nImportant: We have learned that this vulnerability has been exploited.\n\nImpact: \nThis vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
+          "epss_score": 0.0249,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-145717",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-95",
+          "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+          "epss_score": 0.04357,
+          "kev": true
+        }
+      ]
     }
   ]
 }
