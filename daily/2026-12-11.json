@@ -2,13 +2,13 @@
   "date": "2026-12-11",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 11,
+    "scan_runs": 12,
     "total_articles_max": 1781,
-    "matched_articles_max": 180,
-    "new_alerts": 20,
-    "cve_total": 39,
-    "alerts_with_cve": 14,
-    "cve_count": 39,
+    "matched_articles_max": 181,
+    "new_alerts": 21,
+    "cve_total": 41,
+    "alerts_with_cve": 15,
+    "cve_count": 41,
     "ioc_count": 30,
     "merged_count": 1,
     "unique_cves": [
@@ -17,6 +17,7 @@
       "CVE-2024-12912",
       "CVE-2025-2492",
       "CVE-2026-0342",
+      "CVE-2026-105519",
       "CVE-2026-105819",
       "CVE-2026-112350",
       "CVE-2026-112351",
@@ -46,7 +47,7 @@
       "CVE-2026-91031"
     ],
     "keywords_hit": {
-      "CVE": 14,
+      "CVE": 15,
       "Malware": 6
     }
   },
@@ -727,6 +728,42 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-11T11:01:11.122249+09:00",
+      "type": "single",
+      "title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+      "source": "Cisco Talos Intelligence (위협분석) [RSS]",
+      "published": "2026-12-11T01:30:30+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-105519",
+        "CVE-2026-142748"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-105519",
+          "cvss_score": 8.1,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-41",
+          "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+          "epss_score": null,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.99064,
+          "kev": true
+        }
+      ]
     }
   ]
 }
