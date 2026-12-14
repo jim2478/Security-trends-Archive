@@ -2,10 +2,10 @@
   "date": "2026-12-14",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 21,
+    "scan_runs": 22,
     "total_articles_max": 1781,
     "matched_articles_max": 175,
-    "new_alerts": 5,
+    "new_alerts": 6,
     "cve_total": 4,
     "alerts_with_cve": 3,
     "cve_count": 4,
@@ -18,7 +18,7 @@
     ],
     "keywords_hit": {
       "CVE": 3,
-      "Malware": 1,
+      "Malware": 2,
       "DDoS": 1
     }
   },
@@ -134,6 +134,20 @@
       "published": "2026-12-14T10:01:02+00:00",
       "keywords": [
         "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-14T21:01:10.884364+09:00",
+      "type": "single",
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-14T10:59:08+00:00",
+      "keywords": [
+        "Malware"
       ],
       "ioc_raw_text": "",
       "cve_ids": [],
