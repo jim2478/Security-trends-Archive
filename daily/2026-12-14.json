@@ -2,17 +2,34 @@
   "date": "2026-12-14",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 16,
+    "scan_runs": 17,
     "total_articles_max": 1781,
-    "matched_articles_max": 174,
-    "new_alerts": 0,
+    "matched_articles_max": 175,
+    "new_alerts": 1,
     "cve_total": 0,
     "alerts_with_cve": 0,
     "cve_count": 0,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [],
-    "keywords_hit": {}
+    "keywords_hit": {
+      "Malware": 1
+    }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-14T16:01:13.344120+09:00",
+      "type": "single",
+      "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
+      "url": "https://isc.sans.edu/diary/rss/33622",
+      "source": "SANS ISC (인터넷폭풍센터) [RSS]",
+      "published": "2026-12-14T06:30:32+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    }
+  ]
 }
