@@ -2,22 +2,24 @@
   "date": "2026-12-14",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 20,
+    "scan_runs": 21,
     "total_articles_max": 1781,
     "matched_articles_max": 175,
-    "new_alerts": 3,
-    "cve_total": 2,
-    "alerts_with_cve": 2,
-    "cve_count": 2,
+    "new_alerts": 5,
+    "cve_total": 4,
+    "alerts_with_cve": 3,
+    "cve_count": 4,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2026-140097",
-      "CVE-2026-142748"
+      "CVE-2026-142748",
+      "CVE-2026-145705"
     ],
     "keywords_hit": {
-      "CVE": 2,
-      "Malware": 1
+      "CVE": 3,
+      "Malware": 1,
+      "DDoS": 1
     }
   },
   "alerts": [
@@ -86,6 +88,56 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-14T20:01:23.378788+09:00",
+      "type": "single",
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-14T10:03:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.9999,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-145705",
+          "cvss_score": 7.5,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-125 (Out-of-bounds Read)",
+          "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+          "epss_score": 0.73983,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-14T20:01:23.378788+09:00",
+      "type": "single",
+      "title": "DDOS Attack on a Bank Website: 7 Failure Points",
+      "url": "https://www.ddosinfo.com/ddos-protection/ddos-attack-on-bank-website/",
+      "source": "DDoS Info [RSS]",
+      "published": "2026-12-14T10:01:02+00:00",
+      "keywords": [
+        "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
