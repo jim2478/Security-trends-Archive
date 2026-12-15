@@ -2,22 +2,23 @@
   "date": "2026-12-15",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 23,
+    "scan_runs": 24,
     "total_articles_max": 1781,
     "matched_articles_max": 175,
-    "new_alerts": 9,
-    "cve_total": 4,
-    "alerts_with_cve": 4,
-    "cve_count": 4,
+    "new_alerts": 12,
+    "cve_total": 6,
+    "alerts_with_cve": 6,
+    "cve_count": 6,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2026-140097",
+      "CVE-2026-141110",
       "CVE-2026-142748"
     ],
     "keywords_hit": {
-      "CVE": 6,
-      "Malware": 4
+      "CVE": 8,
+      "Malware": 5
     }
   },
   "alerts": [
@@ -195,6 +196,72 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-15T23:01:12.099018+09:00",
+      "type": "single",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-15T12:35:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-141110"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-141110",
+          "cvss_score": 9.4,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-287 (Authentication Bypass)",
+          "description": "Vulnerability in Citrix NetScaler SVM.\n\nThis issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
+          "epss_score": 0.00781,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-15T23:01:12.099018+09:00",
+      "type": "single",
+      "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-15T13:14:58+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-140097"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-140097",
+          "cvss_score": 9.1,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-116",
+          "description": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can",
+          "epss_score": 0.04264,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-15T23:01:12.099018+09:00",
+      "type": "single",
+      "title": "Out There: See what a scammer can do with your exposed information",
+      "url": "https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information",
+      "source": "Malwarebytes Labs (악성코드/스캠) [RSS]",
+      "published": "2026-12-15T13:45:00+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
