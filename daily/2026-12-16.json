@@ -2,16 +2,18 @@
   "date": "2026-12-16",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 5,
+    "scan_runs": 6,
     "total_articles_max": 1781,
-    "matched_articles_max": 173,
-    "new_alerts": 15,
-    "cve_total": 22,
-    "alerts_with_cve": 13,
-    "cve_count": 22,
+    "matched_articles_max": 179,
+    "new_alerts": 20,
+    "cve_total": 24,
+    "alerts_with_cve": 15,
+    "cve_count": 24,
     "ioc_count": 28,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2026-0020",
+      "CVE-2026-0021",
       "CVE-2026-101194",
       "CVE-2026-101197",
       "CVE-2026-101198",
@@ -36,8 +38,9 @@
       "CVE-2026-98432"
     ],
     "keywords_hit": {
-      "CVE": 13,
-      "Malware": 2
+      "CVE": 15,
+      "Malware": 4,
+      "Botnet": 1
     }
   },
   "alerts": [
@@ -494,6 +497,100 @@
         "Malware"
       ],
       "ioc_raw_text": "[IP] 91[.]108[.]240[.]156\n[IP] 107[.]189[.]16[.]215\n[IP] 107[.]189[.]27[.]46\n[IP] 107[.]189[.]27[.]233\n[IP] 178[.]16[.]54[.]222\n[IP] 193[.]57[.]9[.]17\n[IP] 193[.]57[.]9[.]155\n[IP] 216[.]126[.]231[.]122\n[IP] 158[.]173[.]51[.]187\n[Domain] blanco[.]solidity\n[Domain] crypto[.]solidity\n[Domain] ethers[.]solidity\n[Domain] hard-hat[.]hardhat\n[Domain] hardhat[.]solidity\n[Domain] jaunblanco[.]solidity\n[Domain] juanblancows[.]solidity\n[Domain] juanblanoc[.]solidity\n[Domain] juunfranbianco[.]solidity\n[Domain] juannegro[.]solidity\n[Domain] sepolia[.]solidity\n[Domain] sol[.]solidity\n[Domain] web3[.]solidity\n[Domain] vault88x[.]secure-efficient2[.]su\n[SHA256] 60d54e63622e49921750f1720ed2e1ab52fe12e37412b5a4bf8e7d85defdef11\n[SHA256] 80d2672e2599732d3c0ae2a4cd0d1e3fe4d555a60273ce33feb99db3f34d250f\n[SHA256] 9b73e7cd4e1425e770392549d8df46c706139ef476f4f7b9ac405165dc8d9696\n[SHA256] b601776817363b96295119f7221338a122d5247a35a77a64b04f286e1bbcc565\n[SHA256] c14a969fb2a07d76a88c8a258a989928680c7fed85472726137d9f00fe7a9c5e",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-16T05:01:20.925672+09:00",
+      "type": "single",
+      "title": "[NotCVE-2026-0021] Freshermeat Release Tracking Worker SSRF Allows Authenticated Users to Reach Internal Hosts and Capture GitHub Credentials",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/20",
+      "source": "SecLists Full Disclosure (취약점공개)",
+      "published": "2026-12-15T19:47:08+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-0021"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-0021",
+          "cvss_score": 8.4,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-441",
+          "description": "In hasInteractAcrossUsersFullPermission of AppInfoBase.java, there is a possible cross-user permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+          "epss_score": 0.00099,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T05:01:20.925672+09:00",
+      "type": "single",
+      "title": "[NotCVE-2026-0020] mwguerra FileManager FileStreamController Storage Mode Missing Authorization Allows Bypass of view and download Permissions",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/19",
+      "source": "SecLists Full Disclosure (취약점공개)",
+      "published": "2026-12-15T19:47:06+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-0020"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-0020",
+          "cvss_score": 8.4,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-639",
+          "description": "In parsePermissionGroup of ParsedPermissionUtils.java, there is a possible way to bypass a consent dialog to obtain permissions due to a permissions bypass. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+          "epss_score": 0.00099,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T05:01:20.925672+09:00",
+      "type": "single",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
+      "published": "2026-12-15T20:00:03+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-16T05:01:20.925672+09:00",
+      "type": "single",
+      "title": "Backdoor.Win32.BotNet.dv (ZeuS) / Cleartext Communications",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/23",
+      "source": "SecLists Full Disclosure (취약점공개)",
+      "published": "2026-12-15T19:51:33+00:00",
+      "keywords": [
+        "Botnet"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-16T05:01:20.925672+09:00",
+      "type": "single",
+      "title": "Backdoor.Win32.Agent.amt / Port Bounce Scan",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/22",
+      "source": "SecLists Full Disclosure (취약점공개)",
+      "published": "2026-12-15T19:51:31+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
     }
