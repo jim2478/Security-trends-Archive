@@ -2,21 +2,22 @@
   "date": "2026-12-15",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 18,
+    "scan_runs": 19,
     "total_articles_max": 1781,
     "matched_articles_max": 174,
-    "new_alerts": 5,
-    "cve_total": 1,
-    "alerts_with_cve": 1,
-    "cve_count": 1,
+    "new_alerts": 7,
+    "cve_total": 2,
+    "alerts_with_cve": 2,
+    "cve_count": 2,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
-      "CVE-2026-140097"
+      "CVE-2026-140097",
+      "CVE-2026-142748"
     ],
     "keywords_hit": {
-      "CVE": 3,
-      "Malware": 2
+      "CVE": 4,
+      "Malware": 4
     }
   },
   "alerts": [
@@ -97,6 +98,47 @@
       "published": "2026-12-15T07:30:30+00:00",
       "keywords": [
         "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-15T18:01:12.289400+09:00",
+      "type": "single",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
+      "published": "2026-12-15T08:55:30+00:00",
+      "keywords": [
+        "CVE",
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.9999,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-15T18:01:12.289400+09:00",
+      "type": "single",
+      "title": "AI-Assisted Supply Chain Attack Hits Hundreds of Organizations Through DEUTZ Software",
+      "url": "https://securityaffairs.com/205569/ai/ai-assisted-supply-chain-attack-hits-hundreds-of-organizations-through-deutz-software.html",
+      "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
+      "published": "2026-12-15T08:29:01+00:00",
+      "keywords": [
+        "Malware"
       ],
       "ioc_raw_text": "",
       "cve_ids": [],
