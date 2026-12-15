@@ -2,10 +2,10 @@
   "date": "2026-12-15",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 16,
+    "scan_runs": 17,
     "total_articles_max": 1781,
     "matched_articles_max": 173,
-    "new_alerts": 3,
+    "new_alerts": 4,
     "cve_total": 1,
     "alerts_with_cve": 1,
     "cve_count": 1,
@@ -16,7 +16,7 @@
     ],
     "keywords_hit": {
       "Malware": 2,
-      "CVE": 1
+      "CVE": 2
     }
   },
   "alerts": [
@@ -73,6 +73,20 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-15T16:01:02.093783+09:00",
+      "type": "single",
+      "title": "레드햇, 미공개 보안 취약점 1000건 이상 수정…AI 위협 대응 강화",
+      "url": "https://zdnet.co.kr/view/?no=20261215140315",
+      "source": "지디넷코리아 [RSS]",
+      "published": "2026-12-15T05:03:29+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
