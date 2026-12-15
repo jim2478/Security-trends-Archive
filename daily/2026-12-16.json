@@ -2,10 +2,10 @@
   "date": "2026-12-16",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 8,
+    "scan_runs": 9,
     "total_articles_max": 1781,
     "matched_articles_max": 179,
-    "new_alerts": 22,
+    "new_alerts": 23,
     "cve_total": 25,
     "alerts_with_cve": 16,
     "cve_count": 25,
@@ -40,7 +40,7 @@
     ],
     "keywords_hit": {
       "CVE": 16,
-      "Malware": 4,
+      "Malware": 5,
       "Botnet": 1,
       "DDoS": 1
     }
@@ -631,6 +631,20 @@
       "published": "2026-12-15T16:00:00+00:00",
       "keywords": [
         "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-16T08:00:56.088713+09:00",
+      "type": "single",
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "source": "Dark Reading (보안뉴스 종합) [RSS]",
+      "published": "2026-12-15T22:06:45+00:00",
+      "keywords": [
+        "Malware"
       ],
       "ioc_raw_text": "",
       "cve_ids": [],
