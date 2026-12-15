@@ -2,14 +2,14 @@
   "date": "2026-12-16",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 6,
+    "scan_runs": 7,
     "total_articles_max": 1781,
     "matched_articles_max": 179,
-    "new_alerts": 20,
-    "cve_total": 24,
-    "alerts_with_cve": 15,
-    "cve_count": 24,
-    "ioc_count": 28,
+    "new_alerts": 22,
+    "cve_total": 25,
+    "alerts_with_cve": 16,
+    "cve_count": 25,
+    "ioc_count": 43,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2026-0020",
@@ -29,6 +29,7 @@
       "CVE-2026-133110",
       "CVE-2026-135681",
       "CVE-2026-136204",
+      "CVE-2026-140097",
       "CVE-2026-146700",
       "CVE-2026-81572",
       "CVE-2026-81573",
@@ -38,9 +39,10 @@
       "CVE-2026-98432"
     ],
     "keywords_hit": {
-      "CVE": 15,
+      "CVE": 16,
       "Malware": 4,
-      "Botnet": 1
+      "Botnet": 1,
+      "DDoS": 1
     }
   },
   "alerts": [
@@ -589,6 +591,46 @@
       "published": "2026-12-15T19:51:31+00:00",
       "keywords": [
         "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-16T06:01:06.921195+09:00",
+      "type": "single",
+      "title": "Vite CVE-2026-140097: Dev Server Flaw Lets Attackers Run Code and Steal Developer Credentials",
+      "url": "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce",
+      "source": "StepSecurity (CI/CD 보안) [RSS]",
+      "published": "2026-12-15T20:16:42+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "[IP] 185[.]189[.]160[.]75\n[Domain] import[.]meta[.]glob\n[Domain] globalthis[.]process[.]getbuiltinmodule\n[Domain] server[.]prototype\n[URL] hxxp://167[.]254[.]242[.]39/cellbudget.exe\n[URL] hxxps://verify[.]windows-upgrade[.]app/api/v1/pods\n[SHA256] 35bf1856b348f637264b7afb71134048321faa68704007d0290c9bd3d4e3a76d\n[SHA256] 896689365589de4b65c11ceb1519fcc47dea3618b26d60f8e9da062e9306a4f2\n[SHA256] a120ab6379b50f874dc0f410d1fc521df366862a222f28bf9acf41a179f87852\n[SHA256] cdcb891ba42497a2b95d221e031e2c57fb0e8f1f67889e8239b6024bc8a445db\n[SHA256] d2d0aa5eb41010e60d2f914f545f79581970601e48ebbfca38b47d8e871baeba\n[SHA256] db10473b13a670f53e543dca8961e78b22b4daa72e35c1cbf49d5555a8506c4c\n[SHA256] e72acc0ac8ae5a23c1420031e20470ead4f285c3c4f5bdc9556a75d3adebe08f\n[SHA256] ed8381e7d14b8df61dc73133c030d1cce3e51c867853f192792cf5f1518516f0\n[MD5] 2800f914a7a4ba98aa9df62d316a460c",
+      "cve_ids": [
+        "CVE-2026-140097"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-140097",
+          "cvss_score": 9.1,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-116",
+          "description": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can",
+          "epss_score": 0.04779,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T06:01:06.921195+09:00",
+      "type": "single",
+      "title": "Introducing Akamai DDoS Posture Management",
+      "url": "https://www.akamai.com/blog/security/2026/dec/introducing-akamai-ddos-posture-management",
+      "source": "Akamai Blog (보안리서치/위협분석) [RSS]",
+      "published": "2026-12-15T16:00:00+00:00",
+      "keywords": [
+        "DDoS"
       ],
       "ioc_raw_text": "",
       "cve_ids": [],
