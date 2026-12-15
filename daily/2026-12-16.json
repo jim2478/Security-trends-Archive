@@ -2,17 +2,500 @@
   "date": "2026-12-16",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 1,
+    "scan_runs": 2,
     "total_articles_max": 1781,
-    "matched_articles_max": 171,
-    "new_alerts": 0,
-    "cve_total": 0,
-    "alerts_with_cve": 0,
-    "cve_count": 0,
-    "ioc_count": 0,
+    "matched_articles_max": 173,
+    "new_alerts": 15,
+    "cve_total": 22,
+    "alerts_with_cve": 13,
+    "cve_count": 22,
+    "ioc_count": 28,
     "merged_count": 0,
-    "unique_cves": [],
-    "keywords_hit": {}
+    "unique_cves": [
+      "CVE-2026-101194",
+      "CVE-2026-101197",
+      "CVE-2026-101198",
+      "CVE-2026-101199",
+      "CVE-2026-111497",
+      "CVE-2026-114938",
+      "CVE-2026-121004",
+      "CVE-2026-121005",
+      "CVE-2026-121879",
+      "CVE-2026-127148",
+      "CVE-2026-128787",
+      "CVE-2026-132613",
+      "CVE-2026-133110",
+      "CVE-2026-135681",
+      "CVE-2026-136204",
+      "CVE-2026-146700",
+      "CVE-2026-81572",
+      "CVE-2026-81573",
+      "CVE-2026-81574",
+      "CVE-2026-81575",
+      "CVE-2026-81576",
+      "CVE-2026-98432"
+    ],
+    "keywords_hit": {
+      "CVE": 13,
+      "Malware": 2
+    }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Siemens WIBU CodeMeter Runtime",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-81572",
+        "CVE-2026-81573",
+        "CVE-2026-81574",
+        "CVE-2026-81575",
+        "CVE-2026-81576"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-81572",
+          "cvss_score": 7.8,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-59",
+          "description": "In CodeMeter Runtime from version 8.40 to (excluding) 8.41a and 9.00 to (excluding) 9.10, cmu.exe --create-io --file C: creates a predictable temporary file under C:\\CM-Stick. The directory and\nfile paths are not properly checked for NTFS reparse points, such as junctions or symbolic links, before file\noperations are performed. A local attacker can create a junction at the temporary file that points to an arbitrary\nsystem path. Because CodeMeter Runtime runs with System privileges, this could al",
+          "epss_score": 0.0013,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-81573",
+          "cvss_score": 8.6,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-284 (Improper Access Control)",
+          "description": "If CodeMeter Runtime before 8.41a or 9.10 is configured as a server, the configuration command handler does not enforce network-\norigin restrictions. Commands intended only for local or same-network clients can therefore be executed by\narbitrary remote peers. An attacker can read potentially sensitive configuration data and overwrite selected values\nin Server.ini. This does include the hash of the credentials for the CodeMeter WebAdmin, enabling WebAdmin\ntakeover.",
+          "epss_score": 0.0036,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-81574",
+          "cvss_score": 8.2,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-134",
+          "description": "In CodeMeter Runtime before versions 8.41a and 9.10, the logger does not sanitize input strings in certain cases, allowing an attacker to inject printf-style format\nspecifiers. This can be used to reliably crash CodeMeter and disclose sensitive information such as process memory\nand stack canaries. The attack works locally, for example by using cmu --set-proxy to set the proxy value, and\nremotely when combined with CVE-2026-81573 by setting General.ProxyServer and then triggering this\nvulnerabil",
+          "epss_score": 0.00325,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-81575",
+          "cvss_score": 7.5,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-130",
+          "description": "If configured as a server, CodeMeter Runtime before versions 8.41a and 9.10 accepts requests with opcode 0x5e, which contain the data length and\nthe data itself. Missing bounds checking on the data length value can lead to out of bounds reads, causing a\nsegmentation fault that ultimately crashes the CodeMeter Runtime.",
+          "epss_score": 0.00278,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-81576",
+          "cvss_score": 7.7,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-639",
+          "description": "If configured as a server, CodeMeter Runtime before versions 8.41a and 9.10 issues handles per connection and relies on a cryptographically weak\nSID as sole authenticator. An attacker can brute-force the SID, recover another session's handle number, and read\nlicense information belonging to another handle.",
+          "epss_score": 0.00209,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Schneider Electric PowerLogic Engineering Suite",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-132613"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-132613",
+          "cvss_score": 8.4,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-522",
+          "description": "CWE-522: Insufficiently Protected Credentials vulnerability exists that could allow a local low-privileged user to recover sensitive database credentials due to insufficient protection of stored credential material.",
+          "epss_score": 0.0016,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-98432"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-98432",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-416 (Use After Free)",
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: free inet_opt and ireq_opt after an RCU grace period\n\ntcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the\nchild socket (newinet->inet_opt) without copying it.\n\nAnother cpu can concurrently process a retransmitted SYN for the same\nrequest socket, and send a SYNACK from tcp_check_req().\ntcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt\nunder rcu_read_lock() only, and ip_build_and_send_pkt() a",
+          "epss_score": 0.86655,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Siemens SIMATIC S7 PLCs Web Server",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-133110",
+        "CVE-2026-135681",
+        "CVE-2026-136204"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-133110",
+          "cvss_score": 8.9,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-23",
+          "description": "Affected products do not properly restrict file system access in the filebrowser of the previous web pages. This could allow an authenticated attacker with file access permissions to \"Read files\" and \"Write/delete files\"  to access system files/directories stored on the SIMATIC Memory Card, compromising confidentiality, integrity, and availability.",
+          "epss_score": 0.00739,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-135681",
+          "cvss_score": 8.5,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-352 (CSRF)",
+          "description": "The web server of the affected products does not implement sufficient request-origin verification for previous web pages AWP parameter-write operations. An attacker could exploit this by enticing a logged-in authorized user with AWP write permissions to visit a malicious website or click a specially crafted link. Successful exploitation could allow the attacker to execute unintended write operations against configured PLC memory areas to which the authorized victim user has access.",
+          "epss_score": 0.00246,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-136204",
+          "cvss_score": 2.3,
+          "cvss_severity": "LOW",
+          "cwe": "CWE-613",
+          "description": "The session management of previous web pages of affected products does not properly invalidate all active sessions upon user deletion. When a user account holding two or more concurrent previous web pages sessions is deleted, only the first matching active session is revoked. This could allow a deleted user to retain access and perform unauthorized actions through any residual active legacy sessions.",
+          "epss_score": 0.0044,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-127148"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-127148",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-787 (Out-of-bounds Write)",
+          "description": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product.",
+          "epss_score": 0.02503,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Schneider Electric Google Brotli Decoder",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-111497"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-111497",
+          "cvss_score": 9.2,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-252",
+          "description": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.\n\n\n\n\n\nUsers need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1",
+          "epss_score": 0.99998,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Siemens SCALANCE LPE9403 and LPE9423",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-101197",
+        "CVE-2026-101198"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-101197",
+          "cvss_score": 6.0,
+          "cvss_severity": "MEDIUM",
+          "cwe": "CWE-787 (Out-of-bounds Write)",
+          "description": "A vulnerability has been identified in SCALANCE LPE9403 (6GK5998-3GS00-2AC2) (All versions), SCALANCE LPE9423 (6GK5998-3GS10-2AC2) (All versions). The affected application is vulnerable to an out-of-bounds write due to insufficient validation of input length. This could allow an unauthenticated attacker with adjacent network access to corrupt memory and cause a denial-of-service condition.",
+          "epss_score": 0.00326,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-101198",
+          "cvss_score": 6.0,
+          "cvss_severity": "MEDIUM",
+          "cwe": "CWE-191",
+          "description": "A vulnerability has been identified in SCALANCE LPE9403 (6GK5998-3GS00-2AC2) (All versions), SCALANCE LPE9423 (6GK5998-3GS10-2AC2) (All versions). The affected application is vulnerable to an integer underflow due to insufficient validation of input length. This could allow an unathenticated attacker with adjacent network access to cause a denial-of-service condition.",
+          "epss_score": 0.00429,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Siemens Tecnomatix Plant Simulation",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-121004",
+        "CVE-2026-121005"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-121004",
+          "cvss_score": 7.3,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-190",
+          "description": "A vulnerability has been identified in Tecnomatix Plant Simulation V2504 (All versions < V2504.0021), Tecnomatix Plant Simulation V2606 (All versions < V2606.0008). The affected application is vulnerable to an integer overflow while parsing bitmap data in specially crafted SPP model files, which can result in a heap-based buffer overflow. This could allow an attacker to execute arbitrary code in the context of the current process if a user is tricked into opening a malicious SPP file",
+          "epss_score": 0.00209,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-121005",
+          "cvss_score": 7.3,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-195",
+          "description": "A vulnerability has been identified in Tecnomatix Plant Simulation V2504 (All versions < V2504.0021), Tecnomatix Plant Simulation V2606 (All versions < V2606.0008). The affected application does not properly validate a signed value when parsing specially crafted SPP model files, which leads to a signed to unsigned conversion error and can result in an out-of-bounds write. This could allow an attacker to execute arbitrary code in the context of the current process if a user is tricked into openin",
+          "epss_score": 0.00269,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Siemens Building X Access for Android/iOS",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-101194",
+        "CVE-2026-101199"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-101194",
+          "cvss_score": 7.1,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-323",
+          "description": "A vulnerability has been identified in Building X Access for Android (All versions < V2.3.2), Building X Access for iOS (All versions < V2.3.2). The affected application contains insufficiently unpredictable OAuth request state due to use of a fixed state value. An unauthenticated remote attacker who can cause a user to participate in a crafted authorization flow could bypass the intended request-to-callback binding and manipulate the OAuth flow.",
+          "epss_score": 0.0056,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-101199",
+          "cvss_score": 6.8,
+          "cvss_severity": "MEDIUM",
+          "cwe": "CWE-532",
+          "description": "A vulnerability has been identified in Building X Access for Android (All versions < V2.3.2), Building X Access for iOS (All versions < V2.3.2). The affected application writes OAuth access and identity tokens to system logging. An attacker with the ability to read the affected device's application logs could obtain authentication tokens and access resources authorized to those tokens.",
+          "epss_score": 0.00306,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Advance Care IP Nurse Call System",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-146700"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-146700",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Siemens Private Mendix Platform",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-114938"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-114938",
+          "cvss_score": 8.1,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-122",
+          "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and  21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle ",
+          "epss_score": 0.72539,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Siemens SICAM FCM Configurator",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-121879"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-121879",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-23",
+          "description": "A vulnerability has been identified in SICAM FCM Configurator (All versions). Directory Path Traversal that allows an attacker to overwrite local files, which subsequently can lead to arbitrary code execution.",
+          "epss_score": 0.01027,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Mitsubishi Electric GX Works3",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-128787"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-128787",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-288",
+          "description": "Authentication Bypass Using an Alternate Path or Channel vulnerability in Mitsubishi Electric GX Works3 allows a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete the protected control programs information.",
+          "epss_score": 0.00183,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying",
+      "url": "https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/",
+      "source": "Infosecurity Magazine (보안뉴스) [RSS]",
+      "published": "2026-12-15T16:00:00+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-16T01:02:53.057113+09:00",
+      "type": "single",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "source": "Palo Alto Unit42 (위협리서치) [RSS]",
+      "published": "2026-12-15T15:00:08+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "[IP] 91[.]108[.]240[.]156\n[IP] 107[.]189[.]16[.]215\n[IP] 107[.]189[.]27[.]46\n[IP] 107[.]189[.]27[.]233\n[IP] 178[.]16[.]54[.]222\n[IP] 193[.]57[.]9[.]17\n[IP] 193[.]57[.]9[.]155\n[IP] 216[.]126[.]231[.]122\n[IP] 158[.]173[.]51[.]187\n[Domain] blanco[.]solidity\n[Domain] crypto[.]solidity\n[Domain] ethers[.]solidity\n[Domain] hard-hat[.]hardhat\n[Domain] hardhat[.]solidity\n[Domain] jaunblanco[.]solidity\n[Domain] juanblancows[.]solidity\n[Domain] juanblanoc[.]solidity\n[Domain] juunfranbianco[.]solidity\n[Domain] juannegro[.]solidity\n[Domain] sepolia[.]solidity\n[Domain] sol[.]solidity\n[Domain] web3[.]solidity\n[Domain] vault88x[.]secure-efficient2[.]su\n[SHA256] 60d54e63622e49921750f1720ed2e1ab52fe12e37412b5a4bf8e7d85defdef11\n[SHA256] 80d2672e2599732d3c0ae2a4cd0d1e3fe4d555a60273ce33feb99db3f34d250f\n[SHA256] 9b73e7cd4e1425e770392549d8df46c706139ef476f4f7b9ac405165dc8d9696\n[SHA256] b601776817363b96295119f7221338a122d5247a35a77a64b04f286e1bbcc565\n[SHA256] c14a969fb2a07d76a88c8a258a989928680c7fed85472726137d9f00fe7a9c5e",
+      "cve_ids": [],
+      "cve_details": []
+    }
+  ]
 }
