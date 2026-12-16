@@ -2,13 +2,13 @@
   "date": "2026-12-17",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 1,
-    "total_articles_max": 1761,
-    "matched_articles_max": 178,
-    "new_alerts": 2,
-    "cve_total": 3,
-    "alerts_with_cve": 2,
-    "cve_count": 3,
+    "scan_runs": 2,
+    "total_articles_max": 1781,
+    "matched_articles_max": 179,
+    "new_alerts": 3,
+    "cve_total": 4,
+    "alerts_with_cve": 3,
+    "cve_count": 4,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
@@ -17,7 +17,7 @@
       "CVE-2026-142383"
     ],
     "keywords_hit": {
-      "CVE": 2
+      "CVE": 3
     }
   },
   "alerts": [
@@ -64,6 +64,32 @@
       "url": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html",
       "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
       "published": "2026-12-16T14:54:12+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-120017"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-120017",
+          "cvss_score": 10.0,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-347",
+          "description": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on c",
+          "epss_score": 0.0044,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T01:01:04.066124+09:00",
+      "type": "single",
+      "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-16T15:05:35+00:00",
       "keywords": [
         "CVE"
       ],
