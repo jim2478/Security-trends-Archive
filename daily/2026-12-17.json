@@ -2,13 +2,13 @@
   "date": "2026-12-17",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 8,
+    "scan_runs": 9,
     "total_articles_max": 1781,
     "matched_articles_max": 182,
-    "new_alerts": 10,
-    "cve_total": 8,
-    "alerts_with_cve": 6,
-    "cve_count": 8,
+    "new_alerts": 12,
+    "cve_total": 10,
+    "alerts_with_cve": 8,
+    "cve_count": 10,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
@@ -16,10 +16,11 @@
       "CVE-2026-120017",
       "CVE-2026-131524",
       "CVE-2026-142383",
+      "CVE-2026-142748",
       "CVE-2026-145930"
     ],
     "keywords_hit": {
-      "CVE": 6,
+      "CVE": 8,
       "Malware": 4
     }
   },
@@ -255,6 +256,58 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-17T08:01:12.329969+09:00",
+      "type": "single",
+      "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
+      "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
+      "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
+      "published": "2026-12-16T22:01:39+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.99986,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T08:01:12.329969+09:00",
+      "type": "single",
+      "title": "[긴급] 시스코 VPN 최고 위험도 취약점 CVSS 10.0…국내 기업·기관 긴급 패치 및 조사 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210289",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-17T07:34:49+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-131524"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-131524",
+          "cvss_score": 10.0,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-122",
+          "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, r",
+          "epss_score": null,
+          "kev": true
+        }
+      ]
     }
   ]
 }
