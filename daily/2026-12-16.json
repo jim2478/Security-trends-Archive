@@ -2,10 +2,10 @@
   "date": "2026-12-16",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 20,
+    "scan_runs": 21,
     "total_articles_max": 1781,
     "matched_articles_max": 179,
-    "new_alerts": 27,
+    "new_alerts": 29,
     "cve_total": 30,
     "alerts_with_cve": 20,
     "cve_count": 30,
@@ -43,9 +43,9 @@
     ],
     "keywords_hit": {
       "CVE": 20,
-      "Malware": 5,
-      "Botnet": 1,
-      "DDoS": 1
+      "Malware": 6,
+      "DDoS": 2,
+      "Botnet": 1
     }
   },
   "alerts": [
@@ -766,6 +766,34 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T20:01:12.176865+09:00",
+      "type": "single",
+      "title": "ISP DDOS Protection for Customers: Who Covers What",
+      "url": "https://www.ddosinfo.com/ddos-protection/isp-ddos-protection-for-customers/",
+      "source": "DDoS Info [RSS]",
+      "published": "2026-12-16T09:00:42+00:00",
+      "keywords": [
+        "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-16T20:01:12.176865+09:00",
+      "type": "single",
+      "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+      "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+      "source": "The Record by Recorded Future (위협뉴스) [RSS]",
+      "published": "2026-12-16T07:00:00+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
