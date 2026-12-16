@@ -2,13 +2,13 @@
   "date": "2026-12-17",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 2,
+    "scan_runs": 3,
     "total_articles_max": 1781,
     "matched_articles_max": 179,
-    "new_alerts": 3,
-    "cve_total": 4,
-    "alerts_with_cve": 3,
-    "cve_count": 4,
+    "new_alerts": 5,
+    "cve_total": 6,
+    "alerts_with_cve": 4,
+    "cve_count": 6,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
@@ -17,7 +17,8 @@
       "CVE-2026-142383"
     ],
     "keywords_hit": {
-      "CVE": 3
+      "CVE": 4,
+      "Malware": 1
     }
   },
   "alerts": [
@@ -108,6 +109,56 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T02:01:16.677818+09:00",
+      "type": "single",
+      "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-16T16:36:21+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-142383",
+        "CVE-2025-64446"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142383",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-22 (Path Traversal)",
+          "description": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+          "epss_score": 0.02469,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2025-64446",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-23",
+          "description": "A relative path traversal vulnerability in Fortinet FortiWeb 8.0.0 through 8.0.1, FortiWeb 7.6.0 through 7.6.4, FortiWeb 7.4.0 through 7.4.9, FortiWeb 7.2.0 through 7.2.11, FortiWeb 7.0.0 through 7.0.11 may allow an attacker to execute administrative commands on the system via crafted HTTP or HTTPS requests.",
+          "epss_score": 0.91999,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T02:01:16.677818+09:00",
+      "type": "single",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-16T15:16:11+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
