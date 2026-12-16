@@ -2,10 +2,10 @@
   "date": "2026-12-17",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 3,
+    "scan_runs": 4,
     "total_articles_max": 1781,
     "matched_articles_max": 179,
-    "new_alerts": 5,
+    "new_alerts": 6,
     "cve_total": 6,
     "alerts_with_cve": 4,
     "cve_count": 6,
@@ -18,7 +18,7 @@
     ],
     "keywords_hit": {
       "CVE": 4,
-      "Malware": 1
+      "Malware": 2
     }
   },
   "alerts": [
@@ -153,6 +153,20 @@
       "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
       "source": "The Hacker News (보안뉴스 종합) [RSS]",
       "published": "2026-12-16T15:16:11+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-17T03:01:11.538053+09:00",
+      "type": "single",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-16T17:00:55+00:00",
       "keywords": [
         "Malware"
       ],
