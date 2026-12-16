@@ -2,10 +2,10 @@
   "date": "2026-12-17",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 6,
+    "scan_runs": 7,
     "total_articles_max": 1781,
     "matched_articles_max": 182,
-    "new_alerts": 9,
+    "new_alerts": 10,
     "cve_total": 8,
     "alerts_with_cve": 6,
     "cve_count": 8,
@@ -20,7 +20,7 @@
     ],
     "keywords_hit": {
       "CVE": 6,
-      "Malware": 3
+      "Malware": 4
     }
   },
   "alerts": [
@@ -235,6 +235,20 @@
       "url": "https://securityaffairs.com/205732/malware/germany-warns-android-users-of-keenadu-malware-infections-through-device-pop-ups.html",
       "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
       "published": "2026-12-16T19:15:29+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-17T06:01:13.755919+09:00",
+      "type": "single",
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "source": "Dark Reading (보안뉴스 종합) [RSS]",
+      "published": "2026-12-16T20:38:20+00:00",
       "keywords": [
         "Malware"
       ],
