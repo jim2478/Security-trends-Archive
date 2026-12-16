@@ -2,13 +2,13 @@
   "date": "2026-12-16",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 18,
+    "scan_runs": 19,
     "total_articles_max": 1781,
     "matched_articles_max": 179,
-    "new_alerts": 26,
-    "cve_total": 28,
-    "alerts_with_cve": 19,
-    "cve_count": 28,
+    "new_alerts": 27,
+    "cve_total": 30,
+    "alerts_with_cve": 20,
+    "cve_count": 30,
     "ioc_count": 43,
     "merged_count": 0,
     "unique_cves": [
@@ -32,6 +32,7 @@
       "CVE-2026-135681",
       "CVE-2026-136204",
       "CVE-2026-140097",
+      "CVE-2026-142119",
       "CVE-2026-146700",
       "CVE-2026-81572",
       "CVE-2026-81573",
@@ -41,7 +42,7 @@
       "CVE-2026-98432"
     ],
     "keywords_hit": {
-      "CVE": 19,
+      "CVE": 20,
       "Malware": 5,
       "Botnet": 1,
       "DDoS": 1
@@ -726,6 +727,42 @@
           "cwe": "CWE-287 (Authentication Bypass)",
           "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Pl",
           "epss_score": 0.20709,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T18:01:06.944205+09:00",
+      "type": "single",
+      "title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
+      "published": "2026-12-16T08:13:48+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-123903",
+        "CVE-2026-142119"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-123903",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-287 (Authentication Bypass)",
+          "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Pl",
+          "epss_score": 0.20709,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-142119",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-345",
+          "description": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+          "epss_score": 0.05861,
           "kev": true
         }
       ]
