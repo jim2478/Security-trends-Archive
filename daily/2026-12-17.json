@@ -2,23 +2,25 @@
   "date": "2026-12-17",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 5,
+    "scan_runs": 6,
     "total_articles_max": 1781,
-    "matched_articles_max": 179,
-    "new_alerts": 6,
-    "cve_total": 6,
-    "alerts_with_cve": 4,
-    "cve_count": 6,
+    "matched_articles_max": 182,
+    "new_alerts": 9,
+    "cve_total": 8,
+    "alerts_with_cve": 6,
+    "cve_count": 8,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2025-64446",
       "CVE-2026-120017",
-      "CVE-2026-142383"
+      "CVE-2026-131524",
+      "CVE-2026-142383",
+      "CVE-2026-145930"
     ],
     "keywords_hit": {
-      "CVE": 4,
-      "Malware": 2
+      "CVE": 6,
+      "Malware": 3
     }
   },
   "alerts": [
@@ -167,6 +169,72 @@
       "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
       "source": "The Hacker News (보안뉴스 종합) [RSS]",
       "published": "2026-12-16T17:00:55+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-17T05:01:33.372154+09:00",
+      "type": "single",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-16T19:26:51+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-145930"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-145930",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: set the copy cursor before cloning plaintext\n\ntls_sw_sendmsg_locked() copies into the open record by cloning space\nwith tls_clone_plaintext_msg() and filling it with\nsk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak\nas left by whatever last added to the record. The copy trusts other\npaths to leave that cursor in the right state, and they have not.\n\nSince commit d829e9c4112b (\"tls: convert to generic sk_m",
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T05:01:33.372154+09:00",
+      "type": "single",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-16T18:49:03+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-131524"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-131524",
+          "cvss_score": 10.0,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-122",
+          "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, r",
+          "epss_score": null,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T05:01:33.372154+09:00",
+      "type": "single",
+      "title": "Germany warns Android users of Keenadu malware infections through device pop-ups",
+      "url": "https://securityaffairs.com/205732/malware/germany-warns-android-users-of-keenadu-malware-infections-through-device-pop-ups.html",
+      "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
+      "published": "2026-12-16T19:15:29+00:00",
       "keywords": [
         "Malware"
       ],
