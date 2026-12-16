@@ -2,15 +2,15 @@
   "date": "2026-12-16",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 21,
+    "scan_runs": 22,
     "total_articles_max": 1781,
     "matched_articles_max": 179,
-    "new_alerts": 29,
-    "cve_total": 30,
-    "alerts_with_cve": 20,
-    "cve_count": 30,
+    "new_alerts": 32,
+    "cve_total": 34,
+    "alerts_with_cve": 23,
+    "cve_count": 34,
     "ioc_count": 43,
-    "merged_count": 0,
+    "merged_count": 1,
     "unique_cves": [
       "CVE-2026-0020",
       "CVE-2026-0021",
@@ -20,6 +20,7 @@
       "CVE-2026-101199",
       "CVE-2026-111497",
       "CVE-2026-114938",
+      "CVE-2026-120017",
       "CVE-2026-121004",
       "CVE-2026-121005",
       "CVE-2026-121879",
@@ -33,7 +34,9 @@
       "CVE-2026-136204",
       "CVE-2026-140097",
       "CVE-2026-142119",
+      "CVE-2026-142748",
       "CVE-2026-146700",
+      "CVE-2026-151084",
       "CVE-2026-81572",
       "CVE-2026-81573",
       "CVE-2026-81574",
@@ -42,7 +45,7 @@
       "CVE-2026-98432"
     ],
     "keywords_hit": {
-      "CVE": 20,
+      "CVE": 23,
       "Malware": 6,
       "DDoS": 2,
       "Botnet": 1
@@ -794,6 +797,92 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-16T21:01:19.514251+09:00",
+      "type": "single",
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-16T11:24:34+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-151084"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-151084",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": "CWE-95",
+          "description": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags.\n\nImage::ExifTool reads and writes meta information.\n\nGetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, an",
+          "epss_score": 0.0042,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T21:01:19.514251+09:00",
+      "type": "merged",
+      "cve_ids": [
+        "CVE-2026-120017"
+      ],
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "sources": [
+        {
+          "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+          "source": "The Hacker News (보안뉴스 종합) [RSS]"
+        },
+        {
+          "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+          "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+          "source": "SecurityWeek (보안뉴스 종합) [RSS]"
+        }
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-120017",
+          "cvss_score": 10.0,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-347",
+          "description": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on c",
+          "epss_score": 0.0044,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-16T21:01:19.514251+09:00",
+      "type": "single",
+      "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-16T11:04:57+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.99992,
+          "kev": true
+        }
+      ]
     }
   ]
 }
