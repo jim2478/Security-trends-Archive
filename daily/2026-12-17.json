@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-17",
+  "tz": "Asia/Seoul",
+  "stats": {
+    "scan_runs": 1,
+    "total_articles_max": 1761,
+    "matched_articles_max": 178,
+    "new_alerts": 2,
+    "cve_total": 3,
+    "alerts_with_cve": 2,
+    "cve_count": 3,
+    "ioc_count": 0,
+    "merged_count": 0,
+    "unique_cves": [
+      "CVE-2025-64446",
+      "CVE-2026-120017",
+      "CVE-2026-142383"
+    ],
+    "keywords_hit": {
+      "CVE": 2
+    }
+  },
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-17T00:01:21.592080+09:00",
+      "type": "single",
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "source": "SecurityWeek (보안뉴스 종합) [RSS]",
+      "published": "2026-12-16T14:22:28+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-142383",
+        "CVE-2025-64446"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142383",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-22 (Path Traversal)",
+          "description": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+          "epss_score": 0.02469,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2025-64446",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-23",
+          "description": "A relative path traversal vulnerability in Fortinet FortiWeb 8.0.0 through 8.0.1, FortiWeb 7.6.0 through 7.6.4, FortiWeb 7.4.0 through 7.4.9, FortiWeb 7.2.0 through 7.2.11, FortiWeb 7.0.0 through 7.0.11 may allow an attacker to execute administrative commands on the system via crafted HTTP or HTTPS requests.",
+          "epss_score": 0.91999,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T00:01:21.592080+09:00",
+      "type": "single",
+      "title": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
+      "url": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html",
+      "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
+      "published": "2026-12-16T14:54:12+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-120017"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-120017",
+          "cvss_score": 10.0,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-347",
+          "description": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on c",
+          "epss_score": 0.0044,
+          "kev": false
+        }
+      ]
+    }
+  ]
+}
