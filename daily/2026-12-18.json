@@ -2,14 +2,14 @@
   "date": "2026-12-18",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 3,
+    "scan_runs": 4,
     "total_articles_max": 1781,
     "matched_articles_max": 183,
-    "new_alerts": 6,
+    "new_alerts": 8,
     "cve_total": 7,
     "alerts_with_cve": 5,
     "cve_count": 7,
-    "ioc_count": 0,
+    "ioc_count": 2,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2026-120017",
@@ -22,7 +22,7 @@
     ],
     "keywords_hit": {
       "CVE": 5,
-      "Malware": 1
+      "Malware": 3
     }
   },
   "alerts": [
@@ -189,6 +189,34 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-18T03:01:27.993076+09:00",
+      "type": "single",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
+      "published": "2026-12-17T17:32:37+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-18T03:01:27.993076+09:00",
+      "type": "single",
+      "title": "Automated C2 Extraction For The Warden Information Stealer",
+      "url": "https://www.zscaler.com/blogs/security-research/automated-c2-extraction-warden-information-stealer",
+      "source": "Zscaler ThreatLabz (위협연구) [RSS]",
+      "published": "2026-12-17T17:41:24+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "[SHA256] 4278827f081f297490d6d26d4d84cd0618ce7d7835cef867e3cee587e550f6cc\n[SHA256] e38566d272c3815254dd202e625dd9b51f552803ca0cb7a7064386058678cd6f",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
