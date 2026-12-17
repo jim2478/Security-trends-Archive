@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-18",
+  "tz": "Asia/Seoul",
+  "stats": {
+    "scan_runs": 1,
+    "total_articles_max": 1781,
+    "matched_articles_max": 183,
+    "new_alerts": 3,
+    "cve_total": 2,
+    "alerts_with_cve": 2,
+    "cve_count": 2,
+    "ioc_count": 0,
+    "merged_count": 0,
+    "unique_cves": [
+      "CVE-2026-120017",
+      "CVE-2026-145705"
+    ],
+    "keywords_hit": {
+      "CVE": 2,
+      "Malware": 1
+    }
+  },
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-18T00:01:16.908536+09:00",
+      "type": "single",
+      "title": "SAP 넷위버 최고 위험도 취약점 실제 악용…기업 ERP 관리자 계정 탈취 위협",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210329",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-17T23:36:23+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-120017"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-120017",
+          "cvss_score": 10.0,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-347",
+          "description": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on c",
+          "epss_score": 0.00968,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-18T00:01:16.908536+09:00",
+      "type": "single",
+      "title": "MS 윈도우 서버 ‘IIS2Bleed’ 취약점 실제 공격에 악용…보안 패치 서둘러야",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210327",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-17T23:26:44+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-145705"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-145705",
+          "cvss_score": 7.5,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-125 (Out-of-bounds Read)",
+          "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+          "epss_score": 0.74583,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-18T00:01:16.908536+09:00",
+      "type": "single",
+      "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-17T14:14:07+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    }
+  ]
+}
