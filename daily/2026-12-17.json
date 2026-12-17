@@ -2,13 +2,13 @@
   "date": "2026-12-17",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 20,
+    "scan_runs": 21,
     "total_articles_max": 1781,
     "matched_articles_max": 184,
-    "new_alerts": 22,
-    "cve_total": 17,
-    "alerts_with_cve": 14,
-    "cve_count": 17,
+    "new_alerts": 24,
+    "cve_total": 24,
+    "alerts_with_cve": 16,
+    "cve_count": 24,
     "ioc_count": 1,
     "merged_count": 0,
     "unique_cves": [
@@ -17,6 +17,10 @@
       "CVE-2026-120017",
       "CVE-2026-123903",
       "CVE-2026-131524",
+      "CVE-2026-131525",
+      "CVE-2026-131526",
+      "CVE-2026-131527",
+      "CVE-2026-131529",
       "CVE-2026-142383",
       "CVE-2026-142748",
       "CVE-2026-145930",
@@ -24,8 +28,8 @@
       "CVE-2026-43499"
     ],
     "keywords_hit": {
-      "CVE": 15,
-      "Malware": 7
+      "CVE": 16,
+      "Malware": 8
     }
   },
   "alerts": [
@@ -505,6 +509,108 @@
       "title": "New GhostBroker Android malware uses 133 exploits to root devices",
       "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
       "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
+      "published": "2026-12-17T10:00:00+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-43499",
+        "CVE-2026-43284"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-43499",
+          "cvss_score": 7.8,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-416 (Use After Free)",
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nrtmutex: Use waiter::task instead of current in remove_waiter()\n\nremove_waiter() is used by the slowlock paths, but it is also used for\nproxy-lock rollback in rt_mutex_start_proxy_lock() when invoked from\nfutex_requeue().\n\nIn the latter case waiter::task is not current, but remove_waiter()\noperates on current for the dequeue operation. That results in several\nproblems:\n\n  1) the rbtree dequeue happens without waiter::task::pi_l",
+          "epss_score": 0.01688,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-43284",
+          "cvss_score": 8.8,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-123",
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: esp: avoid in-place decrypt on shared skb frags\n\nMSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP\nmarks such skbs with SKBFL_SHARED_FRAG after skb_splice_from_iter(),\nso later paths that may modify packet data can first make a private\ncopy. The IPv4/IPv6 datagram append paths did not set this flag when\nsplicing pages into UDP skbs.\n\nThat leaves an ESP-in-UDP packet made from shared pipe pages looking\n",
+          "epss_score": 0.99265,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T20:01:07.734361+09:00",
+      "type": "single",
+      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+      "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+      "source": "SecurityWeek (보안뉴스 종합) [RSS]",
+      "published": "2026-12-17T10:37:49+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-131524",
+        "CVE-2026-131525",
+        "CVE-2026-131527",
+        "CVE-2026-131526",
+        "CVE-2026-131529"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-131524",
+          "cvss_score": 10.0,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-122",
+          "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, r",
+          "epss_score": null,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-131525",
+          "cvss_score": 7.4,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-1259",
+          "description": "A vulnerability in the remote access SSL VPN user authentication process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to obtain a remote VPN SSL connection with no authentication required.\r\n\r\nThis vulnerability is due to a logic error during user authentication. An attacker could exploit this vulnerability by authenticating with a password that could be rejected and leave a stale remote access VPN authentication handle. A suc",
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-131527",
+          "cvss_score": 6.8,
+          "cvss_severity": "MEDIUM",
+          "cwe": "CWE-1294",
+          "description": "A vulnerability in the remote access SSL VPN login process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to hijack an in-progress login attempt by another user and successfully connect with no password.\r\n\r\nThis vulnerability is due to incorrect generation and validation of the login request. An attacker could exploit this vulnerability by generating a login request that refers to a previously staged remote access SSL VPN authe",
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-131526",
+          "cvss_score": 6.8,
+          "cvss_severity": "MEDIUM",
+          "cwe": "CWE-1294",
+          "description": "A vulnerability in the remote access SSL VPN login process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to cancel the in-progress multifactor authentication or password challenge login of another user.\r\n\r\nThis vulnerability is due to predictable fields in the authentication request. An attacker could exploit this vulnerability by starting a malicious remote access SSL VPN login for reconnaissance purposes. A successful exploi",
+          "epss_score": null,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-131529",
+          "cvss_score": 5.3,
+          "cvss_severity": "MEDIUM",
+          "cwe": "CWE-187",
+          "description": "A vulnerability in the remote access SSL VPN authentication feature of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to hijack a pending VPN session of another user.\r\n\r\nThis vulnerability is due to an insufficient string comparison. An attacker could exploit this vulnerability by sending crafted HTTP traffic to an affected device. A successful exploit could allow the attacker to hijack a pending VPN session of another user.",
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T20:01:07.734361+09:00",
+      "type": "single",
+      "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
+      "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+      "source": "The Record by Recorded Future (위협뉴스) [RSS]",
       "published": "2026-12-17T10:00:00+00:00",
       "keywords": [
         "Malware"
