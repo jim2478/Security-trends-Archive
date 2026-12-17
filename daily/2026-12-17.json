@@ -2,10 +2,10 @@
   "date": "2026-12-17",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 18,
+    "scan_runs": 19,
     "total_articles_max": 1781,
     "matched_articles_max": 184,
-    "new_alerts": 18,
+    "new_alerts": 21,
     "cve_total": 15,
     "alerts_with_cve": 13,
     "cve_count": 15,
@@ -22,8 +22,8 @@
       "CVE-2026-145930"
     ],
     "keywords_hit": {
-      "CVE": 13,
-      "Malware": 5
+      "CVE": 15,
+      "Malware": 6
     }
   },
   "alerts": [
@@ -454,6 +454,48 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T18:01:12.365292+09:00",
+      "type": "single",
+      "title": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-17T08:46:46+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-17T18:01:12.365292+09:00",
+      "type": "single",
+      "title": "Harness automates container image hardening to accelerate zero-day remediation",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-17T08:43:03+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-17T18:01:12.365292+09:00",
+      "type": "single",
+      "title": "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-17T08:00:12+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
