@@ -2,13 +2,13 @@
   "date": "2026-12-17",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 23,
+    "scan_runs": 24,
     "total_articles_max": 1781,
     "matched_articles_max": 184,
-    "new_alerts": 27,
-    "cve_total": 28,
-    "alerts_with_cve": 18,
-    "cve_count": 28,
+    "new_alerts": 31,
+    "cve_total": 29,
+    "alerts_with_cve": 19,
+    "cve_count": 29,
     "ioc_count": 1,
     "merged_count": 0,
     "unique_cves": [
@@ -30,8 +30,8 @@
       "CVE-2026-43499"
     ],
     "keywords_hit": {
-      "CVE": 18,
-      "Malware": 9,
+      "CVE": 19,
+      "Malware": 12,
       "Botnet": 1
     }
   },
@@ -725,6 +725,74 @@
       "published": "2026-12-17T13:00:00+00:00",
       "keywords": [
         "Botnet",
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-17T23:01:11.303232+09:00",
+      "type": "single",
+      "title": "NemesIIS Attacks: EtherSnake Backdoor Can Survive Patching on Microsoft IIS Servers",
+      "url": "https://any.run/cybersecurity-blog/nemesiis-ethersnake-backdoor/",
+      "source": "ANY.RUN (악성코드샌드박스분석) [RSS]",
+      "published": "2026-12-17T13:04:33+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.99986,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T23:01:11.303232+09:00",
+      "type": "single",
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-17T12:57:41+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-17T23:01:11.303232+09:00",
+      "type": "single",
+      "title": "Holiday shopping? Don’t let scammers spoil the fun",
+      "url": "https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun",
+      "source": "Malwarebytes Labs (악성코드/스캠) [RSS]",
+      "published": "2026-12-17T13:45:00+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-17T23:01:11.303232+09:00",
+      "type": "single",
+      "title": "Germany commandeers Android malware to alert victims to device infections",
+      "url": "https://therecord.media/germany-android-malware-infection",
+      "source": "The Record by Recorded Future (위협뉴스) [RSS]",
+      "published": "2026-12-17T13:00:00+00:00",
+      "keywords": [
         "Malware"
       ],
       "ioc_raw_text": "",
