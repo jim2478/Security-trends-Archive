@@ -2,18 +2,19 @@
   "date": "2026-12-17",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 21,
+    "scan_runs": 22,
     "total_articles_max": 1781,
     "matched_articles_max": 184,
-    "new_alerts": 24,
-    "cve_total": 24,
-    "alerts_with_cve": 16,
-    "cve_count": 24,
+    "new_alerts": 25,
+    "cve_total": 27,
+    "alerts_with_cve": 17,
+    "cve_count": 27,
     "ioc_count": 1,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2023-20867",
       "CVE-2025-64446",
+      "CVE-2026-105519",
       "CVE-2026-120017",
       "CVE-2026-123903",
       "CVE-2026-131524",
@@ -23,12 +24,13 @@
       "CVE-2026-131529",
       "CVE-2026-142383",
       "CVE-2026-142748",
+      "CVE-2026-145705",
       "CVE-2026-145930",
       "CVE-2026-43284",
       "CVE-2026-43499"
     ],
     "keywords_hit": {
-      "CVE": 16,
+      "CVE": 17,
       "Malware": 8
     }
   },
@@ -638,6 +640,52 @@
           "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: esp: avoid in-place decrypt on shared skb frags\n\nMSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP\nmarks such skbs with SKBFL_SHARED_FRAG after skb_splice_from_iter(),\nso later paths that may modify packet data can first make a private\ncopy. The IPv4/IPv6 datagram append paths did not set this flag when\nsplicing pages into UDP skbs.\n\nThat leaves an ESP-in-UDP packet made from shared pipe pages looking\n",
           "epss_score": 0.99265,
           "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T21:01:02.506308+09:00",
+      "type": "single",
+      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+      "source": "SecurityWeek (보안뉴스 종합) [RSS]",
+      "published": "2026-12-17T11:53:15+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-145705",
+        "CVE-2026-142748",
+        "CVE-2026-105519"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-145705",
+          "cvss_score": 7.5,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-125 (Out-of-bounds Read)",
+          "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+          "epss_score": 0.76908,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.99986,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-105519",
+          "cvss_score": 8.1,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-41",
+          "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.95761,
+          "kev": true
         }
       ]
     }
