@@ -2,25 +2,27 @@
   "date": "2026-12-17",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 10,
+    "scan_runs": 11,
     "total_articles_max": 1781,
-    "matched_articles_max": 182,
-    "new_alerts": 12,
-    "cve_total": 10,
-    "alerts_with_cve": 8,
-    "cve_count": 10,
+    "matched_articles_max": 184,
+    "new_alerts": 15,
+    "cve_total": 13,
+    "alerts_with_cve": 11,
+    "cve_count": 13,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2023-20867",
       "CVE-2025-64446",
       "CVE-2026-120017",
+      "CVE-2026-123903",
       "CVE-2026-131524",
       "CVE-2026-142383",
       "CVE-2026-142748",
       "CVE-2026-145930"
     ],
     "keywords_hit": {
-      "CVE": 8,
+      "CVE": 11,
       "Malware": 4
     }
   },
@@ -305,6 +307,84 @@
           "cwe": "CWE-122",
           "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, r",
           "epss_score": null,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T10:01:11.118409+09:00",
+      "type": "single",
+      "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-17T09:47:37+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2023-20867"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2023-20867",
+          "cvss_score": 3.9,
+          "cvss_severity": "LOW",
+          "cwe": "CWE-287 (Authentication Bypass)",
+          "description": "A fully compromised ESXi host can force VMware Tools to fail to authenticate host-to-guest operations, impacting the confidentiality and integrity of the guest virtual machine.",
+          "epss_score": 0.13638,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T10:01:11.118409+09:00",
+      "type": "single",
+      "title": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-17T09:40:31+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-145930"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-145930",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: set the copy cursor before cloning plaintext\n\ntls_sw_sendmsg_locked() copies into the open record by cloning space\nwith tls_clone_plaintext_msg() and filling it with\nsk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak\nas left by whatever last added to the record. The copy trusts other\npaths to leave that cursor in the right state, and they have not.\n\nSince commit d829e9c4112b (\"tls: convert to generic sk_m",
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T10:01:11.118409+09:00",
+      "type": "single",
+      "title": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-17T09:28:32+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-123903"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-123903",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-287 (Authentication Bypass)",
+          "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Pl",
+          "epss_score": 0.8524,
           "kev": true
         }
       ]
