@@ -2,14 +2,14 @@
   "date": "2026-12-17",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 16,
+    "scan_runs": 17,
     "total_articles_max": 1781,
     "matched_articles_max": 184,
-    "new_alerts": 16,
-    "cve_total": 13,
-    "alerts_with_cve": 11,
-    "cve_count": 13,
-    "ioc_count": 0,
+    "new_alerts": 18,
+    "cve_total": 15,
+    "alerts_with_cve": 13,
+    "cve_count": 15,
+    "ioc_count": 1,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2023-20867",
@@ -22,7 +22,7 @@
       "CVE-2026-145930"
     ],
     "keywords_hit": {
-      "CVE": 11,
+      "CVE": 13,
       "Malware": 5
     }
   },
@@ -402,6 +402,58 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-17T16:01:10.887500+09:00",
+      "type": "single",
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-17T05:16:22+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-142383"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142383",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-22 (Path Traversal)",
+          "description": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+          "epss_score": 0.02469,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-17T16:01:10.887500+09:00",
+      "type": "single",
+      "title": "NemesIIS 공격이 IIS 서버에 남긴 흔적: 웹쉘 7,366개, w3wp.exe 의심 실행 최대 31배 증가",
+      "url": "https://asec.ahnlab.com/ko/97157/",
+      "source": "AhnLab ASEC (악성코드분석) [RSS]",
+      "published": "2026-12-17T05:52:55+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "[CVE] CVE-2026-142748",
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.99986,
+          "kev": true
+        }
+      ]
     }
   ]
 }
