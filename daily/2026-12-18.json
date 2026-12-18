@@ -2,10 +2,10 @@
   "date": "2026-12-18",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 18,
+    "scan_runs": 19,
     "total_articles_max": 1781,
     "matched_articles_max": 183,
-    "new_alerts": 12,
+    "new_alerts": 14,
     "cve_total": 11,
     "alerts_with_cve": 9,
     "cve_count": 11,
@@ -25,8 +25,8 @@
       "CVE-2026-44031"
     ],
     "keywords_hit": {
-      "CVE": 9,
-      "Malware": 3
+      "CVE": 10,
+      "Malware": 4
     }
   },
   "alerts": [
@@ -325,6 +325,34 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-18T18:01:03.089132+09:00",
+      "type": "single",
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
+      "published": "2026-12-18T08:13:51+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-18T18:01:03.089132+09:00",
+      "type": "single",
+      "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+      "url": "https://blog.qualys.com/category/product-tech",
+      "source": "Qualys Blog (취약점관리) [RSS]",
+      "published": "2026-12-18T08:25:22+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
