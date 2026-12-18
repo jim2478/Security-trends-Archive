@@ -2,13 +2,13 @@
   "date": "2026-12-18",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 12,
+    "scan_runs": 13,
     "total_articles_max": 1781,
     "matched_articles_max": 183,
-    "new_alerts": 8,
-    "cve_total": 7,
-    "alerts_with_cve": 5,
-    "cve_count": 7,
+    "new_alerts": 9,
+    "cve_total": 8,
+    "alerts_with_cve": 6,
+    "cve_count": 8,
     "ioc_count": 2,
     "merged_count": 0,
     "unique_cves": [
@@ -18,10 +18,11 @@
       "CVE-2026-125131",
       "CVE-2026-145705",
       "CVE-2026-147536",
+      "CVE-2026-151113",
       "CVE-2026-44031"
     ],
     "keywords_hit": {
-      "CVE": 5,
+      "CVE": 6,
       "Malware": 3
     }
   },
@@ -217,6 +218,32 @@
       "ioc_raw_text": "[SHA256] 4278827f081f297490d6d26d4d84cd0618ce7d7835cef867e3cee587e550f6cc\n[SHA256] e38566d272c3815254dd202e625dd9b51f552803ca0cb7a7064386058678cd6f",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-18T12:01:24.466976+09:00",
+      "type": "single",
+      "title": "PHP, 아파치 연동 모듈의 치명적 취약점 2건 수정…웹서버 권한으로 코드 실행 가능",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210338",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-18T11:06:42+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-151113"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-151113",
+          "cvss_score": 9.2,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-416 (Use After Free)",
+          "description": "PHP Apache module use-after-free during internal redirects.\n\nPHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, ",
+          "epss_score": null,
+          "kev": false
+        }
+      ]
     }
   ]
 }
