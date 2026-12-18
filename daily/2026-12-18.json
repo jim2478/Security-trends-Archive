@@ -2,13 +2,13 @@
   "date": "2026-12-18",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 23,
+    "scan_runs": 24,
     "total_articles_max": 1781,
     "matched_articles_max": 183,
-    "new_alerts": 19,
-    "cve_total": 17,
-    "alerts_with_cve": 12,
-    "cve_count": 17,
+    "new_alerts": 20,
+    "cve_total": 18,
+    "alerts_with_cve": 13,
+    "cve_count": 18,
     "ioc_count": 2,
     "merged_count": 0,
     "unique_cves": [
@@ -31,7 +31,7 @@
       "CVE-2026-44031"
     ],
     "keywords_hit": {
-      "CVE": 13,
+      "CVE": 14,
       "Malware": 5,
       "DDoS": 1
     }
@@ -496,6 +496,32 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-18T23:01:04.980798+09:00",
+      "type": "single",
+      "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+      "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-18T13:02:58+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-151754"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-151754",
+          "cvss_score": 9.2,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-78 (OS Command Injection)",
+          "description": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
+          "epss_score": 0.01145,
+          "kev": true
+        }
+      ]
     }
   ]
 }
