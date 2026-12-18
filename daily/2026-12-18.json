@@ -2,13 +2,13 @@
   "date": "2026-12-18",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 21,
+    "scan_runs": 22,
     "total_articles_max": 1781,
     "matched_articles_max": 183,
-    "new_alerts": 17,
-    "cve_total": 15,
-    "alerts_with_cve": 11,
-    "cve_count": 15,
+    "new_alerts": 18,
+    "cve_total": 17,
+    "alerts_with_cve": 12,
+    "cve_count": 17,
     "ioc_count": 2,
     "merged_count": 0,
     "unique_cves": [
@@ -18,6 +18,7 @@
       "CVE-2026-1234",
       "CVE-2026-12345",
       "CVE-2026-125131",
+      "CVE-2026-132165",
       "CVE-2026-133146",
       "CVE-2026-138442",
       "CVE-2026-145705",
@@ -26,10 +27,11 @@
       "CVE-2026-151113",
       "CVE-2026-151754",
       "CVE-2026-152654",
+      "CVE-2026-154269",
       "CVE-2026-44031"
     ],
     "keywords_hit": {
-      "CVE": 12,
+      "CVE": 13,
       "Malware": 4,
       "DDoS": 1
     }
@@ -444,6 +446,42 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-18T21:01:06.581619+09:00",
+      "type": "single",
+      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+      "source": "SecurityWeek (보안뉴스 종합) [RSS]",
+      "published": "2026-12-18T11:04:15+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-154269",
+        "CVE-2026-132165"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-154269",
+          "cvss_score": 5.3,
+          "cvss_severity": "MEDIUM",
+          "cwe": "CWE-863",
+          "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+          "epss_score": null,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-132165",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-306 (Missing Authentication)",
+          "description": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
+          "epss_score": 0.77298,
+          "kev": true
+        }
+      ]
     }
   ]
 }
