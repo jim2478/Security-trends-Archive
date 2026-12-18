@@ -2,13 +2,13 @@
   "date": "2026-12-18",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 15,
+    "scan_runs": 16,
     "total_articles_max": 1781,
     "matched_articles_max": 183,
-    "new_alerts": 9,
-    "cve_total": 8,
-    "alerts_with_cve": 6,
-    "cve_count": 8,
+    "new_alerts": 12,
+    "cve_total": 11,
+    "alerts_with_cve": 9,
+    "cve_count": 11,
     "ioc_count": 2,
     "merged_count": 0,
     "unique_cves": [
@@ -16,13 +16,16 @@
       "CVE-2026-1234",
       "CVE-2026-12345",
       "CVE-2026-125131",
+      "CVE-2026-138442",
       "CVE-2026-145705",
       "CVE-2026-147536",
+      "CVE-2026-149556",
       "CVE-2026-151113",
+      "CVE-2026-152654",
       "CVE-2026-44031"
     ],
     "keywords_hit": {
-      "CVE": 6,
+      "CVE": 9,
       "Malware": 3
     }
   },
@@ -240,6 +243,84 @@
           "cvss_severity": "CRITICAL",
           "cwe": "CWE-416 (Use After Free)",
           "description": "PHP Apache module use-after-free during internal redirects.\n\nPHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, ",
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-18T15:01:40.920110+09:00",
+      "type": "single",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-18T05:21:43+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-138442"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-138442",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-470",
+          "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were noti",
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-18T15:01:40.920110+09:00",
+      "type": "single",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-18T05:21:26+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-152654"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-152654",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": "CWE-288",
+          "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-18T15:01:40.920110+09:00",
+      "type": "single",
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-18T05:18:19+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-149556"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-149556",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-119 (Buffer Overflow)",
+          "description": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with administrative privileges on a virtual machine with 3D acceleration enabled may be able to exploit this issue to execute code on the host.\nVMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735\nVMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133\nVMware ESX 8.0: fixed in ESXi80U3m-25926933\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2\nVMw",
           "epss_score": null,
           "kev": false
         }
