@@ -2,30 +2,34 @@
   "date": "2026-12-18",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 19,
+    "scan_runs": 20,
     "total_articles_max": 1781,
     "matched_articles_max": 183,
-    "new_alerts": 14,
-    "cve_total": 11,
-    "alerts_with_cve": 9,
-    "cve_count": 11,
+    "new_alerts": 16,
+    "cve_total": 15,
+    "alerts_with_cve": 11,
+    "cve_count": 15,
     "ioc_count": 2,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2026-111560",
+      "CVE-2026-116606",
       "CVE-2026-120017",
       "CVE-2026-1234",
       "CVE-2026-12345",
       "CVE-2026-125131",
+      "CVE-2026-133146",
       "CVE-2026-138442",
       "CVE-2026-145705",
       "CVE-2026-147536",
       "CVE-2026-149556",
       "CVE-2026-151113",
+      "CVE-2026-151754",
       "CVE-2026-152654",
       "CVE-2026-44031"
     ],
     "keywords_hit": {
-      "CVE": 10,
+      "CVE": 12,
       "Malware": 4
     }
   },
@@ -353,6 +357,78 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-18T19:01:15.799623+09:00",
+      "type": "single",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-18T08:56:08+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-133146"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-133146",
+          "cvss_score": 9.5,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-184",
+          "description": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+          "epss_score": null,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-18T19:01:15.799623+09:00",
+      "type": "single",
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+      "source": "SecurityWeek (보안뉴스 종합) [RSS]",
+      "published": "2026-12-18T09:12:30+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-151754",
+        "CVE-2026-116606",
+        "CVE-2026-111560"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-151754",
+          "cvss_score": 9.2,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-78 (OS Command Injection)",
+          "description": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
+          "epss_score": 0.01145,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-116606",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-288",
+          "description": "An authentication bypass in Barracuda Email Security Gateway versions earlier than 9.4.0.030 allows an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration.",
+          "epss_score": 0.77091,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-111560",
+          "cvss_score": 8.6,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-78 (OS Command Injection)",
+          "description": "Improper neutralization of shell metacharacters in the timezone configuration field in certain Barracuda appliance products using common Barracuda code allows an authenticated administrator to inject OS commands that execute with root privileges when the crafted timezone value is subsequently processed.",
+          "epss_score": 0.66465,
+          "kev": true
+        }
+      ]
     }
   ]
 }
