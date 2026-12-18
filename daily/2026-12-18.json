@@ -2,10 +2,10 @@
   "date": "2026-12-18",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 22,
+    "scan_runs": 23,
     "total_articles_max": 1781,
     "matched_articles_max": 183,
-    "new_alerts": 18,
+    "new_alerts": 19,
     "cve_total": 17,
     "alerts_with_cve": 12,
     "cve_count": 17,
@@ -32,7 +32,7 @@
     ],
     "keywords_hit": {
       "CVE": 13,
-      "Malware": 4,
+      "Malware": 5,
       "DDoS": 1
     }
   },
@@ -482,6 +482,20 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-18T22:01:16.466573+09:00",
+      "type": "single",
+      "title": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
+      "url": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/",
+      "source": "Infosecurity Magazine (보안뉴스) [RSS]",
+      "published": "2026-12-18T12:05:00+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
