@@ -2,22 +2,24 @@
   "date": "2026-12-19",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 23,
+    "scan_runs": 24,
     "total_articles_max": 1781,
     "matched_articles_max": 175,
-    "new_alerts": 3,
-    "cve_total": 3,
-    "alerts_with_cve": 2,
-    "cve_count": 3,
+    "new_alerts": 5,
+    "cve_total": 5,
+    "alerts_with_cve": 4,
+    "cve_count": 5,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2017-10271",
       "CVE-2020-2555",
-      "CVE-2026-146888"
+      "CVE-2026-142748",
+      "CVE-2026-146888",
+      "CVE-2026-152654"
     ],
     "keywords_hit": {
-      "CVE": 2,
+      "CVE": 4,
       "Malware": 1
     }
   },
@@ -94,6 +96,58 @@
           "cwe": "CWE-78 (OS Command Injection)",
           "description": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of th",
           "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-19T23:01:03.086152+09:00",
+      "type": "single",
+      "title": "MS 익스체인지 서버 노린 ‘네메시스’ 공격…패치 나흘 뒤 랜섬웨어 배포 관측",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210371",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-19T22:16:22+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-94 (Code Injection)",
+          "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+          "epss_score": 0.99808,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-19T23:01:03.086152+09:00",
+      "type": "single",
+      "title": "소닉월 원격접속 장비서 인증 우회 취약점…악용 시도 정황에 패치 권고",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210369",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-19T22:11:46+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-152654"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-152654",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": "CWE-288",
+          "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+          "epss_score": 0.00361,
           "kev": false
         }
       ]
