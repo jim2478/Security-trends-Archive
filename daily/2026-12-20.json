@@ -2,19 +2,22 @@
   "date": "2026-12-20",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 15,
+    "scan_runs": 16,
     "total_articles_max": 1781,
     "matched_articles_max": 173,
-    "new_alerts": 2,
-    "cve_total": 0,
-    "alerts_with_cve": 0,
-    "cve_count": 0,
+    "new_alerts": 3,
+    "cve_total": 1,
+    "alerts_with_cve": 1,
+    "cve_count": 1,
     "ioc_count": 0,
     "merged_count": 0,
-    "unique_cves": [],
+    "unique_cves": [
+      "CVE-2026-127225"
+    ],
     "keywords_hit": {
       "Malware": 1,
-      "DDoS": 1
+      "DDoS": 1,
+      "CVE": 1
     }
   },
   "alerts": [
@@ -45,6 +48,32 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-20T15:01:01.591214+09:00",
+      "type": "single",
+      "title": "고비 스마트홈 보안 결함…다른 이용자의 조명까지 원격제어 가능",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210383",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-20T14:40:07+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-127225"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-127225",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-321",
+          "description": "The Govee Home Android application (com.govee.home) through 7.6.21 embeds the HS256 secret used to sign session tokens accepted by the app2.govee.com cloud API, allowing unauthenticated remote attackers to forge valid sessions for any account. An attacker who extracts the secret from the published app package can sign a token for an arbitrary accountId, and because account IDs are small sequential integers, the forged tokens can be used to take over accounts and enumerate account email addresses",
+          "epss_score": 0.01104,
+          "kev": false
+        }
+      ]
     }
   ]
 }
