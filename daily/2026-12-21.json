@@ -2,10 +2,10 @@
   "date": "2026-12-21",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 18,
+    "scan_runs": 19,
     "total_articles_max": 1781,
     "matched_articles_max": 172,
-    "new_alerts": 2,
+    "new_alerts": 3,
     "cve_total": 2,
     "alerts_with_cve": 2,
     "cve_count": 2,
@@ -17,7 +17,7 @@
     ],
     "keywords_hit": {
       "CVE": 2,
-      "Malware": 1
+      "Malware": 2
     }
   },
   "alerts": [
@@ -73,6 +73,20 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-21T18:01:00.175942+09:00",
+      "type": "single",
+      "title": "A week in security (December 14 – December 20)",
+      "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
+      "source": "Malwarebytes Labs (악성코드/스캠) [RSS]",
+      "published": "2026-12-21T08:01:00+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
