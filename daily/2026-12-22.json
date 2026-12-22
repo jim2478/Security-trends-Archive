@@ -2,10 +2,10 @@
   "date": "2026-12-22",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 15,
+    "scan_runs": 16,
     "total_articles_max": 1781,
     "matched_articles_max": 164,
-    "new_alerts": 4,
+    "new_alerts": 5,
     "cve_total": 2,
     "alerts_with_cve": 2,
     "cve_count": 2,
@@ -16,8 +16,8 @@
       "CVE-2026-145459"
     ],
     "keywords_hit": {
-      "Malware": 2,
-      "CVE": 2
+      "CVE": 3,
+      "Malware": 2
     }
   },
   "alerts": [
@@ -100,6 +100,20 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-22T15:01:04.076995+09:00",
+      "type": "single",
+      "title": "애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210435",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-22T14:59:29+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
