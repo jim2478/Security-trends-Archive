@@ -2,10 +2,10 @@
   "date": "2026-12-23",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 18,
+    "scan_runs": 19,
     "total_articles_max": 1761,
     "matched_articles_max": 159,
-    "new_alerts": 3,
+    "new_alerts": 4,
     "cve_total": 2,
     "alerts_with_cve": 2,
     "cve_count": 2,
@@ -17,7 +17,8 @@
     ],
     "keywords_hit": {
       "CVE": 2,
-      "Malware": 1
+      "Malware": 1,
+      "DDoS": 1
     }
   },
   "alerts": [
@@ -86,6 +87,20 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-23T18:01:08.070442+09:00",
+      "type": "single",
+      "title": "Hacktivist DDOS on UK Councils: What Actually Breaks",
+      "url": "https://www.ddosinfo.com/ddos-protection/hacktivist-ddos-uk-councils/",
+      "source": "DDoS Info [RSS]",
+      "published": "2026-12-23T08:00:14+00:00",
+      "keywords": [
+        "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
