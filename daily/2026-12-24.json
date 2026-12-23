@@ -2,19 +2,22 @@
   "date": "2026-12-24",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 2,
+    "scan_runs": 3,
     "total_articles_max": 1741,
-    "matched_articles_max": 158,
-    "new_alerts": 2,
-    "cve_total": 0,
-    "alerts_with_cve": 0,
-    "cve_count": 0,
+    "matched_articles_max": 159,
+    "new_alerts": 4,
+    "cve_total": 1,
+    "alerts_with_cve": 1,
+    "cve_count": 1,
     "ioc_count": 0,
     "merged_count": 0,
-    "unique_cves": [],
+    "unique_cves": [
+      "CVE-2026-155101"
+    ],
     "keywords_hit": {
+      "Malware": 2,
       "Botnet": 1,
-      "Malware": 1
+      "CVE": 1
     }
   },
   "alerts": [
@@ -39,6 +42,46 @@
       "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
       "source": "The Hacker News (보안뉴스 종합) [RSS]",
       "published": "2026-12-23T15:29:06+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-24T02:01:23.952990+09:00",
+      "type": "single",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-23T16:09:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-155101"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-155101",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-178",
+          "description": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.",
+          "epss_score": 0.00496,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-24T02:01:23.952990+09:00",
+      "type": "single",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-23T16:50:51+00:00",
       "keywords": [
         "Malware"
       ],
