@@ -2,22 +2,23 @@
   "date": "2026-12-24",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 3,
-    "total_articles_max": 1741,
-    "matched_articles_max": 159,
-    "new_alerts": 4,
-    "cve_total": 1,
-    "alerts_with_cve": 1,
-    "cve_count": 1,
+    "scan_runs": 4,
+    "total_articles_max": 1751,
+    "matched_articles_max": 160,
+    "new_alerts": 5,
+    "cve_total": 2,
+    "alerts_with_cve": 2,
+    "cve_count": 2,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2026-143945",
       "CVE-2026-155101"
     ],
     "keywords_hit": {
       "Malware": 2,
-      "Botnet": 1,
-      "CVE": 1
+      "CVE": 2,
+      "Botnet": 1
     }
   },
   "alerts": [
@@ -88,6 +89,32 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-24T03:01:11.803129+09:00",
+      "type": "single",
+      "title": "Node.js RCE Exploit Found Just Three Days After Flaw Disclosure",
+      "url": "https://hackread.com/node-js-rce-exploit-found-after-flaw-disclosure/",
+      "source": "HackRead (해킹/데이터유출) [RSS]",
+      "published": "2026-12-23T17:53:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-143945"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-143945",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-416 (Use After Free)",
+          "description": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as ",
+          "epss_score": 0.17675,
+          "kev": false
+        }
+      ]
     }
   ]
 }
