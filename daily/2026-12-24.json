@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-24",
+  "tz": "Asia/Seoul",
+  "stats": {
+    "scan_runs": 1,
+    "total_articles_max": 1741,
+    "matched_articles_max": 156,
+    "new_alerts": 1,
+    "cve_total": 0,
+    "alerts_with_cve": 0,
+    "cve_count": 0,
+    "ioc_count": 0,
+    "merged_count": 0,
+    "unique_cves": [],
+    "keywords_hit": {
+      "Botnet": 1
+    }
+  },
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-24T00:01:02.755682+09:00",
+      "type": "single",
+      "title": "MOTT Botnet Targets Exposed Android Devices in 83 Countries",
+      "url": "https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/",
+      "source": "Infosecurity Magazine (보안뉴스) [RSS]",
+      "published": "2026-12-23T15:00:00+00:00",
+      "keywords": [
+        "Botnet"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    }
+  ]
+}
