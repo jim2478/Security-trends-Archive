@@ -2,10 +2,10 @@
   "date": "2026-12-24",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 1,
+    "scan_runs": 2,
     "total_articles_max": 1741,
-    "matched_articles_max": 156,
-    "new_alerts": 1,
+    "matched_articles_max": 158,
+    "new_alerts": 2,
     "cve_total": 0,
     "alerts_with_cve": 0,
     "cve_count": 0,
@@ -13,7 +13,8 @@
     "merged_count": 0,
     "unique_cves": [],
     "keywords_hit": {
-      "Botnet": 1
+      "Botnet": 1,
+      "Malware": 1
     }
   },
   "alerts": [
@@ -26,6 +27,20 @@
       "published": "2026-12-23T15:00:00+00:00",
       "keywords": [
         "Botnet"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-24T01:01:07.252457+09:00",
+      "type": "single",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-23T15:29:06+00:00",
+      "keywords": [
+        "Malware"
       ],
       "ioc_raw_text": "",
       "cve_ids": [],
