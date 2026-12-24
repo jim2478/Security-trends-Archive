@@ -2,24 +2,25 @@
   "date": "2026-12-24",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 19,
+    "scan_runs": 20,
     "total_articles_max": 1761,
-    "matched_articles_max": 164,
-    "new_alerts": 10,
-    "cve_total": 4,
-    "alerts_with_cve": 4,
-    "cve_count": 4,
+    "matched_articles_max": 165,
+    "new_alerts": 12,
+    "cve_total": 5,
+    "alerts_with_cve": 5,
+    "cve_count": 5,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2026-107101",
       "CVE-2026-138442",
       "CVE-2026-143945",
       "CVE-2026-155101",
       "CVE-2026-156441"
     ],
     "keywords_hit": {
-      "Malware": 4,
-      "CVE": 4,
+      "Malware": 5,
+      "CVE": 5,
       "Botnet": 1,
       "DDoS": 1
     }
@@ -206,6 +207,46 @@
       "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
       "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
       "published": "2026-12-24T06:00:09+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-24T19:01:08.889106+09:00",
+      "type": "single",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-24T09:24:16+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-107101"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-107101",
+          "cvss_score": 9.2,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-290",
+          "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+          "epss_score": 0.00699,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-24T19:01:08.889106+09:00",
+      "type": "single",
+      "title": "Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026",
+      "url": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026",
+      "source": "Malwarebytes Labs (악성코드/스캠) [RSS]",
+      "published": "2026-12-24T09:06:11+00:00",
       "keywords": [
         "Malware"
       ],
