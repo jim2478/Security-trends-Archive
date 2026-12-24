@@ -2,23 +2,26 @@
   "date": "2026-12-24",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 16,
+    "scan_runs": 17,
     "total_articles_max": 1761,
-    "matched_articles_max": 161,
-    "new_alerts": 6,
-    "cve_total": 2,
-    "alerts_with_cve": 2,
-    "cve_count": 2,
+    "matched_articles_max": 164,
+    "new_alerts": 10,
+    "cve_total": 4,
+    "alerts_with_cve": 4,
+    "cve_count": 4,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2026-138442",
       "CVE-2026-143945",
-      "CVE-2026-155101"
+      "CVE-2026-155101",
+      "CVE-2026-156441"
     ],
     "keywords_hit": {
-      "Malware": 3,
-      "CVE": 2,
-      "Botnet": 1
+      "Malware": 4,
+      "CVE": 4,
+      "Botnet": 1,
+      "DDoS": 1
     }
   },
   "alerts": [
@@ -123,6 +126,86 @@
       "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
       "source": "Dark Reading (보안뉴스 종합) [RSS]",
       "published": "2026-12-23T17:05:31+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-24T16:01:19.340162+09:00",
+      "type": "single",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-24T05:48:28+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-156441"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-156441",
+          "cvss_score": 9.1,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-306 (Missing Authentication)",
+          "description": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+          "epss_score": 0.00817,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-24T16:01:19.340162+09:00",
+      "type": "single",
+      "title": "서비스나우 AI 플랫폼 취약점, 패치 전 실제 악용…미 연방 민간기관에 25일까지 조치 요구",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210482",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-24T15:40:57+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-138442"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-138442",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-470",
+          "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were noti",
+          "epss_score": 0.02836,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-24T16:01:19.340162+09:00",
+      "type": "single",
+      "title": "Akamai Mitigated Over 1,000 DDoS Attacks on Rockstar Games Since August",
+      "url": "https://hackread.com/akamai-mitigated-ddos-attacks-rockstar-games/",
+      "source": "HackRead (해킹/데이터유출) [RSS]",
+      "published": "2026-12-24T06:20:20+00:00",
+      "keywords": [
+        "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-24T16:01:19.340162+09:00",
+      "type": "single",
+      "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+      "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+      "source": "Help Net Security (보안뉴스/제품리뷰) [RSS]",
+      "published": "2026-12-24T06:00:09+00:00",
       "keywords": [
         "Malware"
       ],
