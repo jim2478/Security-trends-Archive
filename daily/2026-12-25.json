@@ -2,22 +2,24 @@
   "date": "2026-12-25",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 20,
+    "scan_runs": 21,
     "total_articles_max": 1762,
     "matched_articles_max": 165,
-    "new_alerts": 3,
-    "cve_total": 1,
-    "alerts_with_cve": 1,
-    "cve_count": 1,
+    "new_alerts": 5,
+    "cve_total": 2,
+    "alerts_with_cve": 2,
+    "cve_count": 2,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2023-44487",
       "CVE-2026-114015"
     ],
     "keywords_hit": {
-      "Botnet": 1,
-      "CVE": 1,
-      "Malware": 1
+      "Botnet": 2,
+      "CVE": 2,
+      "Malware": 1,
+      "DDoS": 1
     }
   },
   "alerts": [
@@ -70,6 +72,47 @@
       "published": "2026-12-25T08:23:29+00:00",
       "keywords": [
         "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-25T20:01:13.061137+09:00",
+      "type": "single",
+      "title": "API DDOS Protection: 6 Gaps Rate Limits Leave Open",
+      "url": "https://www.ddosinfo.com/ddos-protection/api-ddos-protection-gaps/",
+      "source": "DDoS Info [RSS]",
+      "published": "2026-12-25T10:00:34+00:00",
+      "keywords": [
+        "DDoS",
+        "Botnet"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2023-44487"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2023-44487",
+          "cvss_score": 7.5,
+          "cvss_severity": "HIGH",
+          "cwe": "NVD-CWE-noinfo (Insufficient Information)",
+          "description": "The HTTP/2 protocol allows a denial of service (server resource consumption) because request cancellation can reset many streams quickly, as exploited in the wild in August through October 2023.",
+          "epss_score": 0.99999,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-25T20:01:13.061137+09:00",
+      "type": "single",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-25T09:15:38+00:00",
+      "keywords": [
+        "CVE"
       ],
       "ioc_raw_text": "",
       "cve_ids": [],
