@@ -2,17 +2,48 @@
   "date": "2026-12-26",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 2,
+    "scan_runs": 3,
     "total_articles_max": 1761,
-    "matched_articles_max": 166,
-    "new_alerts": 0,
-    "cve_total": 0,
-    "alerts_with_cve": 0,
-    "cve_count": 0,
+    "matched_articles_max": 167,
+    "new_alerts": 1,
+    "cve_total": 1,
+    "alerts_with_cve": 1,
+    "cve_count": 1,
     "ioc_count": 0,
     "merged_count": 0,
-    "unique_cves": [],
-    "keywords_hit": {}
+    "unique_cves": [
+      "CVE-2026-157312"
+    ],
+    "keywords_hit": {
+      "CVE": 1
+    }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-26T02:01:14.496344+09:00",
+      "type": "single",
+      "title": "Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "StepSecurity (CI/CD 보안) [RSS]",
+      "published": "2026-12-25T16:21:04+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-157312"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-157312",
+          "cvss_score": 9.4,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-190",
+          "description": "Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that allows users with VM.Console permission to overflow the heap by sending unclamped terminal dimensions. Attackers can send a crafted VD_AGENT_MONITORS_CONFIG message over a SPICE console to wrap the cell buffer size and execute commands as root on the host.",
+          "epss_score": 0.0117,
+          "kev": false
+        }
+      ]
+    }
+  ]
 }
