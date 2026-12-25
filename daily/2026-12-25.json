@@ -2,10 +2,10 @@
   "date": "2026-12-25",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 19,
+    "scan_runs": 20,
     "total_articles_max": 1762,
     "matched_articles_max": 165,
-    "new_alerts": 2,
+    "new_alerts": 3,
     "cve_total": 1,
     "alerts_with_cve": 1,
     "cve_count": 1,
@@ -16,7 +16,8 @@
     ],
     "keywords_hit": {
       "Botnet": 1,
-      "CVE": 1
+      "CVE": 1,
+      "Malware": 1
     }
   },
   "alerts": [
@@ -59,6 +60,20 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-25T19:01:01.488947+09:00",
+      "type": "single",
+      "title": "[Tech Insight] 스스로 판단하고 변신하는 악성코드가 온다",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725481",
+      "source": "디지털투데이 (전체기사) [RSS]",
+      "published": "2026-12-25T08:23:29+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
