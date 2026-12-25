@@ -2,10 +2,10 @@
   "date": "2026-12-26",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 5,
+    "scan_runs": 6,
     "total_articles_max": 1761,
     "matched_articles_max": 167,
-    "new_alerts": 1,
+    "new_alerts": 2,
     "cve_total": 1,
     "alerts_with_cve": 1,
     "cve_count": 1,
@@ -15,7 +15,8 @@
       "CVE-2026-157312"
     ],
     "keywords_hit": {
-      "CVE": 1
+      "CVE": 1,
+      "Malware": 1
     }
   },
   "alerts": [
@@ -44,6 +45,20 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-26T05:01:03.609036+09:00",
+      "type": "single",
+      "title": "From the Russian Business Network to Modern Cybercrime Empires",
+      "url": "https://securityaffairs.com/206387/cyber-crime/from-the-russian-business-network-to-modern-cybercrime-empires.html",
+      "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
+      "published": "2026-12-25T19:02:42+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
