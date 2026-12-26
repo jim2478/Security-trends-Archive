@@ -2,10 +2,10 @@
   "date": "2026-12-26",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 20,
+    "scan_runs": 21,
     "total_articles_max": 1761,
     "matched_articles_max": 167,
-    "new_alerts": 3,
+    "new_alerts": 4,
     "cve_total": 2,
     "alerts_with_cve": 2,
     "cve_count": 2,
@@ -17,7 +17,8 @@
     ],
     "keywords_hit": {
       "CVE": 2,
-      "Malware": 1
+      "Malware": 1,
+      "봇넷": 1
     }
   },
   "alerts": [
@@ -86,6 +87,20 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-26T20:01:01.914457+09:00",
+      "type": "single",
+      "title": "안드로이드 TV박스 노린 봇넷…공격자 서버에서 83개국·지역 IP 2,720개 발견",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210504",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-26T19:08:11+00:00",
+      "keywords": [
+        "봇넷"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
