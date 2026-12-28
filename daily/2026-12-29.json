@@ -2,17 +2,34 @@
   "date": "2026-12-29",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 1,
+    "scan_runs": 2,
     "total_articles_max": 1761,
-    "matched_articles_max": 161,
-    "new_alerts": 0,
+    "matched_articles_max": 162,
+    "new_alerts": 1,
     "cve_total": 0,
     "alerts_with_cve": 0,
     "cve_count": 0,
-    "ioc_count": 0,
+    "ioc_count": 42,
     "merged_count": 0,
     "unique_cves": [],
-    "keywords_hit": {}
+    "keywords_hit": {
+      "Malware": 1
+    }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-29T01:01:14.565542+09:00",
+      "type": "single",
+      "title": "Abuse with RMMs: The Needle in a Haystack",
+      "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+      "source": "Palo Alto Unit42 (위협리서치) [RSS]",
+      "published": "2026-12-28T15:00:14+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "[IP] 145[.]79[.]140[.]47\n[IP] 51[.]146[.]240[.]110\n[IP] 62[.]171[.]140[.]208\n[IP] 192[.]142[.]52[.]64\n[IP] 58[.]187[.]49[.]229\n[Domain] asp[.]net\n[Domain] payload[.]ashx\n[Domain] 442[.]open-fast-ports[.]com442[.]fast-ports[.]com442[.]bot-ports[.]comsupport[.]open-port-online[.]xyzopen[.]open-port-online[.]xyzsupport[.]open-port-vpn[.]topopen2[.]trusts-vpns[.]topsafe[.]trusts-vpns[.]topupdate[.]tap-vpns[.]top\n[Domain] enter[.]fast-ports[.]com\n[Domain] dl[.]services-manager[.]orgdl[.]ddu[.]software\n[Domain] updateblocker[.]orgupdateblocker[.]io\n[Domain] downloadputty[.]netdownloadputty[.]iodownload-putty[.]org\n[Domain] forticlient[.]io\n[Domain] crystal-diskinfo[.]net\n[Domain] occt[.]dev\n[Domain] hibit-uninstaller[.]com\n[Domain] winmerge[.]io\n[Domain] ventoy[.]io\n[Domain] cpuz[.]online\n[Domain] crystal-diskinfo[.]ne\n[URL] hxxps://pub-a8a710bcd7404550a1c98e9e9ee6c0c1[.]r2[.]dev/update.bin\n[URL] hxxps://pub-6a90252f6d70443d960d6ac029dbd446[.]r2[.]dev/Wub_setup.zip\n[URL] hxxps://enter[.]open-fast-ports[.]com/App_Extensions/d7103bd7-ca5d-4f74-8359-04cb04d6f829/Payload.ashx\n[URL] hxxps://files[.]catbox[.]moe/b2wfms.bin\n[URL] hxxps://3-shared-ai[.]theworkpc[.]com/RuntimeHost.exe\n[URL] hxxps://3-shared-ai[.]theworkpc[.]com/api/boot/event\n[SHA256] 174c1065b52e870ae00bfcde4b30ccdd475da0800d54b1662e3b1dfa06b18230\n[SHA256] 187eeee9e518011de1b87cfb0ed03e12ea551e9011f0c8defdd0e4535e672da2\n[SHA256] 1a287a7f08f184429e4b34834da50e8b8c6e21b680f417af520c9ffe19f71eac\n[SHA256] 26955ef5b97d2c3d5387dc692bf07a5e10117e85b96159b5ef102ab16f6e14d2\n[SHA256] 415955f5243168e87dd6c8b370b68b1ad874e506867a7f613fb080b4325b00c4\n[SHA256] 4491af3af73e33d98da93c26c438ed8f28cc4635a8b41d5ede5e415a8be43c7f\n[SHA256] 530a49321712c3d94ebec914c077f52815c81a5f2aaa127d2d0b5b213db3f927\n[SHA256] 6d962885ba35313dc82a428cfe8f4a4bd704795b7c0864334a37c098f22f66f0\n[SHA256] 8eecfde0514d6750e74c4866d9defd648d5c68d878f2b9ebe004ce78792eeaa3\n[SHA256] a6719d57611e189cc0f74a08337923534b0bda0f5be8694ab8bfbc58430b2958\n[SHA256] c59e673c2960bdaa3f48d9ed4c9111503bfd53906e0883cf026596fce75832c7\n[SHA256] c5a23de2786d9984976938a9c73876c6642838b3f95ab62d866d4c6fe540d91c\n[SHA256] c934cc868a7e985753ccaaef66d3e0714819be1d5549d600e113e09c93142cb9\n[SHA256] f0b332ed4ff4f4dde04cf7463b6aba23d8cd3198bd763a627c5c196c2d775760\n[MD5] 6a90252f6d70443d960d6ac029dbd446\n[MD5] a8a710bcd7404550a1c98e9e9ee6c0c1",
+      "cve_ids": [],
+      "cve_details": []
+    }
+  ]
 }
