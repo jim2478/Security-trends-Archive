@@ -2,10 +2,10 @@
   "date": "2026-12-28",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 21,
+    "scan_runs": 22,
     "total_articles_max": 1761,
     "matched_articles_max": 164,
-    "new_alerts": 2,
+    "new_alerts": 3,
     "cve_total": 1,
     "alerts_with_cve": 1,
     "cve_count": 1,
@@ -15,8 +15,8 @@
       "CVE-2026-160591"
     ],
     "keywords_hit": {
-      "CVE": 1,
-      "Malware": 1
+      "Malware": 2,
+      "CVE": 1
     }
   },
   "alerts": [
@@ -53,6 +53,20 @@
       "url": "https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html",
       "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
       "published": "2026-12-28T08:19:09+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-28T21:01:11.566370+09:00",
+      "type": "single",
+      "title": "What happens after infection? A look at common C2 communication methods",
+      "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+      "source": "Kaspersky Securelist (위협분석) [RSS]",
+      "published": "2026-12-28T11:00:16+00:00",
       "keywords": [
         "Malware"
       ],
