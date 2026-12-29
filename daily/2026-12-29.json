@@ -2,10 +2,10 @@
   "date": "2026-12-29",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 19,
+    "scan_runs": 20,
     "total_articles_max": 1761,
     "matched_articles_max": 162,
-    "new_alerts": 3,
+    "new_alerts": 5,
     "cve_total": 1,
     "alerts_with_cve": 1,
     "cve_count": 1,
@@ -15,8 +15,9 @@
       "CVE-2026-81735"
     ],
     "keywords_hit": {
-      "Malware": 2,
-      "CVE": 1
+      "Malware": 3,
+      "CVE": 1,
+      "DDoS": 1
     }
   },
   "alerts": [
@@ -73,6 +74,34 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-29T19:01:15.437675+09:00",
+      "type": "single",
+      "title": "When to Report a DDOS Attack to the ICO (and How)",
+      "url": "https://www.ddosinfo.com/ddos-compliance/report-ddos-attack-ico/",
+      "source": "DDoS Info [RSS]",
+      "published": "2026-12-29T09:01:36+00:00",
+      "keywords": [
+        "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-29T19:01:15.437675+09:00",
+      "type": "single",
+      "title": "Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports",
+      "url": "https://any.run/cybersecurity-blog/december-threat-coverage-2026/",
+      "source": "ANY.RUN (악성코드샌드박스분석) [RSS]",
+      "published": "2026-12-29T09:17:42+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
