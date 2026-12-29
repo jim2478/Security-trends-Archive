@@ -2,22 +2,23 @@
   "date": "2026-12-29",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 22,
+    "scan_runs": 23,
     "total_articles_max": 1761,
     "matched_articles_max": 162,
-    "new_alerts": 6,
-    "cve_total": 2,
-    "alerts_with_cve": 2,
-    "cve_count": 2,
+    "new_alerts": 8,
+    "cve_total": 3,
+    "alerts_with_cve": 3,
+    "cve_count": 3,
     "ioc_count": 42,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2026-157642",
       "CVE-2026-160591",
       "CVE-2026-81735"
     ],
     "keywords_hit": {
+      "CVE": 4,
       "Malware": 3,
-      "CVE": 2,
       "DDoS": 1
     }
   },
@@ -129,6 +130,46 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2026-12-29T22:01:18.184521+09:00",
+      "type": "single",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-29T12:46:39+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-157642"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-157642",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: nf_conntrack_reasm: do not set transport header to fragment header\n\nnf_ct_frag6_reasm() resets the transport header to the fragment header,\nthis is confusing the stack in case an IPv6 extension header precedes\nthe fragment header.\n\nDo not use the transport header when dealing with fragments, simply\nadjust the transport header after the frag_hdr is removed on reassembly\nif it was set.\n\nHeavily based on patch by Ryosuk",
+          "epss_score": 0.00295,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-29T22:01:18.184521+09:00",
+      "type": "single",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-29T12:31:15+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
