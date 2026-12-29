@@ -2,17 +2,89 @@
   "date": "2026-12-30",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 6,
+    "scan_runs": 7,
     "total_articles_max": 1761,
-    "matched_articles_max": 160,
-    "new_alerts": 0,
-    "cve_total": 0,
-    "alerts_with_cve": 0,
-    "cve_count": 0,
+    "matched_articles_max": 163,
+    "new_alerts": 3,
+    "cve_total": 2,
+    "alerts_with_cve": 2,
+    "cve_count": 2,
     "ioc_count": 0,
     "merged_count": 0,
-    "unique_cves": [],
-    "keywords_hit": {}
+    "unique_cves": [
+      "CVE-2026-131060",
+      "CVE-2026-161184"
+    ],
+    "keywords_hit": {
+      "CVE": 3
+    }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "scan_time_kst": "2026-12-30T06:01:21.872145+09:00",
+      "type": "single",
+      "title": "Telegram for iOS 13.5/13.5.1: MP4 reachability and stock-client impact of FFmpeg CVE-2026-131060",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/90",
+      "source": "SecLists Full Disclosure (취약점공개)",
+      "published": "2026-12-29T20:53:30+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-131060"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-131060",
+          "cvss_score": 8.8,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-122",
+          "description": "Buffer overflow in Media in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+          "epss_score": 0.0048,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-30T06:01:21.872145+09:00",
+      "type": "single",
+      "title": "이탈리아, 오픈SSH '인증 우회 취약점' 경보 발령",
+      "url": "https://zdnet.co.kr/view/?no=20261230041806",
+      "source": "지디넷코리아 [RSS]",
+      "published": "2026-12-29T19:18:06+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-161184"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-161184",
+          "cvss_score": 8.2,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-348",
+          "description": "sshd in OpenSSH before 10.7 sometimes allows ticket substitution attacks by man-in-the-middle attackers between the server and its KDC. This occurs because of a missing krb5_kuserok and use of the wrong principal for cache initialization.",
+          "epss_score": 0.00255,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-30T06:01:21.872145+09:00",
+      "type": "single",
+      "title": "Unauthenticated launch chains in diagnostic imaging media handed to patients: four packaging kits (GCVE-128-2026-0002, -0003, -0004)",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/87",
+      "source": "SecLists Full Disclosure (취약점공개)",
+      "published": "2026-12-29T20:51:31+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    }
+  ]
 }
