@@ -2,25 +2,26 @@
   "date": "2026-12-31",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 6,
+    "scan_runs": 7,
     "total_articles_max": 1761,
-    "matched_articles_max": 163,
-    "new_alerts": 4,
-    "cve_total": 6,
-    "alerts_with_cve": 3,
-    "cve_count": 6,
+    "matched_articles_max": 164,
+    "new_alerts": 5,
+    "cve_total": 7,
+    "alerts_with_cve": 4,
+    "cve_count": 7,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2026-146388",
       "CVE-2026-146391",
+      "CVE-2026-152654",
       "CVE-2026-157425",
       "CVE-2026-157519",
       "CVE-2026-162355",
       "CVE-2026-19490"
     ],
     "keywords_hit": {
-      "CVE": 3,
+      "CVE": 4,
       "Malware": 1
     }
   },
@@ -144,6 +145,32 @@
           "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntracing: Restrict perf filters that read kernel strings\n\nA task-bound, counting-only syscall tracepoint can be opened without\npermission to read raw kernel tracepoint data. Setting exclude_kernel\ndoes not prevent its filter from running: perf_syscall_enter() submits\nthe saved user-mode registers.\n\nPointer-string filters use FILTER_PRED_FN_PCHAR by default, which reads\nthrough strncpy_from_kernel_nofault(). For sys_enter_openat,",
           "epss_score": 0.00222,
           "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-31T06:01:00.524067+09:00",
+      "type": "single",
+      "title": "소닉월 원격접속 장비 인증 우회 결함 실제 악용…미 연방기관 조치 기한 12월 31일",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210620",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-31T05:43:47+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-152654"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-152654",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-288",
+          "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+          "epss_score": 0.02702,
+          "kev": true
         }
       ]
     }
