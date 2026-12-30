@@ -2,22 +2,23 @@
   "date": "2026-12-30",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 16,
+    "scan_runs": 17,
     "total_articles_max": 1761,
     "matched_articles_max": 163,
-    "new_alerts": 4,
-    "cve_total": 3,
-    "alerts_with_cve": 3,
-    "cve_count": 3,
+    "new_alerts": 5,
+    "cve_total": 4,
+    "alerts_with_cve": 4,
+    "cve_count": 4,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2020-15175",
       "CVE-2026-131060",
-      "CVE-2026-161184"
+      "CVE-2026-161184",
+      "CVE-2026-90436"
     ],
     "keywords_hit": {
-      "CVE": 4
+      "CVE": 5
     }
   },
   "alerts": [
@@ -109,6 +110,32 @@
           "cwe": "CWE-552",
           "description": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue ",
           "epss_score": 0.69859,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-30T16:01:03.822198+09:00",
+      "type": "single",
+      "title": "시트릭스 단말관리 클라우드서 고객 데이터 탈취…자체 구축 서버에서도 취약점 악용",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210604",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2026-12-30T15:04:38+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-90436"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-90436",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-470",
+          "description": "** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP <Fault> carries a <detail><exceptionName> element, Axis loads the named class and, if a String <data> element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class's static initializer. With a suitable class on the application's classpath this leads to remote code ",
+          "epss_score": 0.99476,
           "kev": true
         }
       ]
