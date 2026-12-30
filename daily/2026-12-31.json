@@ -2,21 +2,25 @@
   "date": "2026-12-31",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 3,
+    "scan_runs": 4,
     "total_articles_max": 1761,
-    "matched_articles_max": 162,
-    "new_alerts": 3,
-    "cve_total": 2,
-    "alerts_with_cve": 2,
-    "cve_count": 2,
+    "matched_articles_max": 163,
+    "new_alerts": 4,
+    "cve_total": 6,
+    "alerts_with_cve": 3,
+    "cve_count": 6,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2026-146388",
+      "CVE-2026-146391",
+      "CVE-2026-157425",
+      "CVE-2026-157519",
       "CVE-2026-162355",
       "CVE-2026-19490"
     ],
     "keywords_hit": {
-      "CVE": 2,
+      "CVE": 3,
       "Malware": 1
     }
   },
@@ -86,6 +90,62 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-31T03:01:41.847611+09:00",
+      "type": "single",
+      "title": "What CVE-2026-146388 is, and why it puts Kubernetes nodes at risk | Kaspersky official blog",
+      "url": "https://www.kaspersky.co.uk/blog/cve-2026-146388-and-kubernetes-clusters/31561/",
+      "source": "Kaspersky Blog UK (보안뉴스) [RSS]",
+      "published": "2026-12-30T16:50:56+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-146388",
+        "CVE-2026-146391",
+        "CVE-2026-157425",
+        "CVE-2026-157519"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-146388",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntun: clear the socket file pointer on release to fix a struct file UAF\n\ntun_chr_open() stores the file in the socket embedded in the tun_file,\nand nothing clears it when the file is released. A packet written to\nthe fd is charged to that socket and keeps it alive, so the socket can\noutlive the file. For a packet that is still in the stack after\nclose(), sk->sk_socket->file points to a freed struct file.\n\nxt_owner, nft_meta, nfn",
+          "epss_score": 0.0027,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-146391",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntap: clear the socket file pointer on release to fix a struct file UAF\n\ntap_open() stores the file in the socket embedded in the tap_queue,\nand nothing has ever cleared it when the file is released. As in tun,\na frame written to the fd keeps the socket alive after close(), and\nsk->sk_socket->file then points to a freed struct file.\n\nA frame written to a macvtap device on top of a bridge reaches\nnfnetlink_queue with the tap sock",
+          "epss_score": 0.00173,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-157425",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: target: iscsi: Queue login_work under sk_callback_lock\n\niscsi_target_sk_state_change() drops sk_callback_lock before queueing\nconn->login_work:\n\n\twrite_unlock_bh(&sk->sk_callback_lock);\n\torig_state_change(sk);\n\tif (!state)\n\t\tschedule_delayed_work(&conn->login_work, 0);\n\nRacing this, iscsi_target_do_login_rx() can take its err: path, which\nrestores the socket callbacks, calls cancel_delayed_work() and then frees\nconn. The ",
+          "epss_score": 0.00392,
+          "kev": false
+        },
+        {
+          "cve_id": "CVE-2026-157519",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntracing: Restrict perf filters that read kernel strings\n\nA task-bound, counting-only syscall tracepoint can be opened without\npermission to read raw kernel tracepoint data. Setting exclude_kernel\ndoes not prevent its filter from running: perf_syscall_enter() submits\nthe saved user-mode registers.\n\nPointer-string filters use FILTER_PRED_FN_PCHAR by default, which reads\nthrough strncpy_from_kernel_nofault(). For sys_enter_openat,",
+          "epss_score": 0.00222,
+          "kev": false
+        }
+      ]
     }
   ]
 }
