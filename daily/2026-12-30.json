@@ -2,10 +2,10 @@
   "date": "2026-12-30",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 19,
+    "scan_runs": 20,
     "total_articles_max": 1761,
     "matched_articles_max": 163,
-    "new_alerts": 6,
+    "new_alerts": 7,
     "cve_total": 4,
     "alerts_with_cve": 4,
     "cve_count": 4,
@@ -19,7 +19,8 @@
     ],
     "keywords_hit": {
       "CVE": 5,
-      "Malware": 1
+      "Malware": 1,
+      "DDoS": 1
     }
   },
   "alerts": [
@@ -150,6 +151,20 @@
       "published": "2026-12-30T07:57:59+00:00",
       "keywords": [
         "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-30T19:00:58.685848+09:00",
+      "type": "single",
+      "title": "Black Friday DDOS Attack Protection: 7 Weak Spots to Check",
+      "url": "https://www.ddosinfo.com/ddos-protection/black-friday-ddos-attack-protection/",
+      "source": "DDoS Info [RSS]",
+      "published": "2026-12-30T09:01:16+00:00",
+      "keywords": [
+        "DDoS"
       ],
       "ioc_raw_text": "",
       "cve_ids": [],
