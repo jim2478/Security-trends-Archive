@@ -2,32 +2,38 @@
   "date": "2026-12-31",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 22,
+    "scan_runs": 23,
     "total_articles_max": 1761,
     "matched_articles_max": 165,
-    "new_alerts": 10,
-    "cve_total": 13,
-    "alerts_with_cve": 7,
-    "cve_count": 13,
+    "new_alerts": 11,
+    "cve_total": 21,
+    "alerts_with_cve": 8,
+    "cve_count": 21,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2020-15175",
       "CVE-2026-107101",
+      "CVE-2026-107105",
       "CVE-2026-123890",
       "CVE-2026-123903",
+      "CVE-2026-13403",
       "CVE-2026-146388",
       "CVE-2026-146391",
       "CVE-2026-149566",
       "CVE-2026-152654",
       "CVE-2026-157425",
       "CVE-2026-157519",
+      "CVE-2026-160616",
+      "CVE-2026-160618",
+      "CVE-2026-160619",
       "CVE-2026-162355",
       "CVE-2026-19490",
-      "CVE-2026-52728"
+      "CVE-2026-52728",
+      "CVE-2026-94182"
     ],
     "keywords_hit": {
-      "CVE": 8,
+      "CVE": 9,
       "Malware": 2
     }
   },
@@ -312,6 +318,75 @@
           "cwe": "CWE-287 (Authentication Bypass)",
           "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Pl",
           "epss_score": 0.83139,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-31T22:01:06.911946+09:00",
+      "type": "single",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-30T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-13403",
+        "CVE-2026-94182",
+        "CVE-2026-107101",
+        "CVE-2026-107105",
+        "CVE-2026-149566",
+        "CVE-2026-160616",
+        "CVE-2026-160618",
+        "CVE-2026-160619"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-13403",
+          "cvss_score": 10.0,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-918 (SSRF)",
+          "description": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+          "epss_score": 0.00679,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-94182",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-1390",
+          "description": "A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
+          "epss_score": 0.0076,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-107101",
+          "cvss_score": 9.2,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-290",
+          "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+          "epss_score": 0.00808,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-107105",
+          "cvss_score": 9.2,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-288",
+          "description": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+          "epss_score": 0.00798,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-149566",
+          "cvss_score": 7.2,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-78 (OS Command Injection)",
+          "description": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter.\nVMware vCenter 9.1.x.x: fixed in 9.1.2.0100\nVMware vCenter 9.0.x.x: affected (see advisory for remediation)\nVMware vCenter 8.0: fixed in 8.0 U3n\nVMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 3.0: affec",
+          "epss_score": 0.01263,
           "kev": true
         }
       ]
