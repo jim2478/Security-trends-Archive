@@ -2,22 +2,24 @@
   "date": "2027-01-01",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 4,
+    "scan_runs": 5,
     "total_articles_max": 1761,
     "matched_articles_max": 162,
-    "new_alerts": 1,
-    "cve_total": 3,
-    "alerts_with_cve": 1,
-    "cve_count": 3,
+    "new_alerts": 2,
+    "cve_total": 4,
+    "alerts_with_cve": 2,
+    "cve_count": 4,
     "ioc_count": 14,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2013-5948",
       "CVE-2020-8515",
-      "CVE-2021-41653"
+      "CVE-2021-41653",
+      "CVE-2026-160777"
     ],
     "keywords_hit": {
-      "Malware": 1
+      "Malware": 1,
+      "CVE": 1
     }
   },
   "alerts": [
@@ -64,6 +66,32 @@
           "description": "The PING function on the TP-Link TL-WR840N EU v5 router with firmware through TL-WR840N(EU)_V5_171211 is vulnerable to remote code execution via a crafted payload in an IP address input field.",
           "epss_score": 0.76417,
           "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2027-01-01T04:01:07.794336+09:00",
+      "type": "single",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA 사이버보안 권고 (미국 CERT) [RSS]",
+      "published": "2026-12-31T12:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-160777"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-160777",
+          "cvss_score": 9.3,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-288",
+          "description": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API appli",
+          "epss_score": 0.01446,
+          "kev": true
         }
       ]
     }
