@@ -2,26 +2,28 @@
   "date": "2026-12-31",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 9,
+    "scan_runs": 10,
     "total_articles_max": 1761,
     "matched_articles_max": 164,
-    "new_alerts": 5,
-    "cve_total": 7,
-    "alerts_with_cve": 4,
-    "cve_count": 7,
+    "new_alerts": 6,
+    "cve_total": 9,
+    "alerts_with_cve": 5,
+    "cve_count": 9,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
+      "CVE-2020-15175",
       "CVE-2026-146388",
       "CVE-2026-146391",
       "CVE-2026-152654",
       "CVE-2026-157425",
       "CVE-2026-157519",
       "CVE-2026-162355",
-      "CVE-2026-19490"
+      "CVE-2026-19490",
+      "CVE-2026-52728"
     ],
     "keywords_hit": {
-      "CVE": 4,
+      "CVE": 5,
       "Malware": 1
     }
   },
@@ -170,6 +172,42 @@
           "cwe": "CWE-288",
           "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
           "epss_score": 0.02702,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-31T09:01:14.379678+09:00",
+      "type": "single",
+      "title": "U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
+      "published": "2026-12-30T23:00:00+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2020-15175",
+        "CVE-2026-52728"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2020-15175",
+          "cvss_score": 7.4,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-552",
+          "description": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue ",
+          "epss_score": 0.69753,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-52728",
+          "cvss_score": 8.9,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-78 (OS Command Injection)",
+          "description": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
+          "epss_score": 0.02113,
           "kev": true
         }
       ]
