@@ -2,17 +2,18 @@
   "date": "2026-12-31",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 18,
+    "scan_runs": 19,
     "total_articles_max": 1761,
-    "matched_articles_max": 164,
-    "new_alerts": 8,
-    "cve_total": 9,
-    "alerts_with_cve": 5,
-    "cve_count": 9,
+    "matched_articles_max": 165,
+    "new_alerts": 9,
+    "cve_total": 10,
+    "alerts_with_cve": 6,
+    "cve_count": 10,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2020-15175",
+      "CVE-2026-107101",
       "CVE-2026-146388",
       "CVE-2026-146391",
       "CVE-2026-152654",
@@ -23,7 +24,7 @@
       "CVE-2026-52728"
     ],
     "keywords_hit": {
-      "CVE": 6,
+      "CVE": 7,
       "Malware": 2
     }
   },
@@ -239,6 +240,32 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2026-12-31T18:01:05.259579+09:00",
+      "type": "single",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2026-12-31T08:48:35+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-107101"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-107101",
+          "cvss_score": 9.2,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-290",
+          "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+          "epss_score": 0.00808,
+          "kev": true
+        }
+      ]
     }
   ]
 }
