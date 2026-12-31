@@ -2,7 +2,7 @@
   "date": "2026-12-31",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 10,
+    "scan_runs": 11,
     "total_articles_max": 1761,
     "matched_articles_max": 164,
     "new_alerts": 6,
