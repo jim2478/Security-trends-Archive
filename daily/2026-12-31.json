@@ -2,20 +2,23 @@
   "date": "2026-12-31",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 20,
+    "scan_runs": 21,
     "total_articles_max": 1761,
     "matched_articles_max": 165,
-    "new_alerts": 9,
-    "cve_total": 10,
-    "alerts_with_cve": 6,
-    "cve_count": 10,
+    "new_alerts": 10,
+    "cve_total": 13,
+    "alerts_with_cve": 7,
+    "cve_count": 13,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2020-15175",
       "CVE-2026-107101",
+      "CVE-2026-123890",
+      "CVE-2026-123903",
       "CVE-2026-146388",
       "CVE-2026-146391",
+      "CVE-2026-149566",
       "CVE-2026-152654",
       "CVE-2026-157425",
       "CVE-2026-157519",
@@ -24,7 +27,7 @@
       "CVE-2026-52728"
     ],
     "keywords_hit": {
-      "CVE": 7,
+      "CVE": 8,
       "Malware": 2
     }
   },
@@ -263,6 +266,52 @@
           "cwe": "CWE-290",
           "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
           "epss_score": 0.00808,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2026-12-31T20:01:18.636475+09:00",
+      "type": "single",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "source": "SecurityWeek (보안뉴스 종합) [RSS]",
+      "published": "2026-12-31T10:30:44+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-149566",
+        "CVE-2026-123890",
+        "CVE-2026-123903"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-149566",
+          "cvss_score": 7.2,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-78 (OS Command Injection)",
+          "description": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter.\nVMware vCenter 9.1.x.x: fixed in 9.1.2.0100\nVMware vCenter 9.0.x.x: affected (see advisory for remediation)\nVMware vCenter 8.0: fixed in 8.0 U3n\nVMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 3.0: affec",
+          "epss_score": 0.01263,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-123890",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-288",
+          "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.\nAffected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5).\nTelco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116).",
+          "epss_score": 0.74637,
+          "kev": true
+        },
+        {
+          "cve_id": "CVE-2026-123903",
+          "cvss_score": 9.8,
+          "cvss_severity": "CRITICAL",
+          "cwe": "CWE-287 (Authentication Bypass)",
+          "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Pl",
+          "epss_score": 0.83139,
           "kev": true
         }
       ]
