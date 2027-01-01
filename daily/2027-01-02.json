@@ -2,10 +2,10 @@
   "date": "2027-01-02",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 5,
+    "scan_runs": 6,
     "total_articles_max": 1761,
-    "matched_articles_max": 163,
-    "new_alerts": 1,
+    "matched_articles_max": 164,
+    "new_alerts": 2,
     "cve_total": 1,
     "alerts_with_cve": 1,
     "cve_count": 1,
@@ -15,7 +15,9 @@
       "CVE-2020-27641"
     ],
     "keywords_hit": {
-      "DDoS": 1
+      "DDoS": 2,
+      "Botnet": 1,
+      "Malware": 1
     }
   },
   "alerts": [
@@ -44,6 +46,22 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2027-01-02T05:00:53.894219+09:00",
+      "type": "single",
+      "title": "Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control",
+      "url": "https://securityaffairs.com/207026/malware/linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse-and-remote-control.html",
+      "source": "Security Affairs (보안뉴스/위협동향) [RSS]",
+      "published": "2027-01-01T18:53:42+00:00",
+      "keywords": [
+        "DDoS",
+        "Botnet",
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
