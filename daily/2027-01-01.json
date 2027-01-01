@@ -2,10 +2,10 @@
   "date": "2027-01-01",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 12,
+    "scan_runs": 13,
     "total_articles_max": 1761,
-    "matched_articles_max": 164,
-    "new_alerts": 3,
+    "matched_articles_max": 165,
+    "new_alerts": 4,
     "cve_total": 5,
     "alerts_with_cve": 3,
     "cve_count": 5,
@@ -19,7 +19,7 @@
       "CVE-2026-160777"
     ],
     "keywords_hit": {
-      "CVE": 2,
+      "CVE": 3,
       "Malware": 1
     }
   },
@@ -121,6 +121,20 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2027-01-01T12:00:53.258646+09:00",
+      "type": "single",
+      "title": "프랑스 국회 첫 화면에 \"해킹했다\" 낙서…공공망 연쇄 피격",
+      "url": "https://zdnet.co.kr/view/?no=20270101094029",
+      "source": "지디넷코리아 [RSS]",
+      "published": "2027-01-01T00:40:29+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
