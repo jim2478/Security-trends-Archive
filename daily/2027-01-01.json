@@ -2,10 +2,10 @@
   "date": "2027-01-01",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 20,
+    "scan_runs": 21,
     "total_articles_max": 1761,
     "matched_articles_max": 165,
-    "new_alerts": 5,
+    "new_alerts": 6,
     "cve_total": 6,
     "alerts_with_cve": 4,
     "cve_count": 6,
@@ -20,7 +20,8 @@
     ],
     "keywords_hit": {
       "CVE": 4,
-      "Malware": 1
+      "Malware": 1,
+      "DDoS": 1
     }
   },
   "alerts": [
@@ -161,6 +162,20 @@
           "kev": true
         }
       ]
+    },
+    {
+      "scan_time_kst": "2027-01-01T20:01:05.140307+09:00",
+      "type": "single",
+      "title": "DDOS Operational Resilience in Financial Services: 6 Tests",
+      "url": "https://www.ddosinfo.com/ddos-compliance/ddos-operational-resilience-financial-services/",
+      "source": "DDoS Info [RSS]",
+      "published": "2027-01-01T10:01:06+00:00",
+      "keywords": [
+        "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
