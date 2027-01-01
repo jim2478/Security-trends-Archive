@@ -2,24 +2,25 @@
   "date": "2027-01-01",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 10,
+    "scan_runs": 11,
     "total_articles_max": 1761,
-    "matched_articles_max": 162,
-    "new_alerts": 2,
-    "cve_total": 4,
-    "alerts_with_cve": 2,
-    "cve_count": 4,
+    "matched_articles_max": 164,
+    "new_alerts": 3,
+    "cve_total": 5,
+    "alerts_with_cve": 3,
+    "cve_count": 5,
     "ioc_count": 14,
     "merged_count": 0,
     "unique_cves": [
       "CVE-2013-5948",
       "CVE-2020-8515",
       "CVE-2021-41653",
+      "CVE-2026-149566",
       "CVE-2026-160777"
     ],
     "keywords_hit": {
-      "Malware": 1,
-      "CVE": 1
+      "CVE": 2,
+      "Malware": 1
     }
   },
   "alerts": [
@@ -91,6 +92,32 @@
           "cwe": "CWE-288",
           "description": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API appli",
           "epss_score": 0.01446,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2027-01-01T10:00:50.295627+09:00",
+      "type": "single",
+      "title": "VMware vCenter 취약점 실제 해킹에 악용…가상화 관리 서버 장악 위험",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210642",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2027-01-01T09:30:05+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-149566"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-149566",
+          "cvss_score": 7.2,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-78 (OS Command Injection)",
+          "description": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter.\nVMware vCenter 9.1.x.x: fixed in 9.1.2.0100\nVMware vCenter 9.0.x.x: affected (see advisory for remediation)\nVMware vCenter 8.0: fixed in 8.0 U3n\nVMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 3.0: affec",
+          "epss_score": 0.02206,
           "kev": true
         }
       ]
