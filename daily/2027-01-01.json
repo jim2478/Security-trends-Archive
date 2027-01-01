@@ -2,10 +2,10 @@
   "date": "2027-01-01",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 23,
+    "scan_runs": 24,
     "total_articles_max": 1761,
     "matched_articles_max": 165,
-    "new_alerts": 6,
+    "new_alerts": 7,
     "cve_total": 6,
     "alerts_with_cve": 4,
     "cve_count": 6,
@@ -20,7 +20,7 @@
     ],
     "keywords_hit": {
       "CVE": 4,
-      "Malware": 1,
+      "Malware": 2,
       "DDoS": 1
     }
   },
@@ -172,6 +172,20 @@
       "published": "2027-01-01T10:01:06+00:00",
       "keywords": [
         "DDoS"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
+    },
+    {
+      "scan_time_kst": "2027-01-01T23:00:58.113896+09:00",
+      "type": "single",
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33666",
+      "source": "SANS ISC (인터넷폭풍센터) [RSS]",
+      "published": "2027-01-01T13:20:57+00:00",
+      "keywords": [
+        "Malware"
       ],
       "ioc_raw_text": "",
       "cve_ids": [],
