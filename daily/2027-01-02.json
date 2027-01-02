@@ -2,22 +2,24 @@
   "date": "2027-01-02",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 11,
+    "scan_runs": 12,
     "total_articles_max": 1761,
     "matched_articles_max": 164,
-    "new_alerts": 2,
-    "cve_total": 1,
-    "alerts_with_cve": 1,
-    "cve_count": 1,
+    "new_alerts": 3,
+    "cve_total": 2,
+    "alerts_with_cve": 2,
+    "cve_count": 2,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
-      "CVE-2020-27641"
+      "CVE-2020-27641",
+      "CVE-2026-132519"
     ],
     "keywords_hit": {
       "DDoS": 2,
       "Botnet": 1,
-      "Malware": 1
+      "Malware": 1,
+      "CVE": 1
     }
   },
   "alerts": [
@@ -62,6 +64,32 @@
       "ioc_raw_text": "",
       "cve_ids": [],
       "cve_details": []
+    },
+    {
+      "scan_time_kst": "2027-01-02T11:01:04.103343+09:00",
+      "type": "single",
+      "title": "아이폰 취약점 공격 코드 공개 14시간 만에 실제 웹사이트서 포착…로그인 세션 노려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210659",
+      "source": "데일리시큐 (전체) [RSS]",
+      "published": "2027-01-02T10:18:55+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-132519"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-132519",
+          "cvss_score": 8.8,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-787 (Out-of-bounds Write)",
+          "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
+          "epss_score": 0.00834,
+          "kev": false
+        }
+      ]
     }
   ]
 }
