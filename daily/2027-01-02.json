@@ -2,13 +2,13 @@
   "date": "2027-01-02",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 12,
+    "scan_runs": 13,
     "total_articles_max": 1761,
     "matched_articles_max": 164,
-    "new_alerts": 3,
-    "cve_total": 2,
-    "alerts_with_cve": 2,
-    "cve_count": 2,
+    "new_alerts": 4,
+    "cve_total": 3,
+    "alerts_with_cve": 3,
+    "cve_count": 3,
     "ioc_count": 0,
     "merged_count": 0,
     "unique_cves": [
@@ -17,9 +17,9 @@
     ],
     "keywords_hit": {
       "DDoS": 2,
+      "CVE": 2,
       "Botnet": 1,
-      "Malware": 1,
-      "CVE": 1
+      "Malware": 1
     }
   },
   "alerts": [
@@ -72,6 +72,32 @@
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210659",
       "source": "데일리시큐 (전체) [RSS]",
       "published": "2027-01-02T10:18:55+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-132519"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-132519",
+          "cvss_score": 8.8,
+          "cvss_severity": "HIGH",
+          "cwe": "CWE-787 (Out-of-bounds Write)",
+          "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
+          "epss_score": 0.00834,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2027-01-02T12:01:00.537981+09:00",
+      "type": "single",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News (보안뉴스 종합) [RSS]",
+      "published": "2027-01-02T01:52:58+00:00",
       "keywords": [
         "CVE"
       ],
