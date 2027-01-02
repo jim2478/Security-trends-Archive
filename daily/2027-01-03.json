@@ -2,10 +2,10 @@
   "date": "2027-01-03",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 2,
+    "scan_runs": 3,
     "total_articles_max": 1761,
     "matched_articles_max": 159,
-    "new_alerts": 2,
+    "new_alerts": 3,
     "cve_total": 2,
     "alerts_with_cve": 2,
     "cve_count": 2,
@@ -16,7 +16,8 @@
       "CVE-2026-113346"
     ],
     "keywords_hit": {
-      "CVE": 2
+      "CVE": 2,
+      "Malware": 1
     }
   },
   "alerts": [
@@ -71,6 +72,20 @@
           "kev": false
         }
       ]
+    },
+    {
+      "scan_time_kst": "2027-01-03T02:01:09.821203+09:00",
+      "type": "single",
+      "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+      "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+      "source": "BleepingComputer (보안뉴스/랜섬웨어) [RSS]",
+      "published": "2027-01-02T16:04:44+00:00",
+      "keywords": [
+        "Malware"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [],
+      "cve_details": []
     }
   ]
 }
