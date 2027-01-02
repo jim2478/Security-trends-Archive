@@ -2,17 +2,75 @@
   "date": "2027-01-03",
   "tz": "Asia/Seoul",
   "stats": {
-    "scan_runs": 1,
-    "total_articles_max": 1751,
+    "scan_runs": 2,
+    "total_articles_max": 1761,
     "matched_articles_max": 159,
-    "new_alerts": 0,
-    "cve_total": 0,
-    "alerts_with_cve": 0,
-    "cve_count": 0,
+    "new_alerts": 2,
+    "cve_total": 2,
+    "alerts_with_cve": 2,
+    "cve_count": 2,
     "ioc_count": 0,
     "merged_count": 0,
-    "unique_cves": [],
-    "keywords_hit": {}
+    "unique_cves": [
+      "CVE-2026-0022",
+      "CVE-2026-113346"
+    ],
+    "keywords_hit": {
+      "CVE": 2
+    }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "scan_time_kst": "2027-01-03T01:01:18.773476+09:00",
+      "type": "single",
+      "title": "CVE-2026-113346: NEC UC Suite unauthenticated remote code\texecution",
+      "url": "https://seclists.org/fulldisclosure/2027/Jan/1",
+      "source": "SecLists Full Disclosure (취약점공개)",
+      "published": "2027-01-02T15:39:23+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-113346"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-113346",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "scan_time_kst": "2027-01-03T01:01:18.773476+09:00",
+      "type": "single",
+      "title": "[NotCVE-2026-0022] oFono 1.22 through 2.19 MBIM\tcommand_read_handler Heap-based Buffer Overflow Allows Code\tExecution via Malicious MBIM Device",
+      "url": "https://seclists.org/fulldisclosure/2027/Jan/0",
+      "source": "SecLists Full Disclosure (취약점공개)",
+      "published": "2027-01-02T15:39:13+00:00",
+      "keywords": [
+        "CVE"
+      ],
+      "ioc_raw_text": "",
+      "cve_ids": [
+        "CVE-2026-0022"
+      ],
+      "cve_details": [
+        {
+          "cve_id": "CVE-2026-0022",
+          "cvss_score": null,
+          "cvss_severity": null,
+          "cwe": null,
+          "description": null,
+          "epss_score": null,
+          "kev": false
+        }
+      ]
+    }
+  ]
 }
